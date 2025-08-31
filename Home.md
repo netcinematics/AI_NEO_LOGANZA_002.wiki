@@ -6,7 +6,7 @@ AI RESEARCH conducted to explore audacious GOALS for a NEW LANGUAGE called SYMBI
 
 Is a HYBRID_AI_LANGUAGE (aLANGZa), to extend human intellect, in parallel - with AI - as aXTRaTellecta or AXI.
 
-> AXI is a SYMBIOTIC_LEARNIMG_MODEL.
+> AXI is a SYMBIOTIC_LEARNING_MODEL.
 
 ## GOALS
 
