@@ -48,6 +48,8 @@ It sounds complex, but it is not.
 
 > We just need to "NAMERATE", Better_Wordz - to describe the yet_unexplored_concepts.
 
+We just need to curate wordz
+
 ## AMBIGUOZITY 
 
 ### aPHENOMZaKNOTZaMENTZa
