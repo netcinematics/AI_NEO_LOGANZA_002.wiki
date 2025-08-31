@@ -8,6 +8,11 @@ AI RESEARCH conducted to explore advanced GOALS.
 - custom TOKENIZER 
 - web LLM or SLM
 
+NEW VOCABULARY like:
+
+- business jargon 
+- niche language 
+
 ### Keywords
 
 Jargon BPE classification transfer learning fine-tuning 
@@ -17,6 +22,8 @@ Jargon BPE classification transfer learning fine-tuning
 Key tutorials for roadmap:
 
 ### TECHNOLOGIES
+
+HuggingFace.js Transformers.js
 
 BPE byte-pair-encoding
 
