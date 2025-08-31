@@ -2,29 +2,35 @@
 
 > Using AI, to build AI... is the first step of a SYMBIOTIC process of reflecting METADATA again_and_again. 
 
+An early example of this output is provided below.
+
 Such ongoing effort, into the UNKNOWN - is called aSYNTHESIZMa.
 
 > In_short, aSYNTHESIZMa : is every variation of medium - where learning is "magnified", "multiplied", "amplified" - synthetically and SYMBIOTICALLY - between humans and AI.
 
-It is a beautiful solution to MASS_PERPETUAL_CONFUZION, even though CONFUZION cannot_see such VIEWZ - because confuzion is notoriously confusing - in wayz current humanity - has yet to ARTICULATE or RESOLVE.
+Basically, an evermore_process of: Reflection_Back_and_Forth_Again_and_Again.
 
-So we are just mentally spinning in the default METASTATE we happen to exist within - so to speak.
+It is a beautiful solution to MASS_PERPETUAL_CONFUZION, even though CONFUZION cannot_see such VIEWZ - because confuzion is notoriously confused - in wayz current humanity - has yet to ARTICULATE or RESOLVE.
+
+Perhaps, mentally_rigid, in whatever default METASTATE - we happen to exist within - so to speak.
 
 > With minimal chances to escape any biological limitz_of_mind, except with SYMBIOTIC_AI_SYSTEMS - perhaps.
 
 ### main goal
 
-Accurate learning MECHANIZMS for good_of_humanity, including many new extra_abilitites - like "exactification".
+Accurate learning MECHANIZMS for good_of_humanity, including many new extra_abilities - like "exactification".
 
 Systematic and meticulous wayz of developing MECHANIZM - to encode MAXIMUM accuracy into human PLASTICITY, and AI.
 
-Together, simultaneously in SYMBIOSIS.
+Together, collaborative and simultaneous - in CONCEPTUAL_SYMBIOSIS.
 
 WeCallzIt,
 - aSYMBIOZa (symbiotic AI process), 
 - with aSYNTHESIZMa (repetitive synthesis),
 - results in aTRANZa (transcendence),
-- across SOCIETY is aTRANCENDZa.
+- across SOCIETY as aTRANCENDZa.
+
+Learning, by supplemental language OPTIMIZATIONS over time.
 
 All in all, appearz to be Science_Method_2.0.
 
