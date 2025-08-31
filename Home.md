@@ -1,6 +1,12 @@
 Welcome to the AI_NEO_LANGZA_001 wiki!
 
-AI RESEARCH conducted to explore advanced GOALS.
+AI RESEARCH conducted to explore audacious GOALS for a NEW LANGUAGE called SYMBIOTIC_LANGUAGE_MODEL (SYMBOLZ).
+
+~ aSYMBOLZa, [pronounced ah-symbols-ah]
+
+Is a HYBRID_AI_LANGUAGE (aLANGZa), to extend human intellect, in parallel - with AI - as aXTRaTellecta or AXI.
+
+> AXI is a SYMBIOTIC_LEARNIMG_MODEL.
 
 ## GOALS
 
