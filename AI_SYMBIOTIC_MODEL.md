@@ -66,9 +66,9 @@ For the custom symbiotic language, the CUSTOM TOKENIZER is paramount.
 
 > The Python-based tokenizers library is the only tool for the custom TOKENIZER task, as the JavaScript libraries are designed exclusively for inference.
 
-#### ​The Art of Tokenization
+### ​The Art of Tokenization
 
-​> Most modern LLMs employ subword tokenization algorithms, with **Byte-Pair Encoding (BPE)** being a prominent example. 
+> Most modern LLMs employ subword tokenization algorithms, with Byte-Pair Encoding (BPE) being a prominent example. 
 
 BPE works by iteratively merging the most frequently occurring pairs of characters or character sequences in a text CORPUS, creating new subword units until a predefined vocabulary size is reached. 
 
@@ -96,7 +96,7 @@ This corpus should contain a **representative sample** of the vocabulary and sen
 
 > The tokenizers library provides a **BpeTrainer class** that automates the BPE algorithm. 
 
-The process involves initializing a Tokenizer with a BPE model, defining special tokens (such as [UNK], , , , ), and then calling the _tokenizer.train()_ method on the prepared text files. 
+The process involves initializing a Tokenizer with a BPE model, defining special tokens (such as [UNK], , , , ), and then calling the _tokenizer.train()_ method on the prepared text files.
 
 3. ​Saving as JSON: 
 
@@ -106,14 +106,29 @@ Which contains the entire VOCABULARY and the merge rules learned from the corpus
 
 This file is the key asset that will be used in subsequent steps to ensure that the model and tokenizer are synchronized. 
 
-​### Integrating New Vocabulary into the Model
+### Integrating New Vocabulary into the Model
 
 ​Once the custom tokenizer is trained, its new vocabulary must be integrated into a PRE-TRAINED MODEL. 
 
-This process requires a specific two-step workflow using the Python transformers library to ensure the model can correctly process the new TOKENS.
+> This process requires a specific two-step workflow using the Python transformers library to ensure the model can correctly process the new TOKENS.
 
-1. ​First, the **add_tokens** method is used on the tokenizer to incorporate the custom words and special tokens from the new language. This step simply extends the tokenizer’s vocabulary. However, a model’s embedding layer, which maps each token ID to a numerical vector, has a fixed size based on its original vocabulary. Therefore, after adding new tokens, the model’s embedding layer must be resized to accommodate the newly added tokens, a step accomplished with model.resize_token_embeddings(). This action ensures that the model’s architecture is updated to match the tokenizer’s new vocabulary size. Failure to perform this step will result in a mismatch between the token IDs produced by the tokenizer and the model's expected inputs, leading to a ValueError during fine-tuning or inference. 
-​Part 3: Model Fine-Tuning and Domain Adaptation
+1. ​First, the **add_tokens** method is used on the tokenizer to incorporate the custom words and special tokens from the new language. 
+
+> This step simply extends the tokenizer’s vocabulary. 
+
+However, a model’s EMBEDDING LAYER, which maps each token ID to a numerical vector, has a fixed size based on its original vocabulary. 
+
+2. Therefore, after adding new tokens, the model’s embedding layer must be resized to accommodate the newly added tokens.
+
+A step accomplished with _model.resize_token_embeddings()_. 
+
+> This action ensures that the model’s architecture is updated to match the tokenizer’s new vocabulary size. 
+
+Failure to perform this step will result in a mismatch between the token IDs produced by the tokenizer and the model's expected inputs, leading to a ValueError during fine-tuning or inference. 
+
+____
+
+​## Part 3: Model Fine-Tuning and Domain Adaptation
 ​Fine-tuning is a highly powerful and essential technique for adapting a general-purpose language model to a specific domain or task. This approach is a form of transfer learning, where the vast knowledge gained by a model from pre-training on a massive corpus is leveraged and then specialized using a smaller, task-specific dataset. The fine-tuning process is crucial for this project because it will train the model to "understand" the semantic meaning and syntactic rules of the newly created symbiotic language, which the custom tokenizer now enables it to process. 
 ​The Fine-Tuning Workflow (The Python Workflow, Part 2)
 ​The fine-tuning process is performed in the same Python environment used for tokenizer training, using the Trainer API from the transformers library. This API provides a high-level, structured approach to training without the need to manually write a training loop, making it accessible and efficient. 
