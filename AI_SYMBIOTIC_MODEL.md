@@ -82,19 +82,21 @@ This is a separate but essential step before any model integration can occur.
 
 ### The workflow is as follows:
 
-​**Preparation**: 
+​#### **Preparation**: 
 
 A **CORPUS** of the new symbiotic language's syntax and words is needed to train the tokenizer. 
 
 This corpus should contain a **representative sample** of the vocabulary and sentence structures the user expects the model to handle.
 
-​**Training**: The tokenizers library provides a **BpeTrainer class** that automates the BPE algorithm. 
+​#### **Training**: 
+
+> The tokenizers library provides a **BpeTrainer class** that automates the BPE algorithm. 
 
 The process involves initializing a Tokenizer with a BPE model, defining special tokens (such as [UNK], , , , ), and then calling the _tokenizer.train()_ method on the prepared text files. 
 
-​**Saving as JSON**: 
+#### ​**Saving as JSON**: 
 
-The output of this TRAINING PROCESS is a single **tokenizer.JSON** file!
+> The output of this TRAINING PROCESS is a single **tokenizer.JSON** file!
 
 Which contains the entire VOCABULARY and the merge rules learned from the corpus. 
 
