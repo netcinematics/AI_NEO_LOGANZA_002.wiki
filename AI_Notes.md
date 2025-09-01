@@ -9,4 +9,8 @@ Softmax. Lora onnx BPE back propagation attention. Encoder decoder.
 
 Multi head attention , self attention.
 Sine and cosine linear functions.
+Positional transform
+Sine for even index
+Cosine for odd index
+
 
