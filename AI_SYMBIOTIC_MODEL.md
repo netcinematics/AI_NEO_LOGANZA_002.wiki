@@ -20,7 +20,7 @@ A key architectural detail, however, is that _transformers.js_ does not execute 
 
 Instead, it relies on _ONNX Runtime_ to perform model execution within the browser.
  
-​_ONNX (Open Neural Network eXchange)_ is a critical open standard that defines a common file format to represent machine learning models. 
+​_ONNX_ (Open Neural Network eXchange) is a critical open standard that defines a common file format to represent machine learning models. 
 
 By exporting a model to the ONNX format, it becomes framework-agnostic, allowing it to be executed in various runtimes, including the web-native ONNX Runtime that transformers.js uses. 
 
