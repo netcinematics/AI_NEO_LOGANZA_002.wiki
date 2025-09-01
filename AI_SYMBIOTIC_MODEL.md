@@ -21,8 +21,8 @@ The library is designed to be functionally equivalent to its Python counterpart,
 A key architectural detail, however, is that _transformers.js_ does not execute native PyTorch or TensorFlow models. 
 
 It relies on _ONNX Runtime_ to perform model execution within the browser.
- 
-​> ONNX (Open Neural Network eXchange) is a critical open standard that defines a common file format to represent machine learning models. 
+
+> ONNX (Open Neural Network eXchange) is a critical open standard that defines a common file format to represent machine learning models. 
 
 By exporting a model to the ONNX format, it becomes framework-agnostic, allowing it to be executed in various runtimes, including the web-native ONNX Runtime that transformers.js uses. 
 
