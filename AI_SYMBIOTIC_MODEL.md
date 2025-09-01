@@ -96,9 +96,9 @@ This corpus should contain a **representative sample** of the vocabulary and sen
 
 > The tokenizers library provides a **BpeTrainer class** that automates the BPE algorithm. 
 
-The process involves initializing a Tokenizer with a BPE model, defining special tokens (such as [UNK], , , , ), and then calling the _tokenizer.train()_ method on the prepared text files.
+The process involves initializing a Tokenizer with a BPE model, defining special tokens (such as [UNK], , , , ), and then calling the **tokenizer.train()** method on the prepared text files.
 
-3. ​Saving as JSON: 
+3. Saving as JSON: 
 
 The output of this TRAINING PROCESS is a single **tokenizer.JSON** file!
 
@@ -130,11 +130,13 @@ Failure to perform this step will result in a mismatch between the token IDs pro
 
 ____
 
-​## Part 3: Fine-Tuning and Domain Adaptation
+## Part 3: Fine-Tuning and Domain Adaptation
 
-> Fine-tuning is a highly powerful and essential technique for adapting a general-purpose language model to a specific domain or task. 
+Fine-tuning is a highly powerful and essential technique for adapting a general-purpose language model to a specific domain or task. 
 
-This approach is a form of transfer learning, where the vast knowledge gained by a model from pre-training on a massive corpus is leveraged and then specialized using a smaller, task-specific dataset. The fine-tuning process is crucial for this project because it will train the model to "understand" the semantic meaning and syntactic rules of the newly created symbiotic language, which the custom tokenizer now enables it to process. 
+> This approach is a form of transfer learning, where the vast knowledge gained by a model from pre-training on a massive corpus is leveraged and then specialized using a smaller, task-specific dataset. 
+
+The fine-tuning process is crucial for this project because it will train the model to "understand" the semantic meaning and syntactic rules of the newly created symbiotic language, which the custom tokenizer now enables it to process. 
 ​The Fine-Tuning Workflow (The Python Workflow, Part 2)
 ​The fine-tuning process is performed in the same Python environment used for tokenizer training, using the Trainer API from the transformers library. This API provides a high-level, structured approach to training without the need to manually write a training loop, making it accessible and efficient. 
 ​The workflow for fine-tuning involves several key steps:
