@@ -12,5 +12,68 @@ Sine and cosine linear functions.
 Positional transform
 Sine for even index
 Cosine for odd index
+Normalization 
 
+NLP - human language understand 
+Convert to numbers for
+Computer understand 
 
+Tokens, words, subwords, characters 
+Generate math embeddings from tokens.
+
+Vocabulary 50,000 words 
+
+UNK - any token outside VOCABULARY 
+
+Subword, byte pair encoding for UNK.
+Character is large number tokens.
+
+Embeddings for neural Network.
+
+ML models only understand numbers not text.
+
+Convert text to numbers = understanding.
+
+Attention is - super embeddings.
+
+Convert words, but also position, order relation of words for meaning.
+
+Sequence to sequence and attention mech
+
+Tokens become dense vectors.
+
+OVERRIDE CHARACTER ENCODING.
+
+Similar words have similar vectors.
+
+Custom TOKENIZER types
+
+BPE TOKENIZER 
+
+WordPiece TOKENIZER 
+
+SentencePiece TOKENIZER 
+
+aSYMBOLZa TOKENIZER 
+
+NLTK library NLP toolkit 
+
+Many different ML architecture, bert robert CNN RNN.
+
+Different encoding, decoding TOKENIZERS.
+
+Metaspace TOKENIZER replaces space with underscore.
+
+BPE TOKENIZER uses frequency of toks to determine words in TRAINING embeddings then either knows the WORDS or does not.
+
+Need to train transformer.
+
+PRE-TRAINED auto TOKENIZER bert gpt
+
+BPE solves rich vocabulary problem by making patterns of the TOKENS. 
+
+To ascribed meaning with numbers, that represent dense vectors in embed space.
+
+Most frequent token pair up to number of tokens allowed.
+
+WordPiece uses probability distribution not frequency.
