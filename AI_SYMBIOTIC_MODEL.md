@@ -44,9 +44,11 @@ For example, some models may not work on WebGPU or may require specific quantiza
 
 ​Model optimization is not merely an option but a necessity for web-based LLMs due to the resource-constrained nature of client-side environments. 
 
-> The primary optimization technique for this project is quantization. 
+The primary optimization technique for this project is quantization. 
 
-Quantization reduces the model's memory footprint by representing its weights with fewer bits, for example, converting a 32-bit floating-point number (fp32) to an 8-bit integer (q8) or a 4-bit integer (q4). 
+> Quantization reduces the model's memory footprint by representing its weights with fewer bits.
+
+For example, converting a 32-bit floating-point number (fp32) to an 8-bit integer (q8) or a 4-bit integer (q4). 
 
 > This significantly lowers the bandwidth required for model download and optimizes performance by reducing memory usage and computational overhead. 
 
@@ -74,7 +76,7 @@ BPE works by iteratively merging the most frequently occurring pairs of characte
 
 ### Building a Custom Tokenizer (The Python Workflow)
 
-​> The custom tokenizer for the symbiotic language must be trained using the **Python tokenizers library**. 
+> The custom tokenizer for the symbiotic language must be trained using the Python tokenizers library. 
 
 This is a separate but essential step before any model integration can occur.
 
