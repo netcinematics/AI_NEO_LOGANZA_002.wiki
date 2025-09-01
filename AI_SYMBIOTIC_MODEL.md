@@ -10,7 +10,7 @@ ____
 
 The ecosystem for model training and web deployment is currently bifurcated. 
 
-The process must begin with a dedicated training phase in a robust environment, followed by a critical conversion step.
+> The process must begin with a dedicated training phase in a robust environment, followed by a critical conversion step.
 
 ### ​The Web-Based Machine Learning Stack
 
@@ -20,13 +20,13 @@ The library is designed to be functionally equivalent to its Python counterpart,
 
 A key architectural detail, however, is that _transformers.js_ does not execute native PyTorch or TensorFlow models. 
 
-Instead, it relies on _ONNX Runtime_ to perform model execution within the browser.
+It relies on _ONNX Runtime_ to perform model execution within the browser.
  
-​**ONNX (Open Neural Network eXchange)** is a critical open standard that defines a common file format to represent machine learning models. 
+​> **ONNX (Open Neural Network eXchange)** is a critical open standard that defines a common file format to represent machine learning models. 
 
-> By exporting a model to the ONNX format, it becomes framework-agnostic, allowing it to be executed in various runtimes, including the web-native ONNX Runtime that transformers.js uses. 
+By exporting a model to the ONNX format, it becomes framework-agnostic, allowing it to be executed in various runtimes, including the web-native ONNX Runtime that transformers.js uses. 
 
-This process effectively establishes a bridge between a Python-based training environment and the JavaScript-based deployment environment. 
+> This process effectively establishes a bridge between a Python-based training environment and the JavaScript-based deployment environment. 
 
 Without this conversion step, a model trained with a Python framework cannot be used with transformers.js. 
 
@@ -44,7 +44,7 @@ For example, some models may not work on WebGPU or may require specific quantiza
 
 ​Model optimization is not merely an option but a necessity for web-based LLMs due to the resource-constrained nature of client-side environments. 
 
-The primary optimization technique for this project is quantization. 
+> The primary optimization technique for this project is quantization. 
 
 Quantization reduces the model's memory footprint by representing its weights with fewer bits, for example, converting a 32-bit floating-point number (fp32) to an 8-bit integer (q8) or a 4-bit integer (q4). 
 
@@ -58,7 +58,7 @@ When a model is loaded, it remains in memory, and there is no built-in way to re
 
 ### ​Part 2: Engineering the Symbiotic Language Tokenizer
 
-​The foundation of any language model is its **TOKENIZER**, the component that translates human-readable text into numerical representations (tensors) that a model can process. 
+​> The foundation of any language model is its **TOKENIZER**, the component that translates human-readable text into numerical representations (tensors) that a model can process. 
 
 For the custom symbiotic language, the CUSTOM TOKENIZER is paramount. 
 
@@ -66,35 +66,37 @@ For the custom symbiotic language, the CUSTOM TOKENIZER is paramount.
 
 #### ​The Art of Tokenization
 
-​Most modern LLMs employ subword tokenization algorithms, with **Byte-Pair Encoding (BPE)** being a prominent example. 
+​> Most modern LLMs employ subword tokenization algorithms, with **Byte-Pair Encoding (BPE)** being a prominent example. 
 
-_BPE_ works by iteratively merging the most frequently occurring pairs of characters or character sequences in a text CORPUS, creating new subword units until a predefined vocabulary size is reached. 
+BPE works by iteratively merging the most frequently occurring pairs of characters or character sequences in a text CORPUS, creating new subword units until a predefined vocabulary size is reached. 
 
 > BPE is highly effective for a new language, as it can efficiently represent both common, new words as single tokens and break down unknown words into smaller, familiar subwords that the model has seen during training. 
 
-​### Building Your Custom Tokenizer (The Python Workflow)
+### Building a Custom Tokenizer (The Python Workflow)
 
 ​> The custom tokenizer for the symbiotic language must be trained using the **Python tokenizers library**. 
 
 This is a separate but essential step before any model integration can occur.
 
+____
+
 ## Python tokenizers library
 
 ### The workflow is as follows:
 
-​#### **Preparation**: 
+​1. Preparation: 
 
 A **CORPUS** of the new symbiotic language's syntax and words is needed to train the tokenizer. 
 
 This corpus should contain a **representative sample** of the vocabulary and sentence structures the user expects the model to handle.
 
-​#### **Training**: 
+​2. Training: 
 
 > The tokenizers library provides a **BpeTrainer class** that automates the BPE algorithm. 
 
 The process involves initializing a Tokenizer with a BPE model, defining special tokens (such as [UNK], , , , ), and then calling the _tokenizer.train()_ method on the prepared text files. 
 
-#### ​**Saving as JSON**: 
+3. ​Saving as JSON: 
 
 > The output of this TRAINING PROCESS is a single **tokenizer.JSON** file!
 
