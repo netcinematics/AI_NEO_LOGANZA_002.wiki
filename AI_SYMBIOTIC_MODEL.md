@@ -1,6 +1,8 @@
-# AI_SYMBIOTIC_LANGUAGE_MODEL
+## AI: SYMBIOTIC_LANGUAGE_MODEL
 
 aSYMBOLZa - custom TOKENS, TOKENIZER on web based architecture, for dedicated AI_Mentor.
+
+____ 
 
 ## ​Part 1: Foundational Concepts for Web-Native LLMs
 
