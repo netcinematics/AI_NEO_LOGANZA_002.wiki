@@ -60,7 +60,7 @@ When a model is loaded, it remains in memory, and there is no built-in way to re
 
 ### ​Part 2: Engineering the Symbiotic Language Tokenizer
 
-​> The foundation of any language model is its **TOKENIZER**, the component that translates human-readable text into numerical representations (tensors) that a model can process. 
+> The foundation of any language model is its TOKENIZER, the component that translates human-readable text into numerical representations (tensors) that a model can process. 
 
 For the custom symbiotic language, the CUSTOM TOKENIZER is paramount. 
 
@@ -100,11 +100,11 @@ The process involves initializing a Tokenizer with a BPE model, defining special
 
 3. ​Saving as JSON: 
 
-> The output of this TRAINING PROCESS is a single **tokenizer.JSON** file!
+The output of this TRAINING PROCESS is a single **tokenizer.JSON** file!
 
 Which contains the entire VOCABULARY and the merge rules learned from the corpus. 
 
-This file is the key asset that will be used in subsequent steps to ensure that the model and tokenizer are synchronized. 
+> This tokenizer.json file is the key asset to be used in subsequent steps to ensure that the model and tokenizer are synchronized. 
 
 ### Integrating New Vocabulary into the Model
 
@@ -112,11 +112,13 @@ This file is the key asset that will be used in subsequent steps to ensure that 
 
 > This process requires a specific two-step workflow using the Python transformers library to ensure the model can correctly process the new TOKENS.
 
-1. ​First, the **add_tokens** method is used on the tokenizer to incorporate the custom words and special tokens from the new language. 
+Because the matrix dimensions must match.
+
+1. ​First, the **add_tokens()** method is used on the tokenizer to incorporate the custom words and special tokens from the new language. 
 
 > This step simply extends the tokenizer’s vocabulary. 
 
-However, a model’s EMBEDDING LAYER, which maps each token ID to a numerical vector, has a fixed size based on its original vocabulary. 
+However, a model’s EMBEDDING LAYER, which maps each token ID to a numerical vector, has a FIXED SIZE based on its original vocabulary. 
 
 2. Therefore, after adding new tokens, the model’s embedding layer must be resized to accommodate the newly added tokens.
 
@@ -128,8 +130,11 @@ Failure to perform this step will result in a mismatch between the token IDs pro
 
 ____
 
-​## Part 3: Model Fine-Tuning and Domain Adaptation
-​Fine-tuning is a highly powerful and essential technique for adapting a general-purpose language model to a specific domain or task. This approach is a form of transfer learning, where the vast knowledge gained by a model from pre-training on a massive corpus is leveraged and then specialized using a smaller, task-specific dataset. The fine-tuning process is crucial for this project because it will train the model to "understand" the semantic meaning and syntactic rules of the newly created symbiotic language, which the custom tokenizer now enables it to process. 
+​## Part 3: Fine-Tuning and Domain Adaptation
+
+> Fine-tuning is a highly powerful and essential technique for adapting a general-purpose language model to a specific domain or task. 
+
+This approach is a form of transfer learning, where the vast knowledge gained by a model from pre-training on a massive corpus is leveraged and then specialized using a smaller, task-specific dataset. The fine-tuning process is crucial for this project because it will train the model to "understand" the semantic meaning and syntactic rules of the newly created symbiotic language, which the custom tokenizer now enables it to process. 
 ​The Fine-Tuning Workflow (The Python Workflow, Part 2)
 ​The fine-tuning process is performed in the same Python environment used for tokenizer training, using the Trainer API from the transformers library. This API provides a high-level, structured approach to training without the need to manually write a training loop, making it accessible and efficient. 
 ​The workflow for fine-tuning involves several key steps:
