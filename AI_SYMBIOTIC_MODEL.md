@@ -12,15 +12,15 @@ The process must begin with a dedicated training phase in a robust environment, 
 
 ### ​The Web-Based Machine Learning Stack
 
-​The core engine for this project is transformers.js, a JavaScript library that provides an API for running pre-trained Hugging Face models directly in the browser. 
+​The core engine for this project is _transformers.js_, a JavaScript library that provides an API for running pre-trained Hugging Face models directly in the browser. 
 
 The library is designed to be functionally equivalent to its Python counterpart, offering a user-friendly pipeline API that handles the entire inference process from preprocessing to postprocessing.
 
-A key architectural detail, however, is that transformers.js does not execute native PyTorch or TensorFlow models. 
+A key architectural detail, however, is that _transformers.js_ does not execute native PyTorch or TensorFlow models. 
 
-Instead, it relies on ONNX Runtime to perform model execution within the browser.
+Instead, it relies on _ONNX Runtime_ to perform model execution within the browser.
  
-​ONNX (Open Neural Network eXchange) is a critical open standard that defines a common file format to represent machine learning models. 
+​_ONNX (Open Neural Network eXchange) _is a critical open standard that defines a common file format to represent machine learning models. 
 
 By exporting a model to the ONNX format, it becomes framework-agnostic, allowing it to be executed in various runtimes, including the web-native ONNX Runtime that transformers.js uses. 
 
@@ -30,7 +30,7 @@ Without this conversion step, a model trained with a Python framework cannot be 
 
 ​The execution of these models in the browser is powered by two main technologies: WebAssembly (WASM) and WebGPU. 
 
-WASM provides a way to run high-performance, CPU-bound tasks in the browser, making it the default backend for transformers.js. 
+> WASM provides a way to run high-performance, CPU-bound tasks in the browser, making it the default backend for transformers.js. 
 
 WebGPU, on the other hand, provides access to the client's GPU, enabling significantly faster inference for supported models and devices. 
 
@@ -56,11 +56,11 @@ When a model is loaded, it remains in memory, and there is no built-in way to re
 
 ### ​Part 2: Engineering the Symbiotic Language Tokenizer
 
-​The foundation of any language model is its TOKENIZER, the component that translates human-readable text into numerical representations (tensors) that a model can process. 
+​The foundation of any language model is its **TOKENIZER**, the component that translates human-readable text into numerical representations (tensors) that a model can process. 
 
-For the custom symbiotic language, the TOKENIZER is paramount. 
+For the custom symbiotic language, the CUSTOM TOKENIZER is paramount. 
 
-The Python-based tokenizers library is the only tool for this task, as the JavaScript libraries are designed exclusively for inference. 
+_The Python-based tokenizers library is the only tool for this task, as the JavaScript libraries are designed exclusively for inference. _
 
 #### ​The Art of Tokenization
 
