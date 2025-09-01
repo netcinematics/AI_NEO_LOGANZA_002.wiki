@@ -60,15 +60,15 @@ When a model is loaded, it remains in memory, and there is no built-in way to re
 
 For the custom symbiotic language, the CUSTOM TOKENIZER is paramount. 
 
-_The Python-based tokenizers library is the only tool for this task, as the JavaScript libraries are designed exclusively for inference. _
+> The Python-based tokenizers library is the only tool for the custom TOKENIZER task, as the JavaScript libraries are designed exclusively for inference.
 
 #### ​The Art of Tokenization
 
-​Most modern LLMs employ subword tokenization algorithms, with Byte-Pair Encoding (BPE) being a prominent example. 
+​Most modern LLMs employ subword tokenization algorithms, with _Byte-Pair Encoding (BPE)_ being a prominent example. 
 
-BPE works by iteratively merging the most frequently occurring pairs of characters or character sequences in a text CORPUS, creating new subword units until a predefined vocabulary size is reached. 
+_BPE_ works by iteratively merging the most frequently occurring pairs of characters or character sequences in a text CORPUS, creating new subword units until a predefined vocabulary size is reached. 
 
-BPE is highly effective for a new language, as it can efficiently represent both common, new words as single tokens and break down unknown words into smaller, familiar subwords that the model has seen during training. 
+_BPE_ is highly effective for a new language, as it can efficiently represent both common, new words as single tokens and break down unknown words into smaller, familiar subwords that the model has seen during training. 
 
 ​### Building Your Custom Tokenizer (The Python Workflow)
 
