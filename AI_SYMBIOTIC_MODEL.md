@@ -24,7 +24,7 @@ Instead, it relies on _ONNX Runtime_ to perform model execution within the brows
  
 ​**ONNX (Open Neural Network eXchange)** is a critical open standard that defines a common file format to represent machine learning models. 
 
-By exporting a model to the ONNX format, it becomes framework-agnostic, allowing it to be executed in various runtimes, including the web-native ONNX Runtime that transformers.js uses. 
+> By exporting a model to the ONNX format, it becomes framework-agnostic, allowing it to be executed in various runtimes, including the web-native ONNX Runtime that transformers.js uses. 
 
 This process effectively establishes a bridge between a Python-based training environment and the JavaScript-based deployment environment. 
 
@@ -48,7 +48,7 @@ The primary optimization technique for this project is quantization.
 
 Quantization reduces the model's memory footprint by representing its weights with fewer bits, for example, converting a 32-bit floating-point number (fp32) to an 8-bit integer (q8) or a 4-bit integer (q4). 
 
-This significantly lowers the bandwidth required for model download and optimizes performance by reducing memory usage and computational overhead. 
+> This significantly lowers the bandwidth required for model download and optimizes performance by reducing memory usage and computational overhead. 
 
 The dtype option in transformers.js allows a user to select the appropriate quantization level for their specific model and hardware. 
 
@@ -66,29 +66,31 @@ For the custom symbiotic language, the CUSTOM TOKENIZER is paramount.
 
 #### ​The Art of Tokenization
 
-​Most modern LLMs employ subword tokenization algorithms, with _Byte-Pair Encoding (BPE)_ being a prominent example. 
+​Most modern LLMs employ subword tokenization algorithms, with **Byte-Pair Encoding (BPE)** being a prominent example. 
 
 _BPE_ works by iteratively merging the most frequently occurring pairs of characters or character sequences in a text CORPUS, creating new subword units until a predefined vocabulary size is reached. 
 
-_BPE_ is highly effective for a new language, as it can efficiently represent both common, new words as single tokens and break down unknown words into smaller, familiar subwords that the model has seen during training. 
+> BPE is highly effective for a new language, as it can efficiently represent both common, new words as single tokens and break down unknown words into smaller, familiar subwords that the model has seen during training. 
 
 ​### Building Your Custom Tokenizer (The Python Workflow)
 
-​The custom tokenizer for the symbiotic language must be trained using the Python tokenizers library. 
+​> The custom tokenizer for the symbiotic language must be trained using the **Python tokenizers library**. 
 
 This is a separate but essential step before any model integration can occur.
 
-#### The workflow is as follows:
+## Python tokenizers library
+
+### The workflow is as follows:
 
 ​**Preparation**: 
 
-A CORPUS of the new symbiotic language's syntax and words is needed to train the tokenizer. 
+A **CORPUS** of the new symbiotic language's syntax and words is needed to train the tokenizer. 
 
-This corpus should contain a representative sample of the vocabulary and sentence structures the user expects the model to handle.
+This corpus should contain a **representative sample** of the vocabulary and sentence structures the user expects the model to handle.
 
-​**Training**: The tokenizers library provides a BpeTrainer class that automates the BPE algorithm. 
+​**Training**: The tokenizers library provides a **BpeTrainer class** that automates the BPE algorithm. 
 
-The process involves initializing a Tokenizer with a BPE model, defining special tokens (such as [UNK], , , , ), and then calling the tokenizer.train() method on the prepared text files. 
+The process involves initializing a Tokenizer with a BPE model, defining special tokens (such as [UNK], , , , ), and then calling the _tokenizer.train()_ method on the prepared text files. 
 
 ​**Saving as JSON**: 
 
