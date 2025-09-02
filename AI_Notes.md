@@ -77,3 +77,51 @@ To ascribed meaning with numbers, that represent dense vectors in embed space.
 Most frequent token pair up to number of tokens allowed.
 
 WordPiece uses probability distribution not frequency.
+
+# NLP
+
+LLMs, with GPT and Llama, shifted task specific models to general purpose models.
+
+Careful text representation to learn.
+AMBIGUITY cliche sarcasm culture humor
+
+Solution - hybrid language 
+Optimize the input
+
+Part-of-Speech TAGGING.
+
+NAMED ENTITY RECOGNITION 
+
+Billions of parameters, enables general purpose. 
+
+Can learn from PROMPT.
+In context learning.
+
+EMERGENT ABILITIES 
+
+Context windows.
+
+Paradigm Shift in NLP, to single large model - not small specialized models.
+
+Because fine tuned.
+
+Preprocessing - computer readable 
+Postprocessing - human readable
+
+Fill mask , bert - guess the word.
+
+Grouped_Entities - find things.
+PER, ORG, LOC...
+
+Pipeline() is wrapper for multi use 
+It connect model with pre post processing.
+
+Model is cached.
+
+Zero shot - classify with zero prior training - probability of labels of guessed CONTEXT.
+
+NER named entity recognition 
+
+
+
+
