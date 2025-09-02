@@ -2,6 +2,45 @@
 
 ## Transformers
 
+Generative PRE-TRAINED transformer. 2017
+
+GPT enables text understanding.
+
+Supervised learning - labeled data
+
+Unsupervised - zero shot classification 
+- find hidden patterns, structure
+- find natural grouping
+- Clustering similar data
+- Association of related data
+- Dimension Reduction.
+
+Breakthrough 2017:
+Generative Pre Train, on huge corpus, combined with discriminative fine tuning, with task transformer - achieved on each task.
+
+> No changes to model! Only transformers.
+
+Avoiding "discriminative trained models" in favor of generative PRE-TRAINED models with an external TASK transformer!
+
+And solves unsupervised learning for data without labels and annotations.
+
+### Two stage training 
+
+1. Learn vocabulary parameters, size
+
+2. Adapt params to training examples
+
+MODEL Architecture 
+
+Transformer.
+
+- syntactic parsing
+
+
+
+
+Reinforcement learning rewards and penalties - trial and error
+
 From rule based systems, to probability in statistical models, matrix embedded space. Deep learning models. Tokenizer models.
 
 Cosine similarly math. Embedding vector trigger function math. Probability math 
