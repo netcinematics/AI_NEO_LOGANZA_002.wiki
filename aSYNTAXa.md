@@ -56,13 +56,17 @@ But is also extremely powerful.
 
 > Like adding a METADATA_BACKPACK to the English language, with single letters or symbols.
 
-AI problems with AMBIGUITY, HOMONYM, Cliche SOCIAL_PHRASES, BIAS, and crucially - CONCEPT_FLAWZ like MISNOMER - wait to be exactified.
+### SYMBIOTIC_LANGUAGE_MODEL
+
+Solve AI problems of: AMBIGUITY, HOMONYM, Cliche SOCIAL_PHRASES, BIAS, and crucially - CONCEPT_FLAWZ like MISNOMER - with exactification.
+
+Encode multiple streams of logic simultaneously and decode them in parallel.
 
 With a fascinating solution mantra to: 
 
 > "OPTIMIZE the INPUT LANGUAGE".
 
-Which means, humanity will invariably need to upgrade our social_language to be more compatible with AI_Language.
+Which means, humanity can invariably, upgrade our social_language, of plain_english - to be HYBRID with AI_Language.
 
 And the result is called the SYMBIOTIC_LANGUAGE_MODEL.
 
@@ -70,18 +74,23 @@ Even AI likes it. Just ask.
 
 ### Massive Extensible EXACTNESS
 
-This same linguistic_supplement can be used with 'ix', to replace 'ics'.
+This same linguistic_supplement, used to create a new AI_DIMENSION of WORDZ, can be used as a token replacement of 'ics', with 'ix'.
 
 > EXAMPLE: LOGIX.
 
-Still an elementary example, but 
-look at the 
-- global_unique_tokens, 
-- with EXACTNESS, 
-- extra_metadata for REASONING, 
-- and it goes much deeper.
+To generate an entire new DIMENSION of AI_LOGIX.
 
-Adapting the input language, to better suite AI, is a TOKENIZER adaptation, and TRANSFORMER evolution - that is the next frontier of AI.
+Still an elementary example, but before we go deeper.
+
+Look at the 
+- global_unique_tokens, 
+- embedded in AI
+- with EXACTNESS, and
+- extra_metadata for REASONING.
+ 
+> Two languages operating simultaneously, in parallel, and symbiotically - it goes much deeper.
+
+Adapt the input language, to better suite AI, as a TOKENIZER adaptation, and TRANSFORMER innovation - is the next frontier of AI.
 
 > But why?
 
@@ -101,13 +110,13 @@ Concept specificity, of EXACTNESS - for BOTH AI embeddings, and also the human m
 
 ### underbar SYNTAX 
 
-One step away from PLAIN_ENGLISH, is the UNDERBAR_SYNTAX words in aWORDZa.
+One step away from PLAIN_ENGLISH, is the UNDERBAR_SYNTAX words in XTRATXT.
 
 For_Short, reference as UNDERTAX.
 
 The PURPOSE of UNDERTAX, is a gateway of READABILITY for the same CONCEPTS that are less readable in ALPHATAX.
 
-> Also, these wordz are amazingly detectable by AI! 
+> Also, these wordz are amazingly detectable by AI! And by principle, still human_readable, brief, and self_descriptive.
 
 They not only signify the use of enhanced_language, but also META_FUNCTIONALITY - for each token.
 
@@ -115,11 +124,11 @@ They not only signify the use of enhanced_language, but also META_FUNCTIONALITY 
 
 Plus they act as introduction to the enhanced_language, in a subtle and elegant way.
 
-Maybe some people interpret correctly - and never even notice!
-
 ### SUPPLEMENTAL LANGUAGE 
 
-It is the specific intent for aWORDZa - to be a "SUPPLEMENTAL_LANGUAGE" over the top of English.
+It is the specific intent for XTRATXT - to be a "SUPPLEMENTAL_LANGUAGE" over the top of Plain_English.
+
+Leveraging the same way as OK.
 
 There should be zero overlap of token WORDS. All ATOMIC_TOKEN keywords are more effective for both languages - where UNIQUENESS is preserved.
 
