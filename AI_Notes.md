@@ -244,7 +244,12 @@ Splitting MEANZ off IDEAZ, dog | dogs
 Same IDEAZ diff MEANZ. ROOT and completion.
 
 ### prefix quandary:
-Example: Token, TOKENIZER, Tokenization, Tokenizing, tokenized.
+Example: Token, TOKENIZER, Tokenization, Tokenizing, tokenized,
+Tokenizers, Tokens, Tokenizations.
+
+- Tokenz, Tokenizer, Tokenization
+
+> What is that doing?
 
 ### suffix quandary 
 Tokenization modernization immunization.
