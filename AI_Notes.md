@@ -194,4 +194,22 @@ Statistical understanding of training lang
 
 Transfer learning OR fine tuning same
 
+Types of LLM
+1. Encoder only BERT
+2. Decoder only GPT llama
+3. Encoder decoder t5 bart
+
+MLP multilayer perception is each layer with hidden layers in feed forwRd architecture to solve non linear problems.
+
+BERT encoder understands text
+GPt decoder generates TEXT 
+T5 combines both seq to seq tasks
+
+Bert for text token classification 
+
+Transformer designed for TRANSLATION.
+
+
+
+
 
