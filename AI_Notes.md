@@ -257,3 +257,8 @@ WordPiece ##ization
 
 Reduces vocabulary size.
 
+
+### BPE
+
+Original Text Compress Algo
+
