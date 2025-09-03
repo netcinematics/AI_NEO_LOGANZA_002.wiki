@@ -52,6 +52,14 @@ Returns probability.
 
 How close lines intersect in embeddings.
 
+Two matrices 
+Token embed matrix - position of embedd
+Position matrix, position in query
+- combined gives meaning of text
+
+CoLA determines grammatical or not.
+
+
 Reinforcement learning rewards and penalties - trial and error
 
 From rule based systems, to probability in statistical models, matrix embedded space. Deep learning models. Tokenizer models.
@@ -64,7 +72,7 @@ Sine and cosine linear functions.
 Positional transform
 Sine for even index
 Cosine for odd index
-Normalization 
+Normalization 01
 
 NLP - human language understand 
 Convert to numbers for
@@ -174,6 +182,16 @@ Zero shot - classify with zero prior training - probability of labels of guessed
 
 NER named entity recognition 
 
+## architecture 
 
+Gpt auto regressive
+Bert auto encode
+T5 seq to seq
+
+Self supervised - no human to label data
+
+Statistical understanding of training lang 
+
+Transfer learning OR fine tuning same
 
 
