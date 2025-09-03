@@ -199,7 +199,7 @@ Types of LLM
 2. Decoder only GPT llama
 3. Encoder decoder t5 bart
 
-MLP multilayer perception is each layer with hidden layers in feed forwRd architecture to solve non linear problems.
+MLP multilayer perception is each layer with hidden layers in feed Forward architecture to solve non linear problems.
 
 BERT encoder understands text
 GPt decoder generates TEXT 
@@ -209,7 +209,27 @@ Bert for text token classification
 
 Transformer designed for TRANSLATION.
 
+### attn
 
+ATTENTION allows for relevant txt to be calculated for each word in txt.
+While decoding.
+Recurrence no longer necessary RNN.
+Attn put in transformer, not RNN.
+Sequences processed in parallel 
 
+SOLVED: long range dependency. 
+Words not weighted equally.
+Each word interacts with every other word.
+Capture context and meaning.
 
+Morphological reasoning.
 
+In hyper dimensional space 
+50000 tokens
+
+Meaning between tokens based on linear math across 12000 dimensions 
+
+EMBEDDING LAYER - only locs in matrix
+Position encoding - tells about attention. Passed to hidden layers to infer relationships and grammatical structure.
+
+Geometry captures abstract regularities of language.
