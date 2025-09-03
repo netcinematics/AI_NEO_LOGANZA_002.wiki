@@ -36,8 +36,21 @@ Transformer.
 
 - syntactic parsing
 
+- stochastic gradient descent 
+- fits line to data to determine training embed. 
+- Not all the data, just a subset to fit line.
 
+- multi layer decoder
+- multi head self attention on input
+- feedforward to output
+- token embed matrix
+- position embed matrix
 
+Softmax - activation fn sigmoid 
+Normalized between 0 and 1
+Returns probability.
+
+How close lines intersect in embeddings.
 
 Reinforcement learning rewards and penalties - trial and error
 
