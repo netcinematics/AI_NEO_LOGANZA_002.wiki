@@ -233,3 +233,27 @@ EMBEDDING LAYER - only locs in matrix
 Position encoding - tells about attention. Passed to hidden layers to infer relationships and grammatical structure.
 
 Geometry captures abstract regularities of language.
+
+### subword
+
+Middle solution between word and characters 
+
+RULE: common words NOT SPLIT, rare and long words SPLIT for ROOTS.
+
+Splitting MEANZ off IDEAZ, dog | dogs
+Same IDEAZ diff MEANZ. ROOT and completion.
+
+### prefix quandary:
+Example: Token, TOKENIZER, Tokenization, Tokenizing, tokenized.
+
+### suffix quandary 
+Tokenization modernization immunization.
+
+### linked simultaneously 
+
+Each captures dimensionality.
+
+WordPiece ##ization
+
+Reduces vocabulary size.
+
