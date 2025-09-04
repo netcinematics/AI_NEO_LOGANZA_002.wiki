@@ -244,10 +244,8 @@ Splitting MEANZ off IDEAZ, dog | dogs
 Same IDEAZ diff MEANZ. ROOT and completion.
 
 ### prefix quandary:
-
 Example: Token, TOKENIZER, Tokenization, Tokenizing, tokenized,
 Tokenizers, Tokens, Tokenizations.
-Tokenizer's.
 
 - Tokenz, Tokenizer, Tokenization
 
@@ -269,17 +267,8 @@ Reduces vocabulary size.
 
 Original Text Compress Algo
 
-Normalize, then COUNT WORDS for FREQUENCY.
+### Tokenizer library can customize 
 
-Ex:
-HuggingFace hugging face hug hugger learning learner learn, learners.
-
-Count all character pairs.
-
-
-
-### pre Tokenization 
-
-After normalization, and before txt convert to numbers 
+Normalize clean data pre-train
 
 
