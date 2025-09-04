@@ -299,6 +299,20 @@ Algorithm to tokenize.
 
 BPE, start at chars, merge most frequent, creating tokens, from most frequent pairs in corpus. Uses subword tokens for new words. Smaller VOCABULARY less UNK.
 
+### post process
+
+Changes b4 LLM.
+
+CLS - classifier, beginning. Unique. Conclusion.
+
+SEP - separator, end of sequence or different segments.
+
+### decoders
+
+Know how to go from is to input.
+
+
+
 
 
 
