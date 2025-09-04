@@ -157,7 +157,7 @@ Billions of parameters, enables general purpose.
 Can learn from PROMPT.
 In context learning.
 
-EMERGENT ABILITIES 
+### EMERGENT ABILITIES 
 
 Context windows.
 
@@ -270,5 +270,35 @@ Original Text Compress Algo
 ### Tokenizer library can customize 
 
 Normalize clean data pre-train
+
+COMPONENTS can attach.
+
+### normalized
+
+Lowercasing
+
+Keep track of mapping, of generated tokens back to input txt.
+
+Replace Regexp
+
+Bertnormalizer
+
+Sequence - combine multiple pre tokenizer.
+
+ByteLevel - use sequence. 
+
+Remaps bytes to chars.
+
+"Represent Anything with 256 tokens"
+
+### models
+
+WordLevel, BPE, WordPiece, Unigram.
+
+Algorithm to tokenize.
+
+BPE, start at chars, merge most frequent, creating tokens, from most frequent pairs in corpus. Uses subword tokens for new words. Smaller VOCABULARY less UNK.
+
+
 
 
