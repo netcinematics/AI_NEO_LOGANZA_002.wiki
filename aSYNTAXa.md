@@ -312,6 +312,42 @@ Identified by Google bert as ##postfix.
 
 I think this is better *postfix prefix*.
 
+### CONFLUENCE 
 
+The embedded space for vast numbers of new encodings, is open_range for pioneering conceptual settlement.
+
+Look at these dimensionalities of SYNTAX:
+
+[...] = ANYTXT, of a-Z, 0-9.
+
+["a...a"] = ALPHATAX, into ALPHATXT
+[..._...] = UNDERTAX, into UNDERTXT
+
+These appear as open_range, encoding space for new_dimensionalities_of_intellect. 
+
+Logic that co-exists, simultaneously and in parallel, to current human readable language.
+
+### example worksheet
+
+Look how TOKENIZERS Conjugates.
+
+Example: Token, TOKENIZER, Tokenization, Tokenizing, tokenized,
+Tokenizers, Tokens, Tokenizations.
+
+- Tokenz, Tokenizer, Tokenization
+- aTOKENZa, ATOMIC_TOKEN, ATOMIC_TOKENZ.
+
+> What is that doing?
+
+Current human LANGUAGE splits dimensionality into:
+
+- past | present
+- singular | plural
+- noun | verb | adverb
+- her | him
+- locate | UPCASE
+- unpossessed | possessive
+
+> These are not the only dimensionalities - and they are not the best!
 
 
