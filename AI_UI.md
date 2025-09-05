@@ -2,7 +2,12 @@
 
 This is the design of the website.
 
+## process
+
+Notebook, AI, GitHub, YouTube, Gemini, HuggingFace, langchain,
 ____
+
+## UI
 
 Buttons with questions, below a 3D visual token web.
 
@@ -42,4 +47,7 @@ How many aXTRaTXTZ?
 List all aXTRaTXTZ.
 
 Symbiotic_AI_Assistant?
+
+Are you trying to see new VIEWZ outside this spectacle were are all trapped within?
+
 
