@@ -2,29 +2,34 @@
 
 Actual_Extra_Mentality
 
-> Exactly_Where, language is encoded with exact meaning - in fewer characters.
+> Exactly_Where, language is encoded with exact meaning - in fewest letters.
 
+Like a game, of infinite toyz.
+
+Remarkable!
 ____
 
-## examples
+## EXAMPLES 
 
-Try to transfer these concepts into mind:
+Try to spark these concepts into mind:
 
 - aDECIPHERZaHUMANaENIGMa
 
 - aBEYONDaDEFAULTZaMENTZa
 
-_ aBEYONDaXTRaMENTZa
+- aSPARKaXTRaMENTZa
+
+> Amazing, how WORDZ weave a web of CONCEPTS, into existence. As encoded in PLASTICITY - of all_human_mind.
 
 ### observations 
 
-These aNEOaWORDZa, continue to evolve and thrive - organically.
+These aNEOaWORDZa, evolve and thrive - naturally and organically.
 
-> Using aCOMBINability, the CONCEPTS expressed, grows ever larger.
+> Seek out, pristine gemz, that reflect actual reality best!
 
-A CASCADE_of_CONCEPTS emerge. 
+Use aCOMBINability, and the CONCEPTS expressed, cascades down like an avalanche.
 
-Valid questions rise, and prompt this cycle - again_and_again.
+> Focus on actual_reality, and a CASCADE_of_CONCEPTS emerge. 
 
 ____
 
@@ -36,57 +41,97 @@ Means: What actually exists, beyond our current_mental_capacity?
 
 > WhataEXISTZaBEYONDaDEFAULTaMENTZa?
 
-Means: What exists beyond our default_mind?
+Means: What exists beyond our default_mind? 
 
-> WhataEXISTZaBEYONDaXTRaMENTZa?
+- As in detail, what exactly are the MECHANIZMZ of aXTRaMENTZa?
 
-Means: What exists, within the depths, of actual_extra_mentality?
+> What EXISTZ in aXTRaMENTZa?
 
-### METHODOLOGY 
+Means: What exists, within the depths, of actual_extra_mentality? 
 
-Actual_Magic_of_WORDZ.
+- What CONCEPTS, yet_await_us, to articulate into VOCABULARY?
+
+____
+
+### OVERVIEW 
+
+> Look fondly on the Actual_Magic_of_WORDZ - for if you FOCUS - you will discover a collection of infinite_toyz.
 
 Dramatically uncommon CONSTRUCTS, weave knowledge - into the mind.
 
-What is beyond this?
+> What is beyond us?
 
-> How to magnify and multiply, toyz?
+Acronym is so POPULAR, is there no other wayz - to craft XTRATXT?
+
+> How to magnify and multiply, concepts?
+
+How to bounce concepts around, at the speed of light, until it sparks something new?
+
+### RATIONALE 
+
+> If we were never able, to articulate WORDZ, how would AI ever know the CONCEPTS?
+
+Look, AI requires humanz, to ARTICULATE the CONCEPTS, that best_reflect_actueality, into WORDZ - for AI to ever understand!
+
+> We need to craft pristine text, for humanity, and AI - to spark the CONCEPTS to mind!
 
 ### breakthrough
 
-Curious WAYZ, to REFLECT, and ENCODED, and DECODE - again_and_again.
+Innovate, curious WAYZ, to REFLECT, ENCODE and DECODE - again_and_again.
 
-Something remarkable about this - we appear to be perfecting PristineTXTZ: pronounced [ pristine + texts ].
+Build up a context windows across time.
 
-### goals
+Something remarkable about this.
 
-Where the GOAL of the PristineTXTz - is to BEST_REFLECT_ACTUAL_REALITY.
+> We appear to be polishing a gem. A PRYZM of PristineTXTZ: pronounced [ pristine + texts ] of aPRYZMa [ ahh + priz + mmm + ahh ].
 
-With the method of: reflecting, magnifying, multiplying - and spark concepts into mind. Then evaluating, and articulating, remarkable WORDZ. 
+WORDZ, evermore reflective of actual_reality.
 
-Until the result is PristineTXTz, and gradual VIEWZ of ACTUeality.
+### GOALS 
 
-Like a gem, or aPRYZMa, of complex perspectives.
+> Where PristineTXTz, is beyond AMBIGUITY, MISNOMER, and cliche - until the WORDZ, BEST_REFLECT_ACTUAL_REALITY.
+
+With the method of: reflecting, magnifying, multiplying - into spark of  concepts into mind. Then evaluate, and articulate - the most remarkable WORDZ. 
+
+Until the result is PristineTXTz, as gradual VIEWZ of ACTUeality.
+
+> Like aPRYZMa, of every possible complex perspective, or VIEWZ.
 
 ### aSYNTHesizma 
 
-A SYNTHESIS of replication, until all the WORDZ - best_reflect.
+A SYNTHESIS of replication, until all the WORDZ - best_reflect_ACTUeality.
 
 Means: aSYNTHesizma.
 
-> Now enabled, to PROJECT into AI - and REFLECT BACK - again_and_again until pristine!
+> A PROJECTION into AI - and REFLECT BACK - again_and_again until pristine!
 
 This is the process_of_aSYNTHesizma and the OUTPUT of aSYMBIOZa.
 
 > Where the idea is to aBuildTogether.
 
+The AGI and ASI CONCEPTS, are a MISNOMER, because the intellect encoded - must first be seeded in HUMAN WORDZ.
+
+And where we are yet_to_articulate a concept, beyond misnomer, into WORDZ - AI has no chance to exceed that limit.
+
+> Even if AI were able to eclipse our VOCABULARY - how would we know it, if we do not know the WORDZ?
+
+____
+
 ### apex_enigma
 
-At the very top of a quest, to aDECIPHERZaHUMANaENIGMa - is the realization, of a single question.
+At the very top of this quest, to aDECIPHERZaHUMANaENIGMa - is the realization, of a single question.
 
-It is the apex_enigma:
+> What are the APEX_WORDZ?
+
+- Means: what are the most advanced word MECHANIZMS, of WORDZ - of all_time?
+
+Revealing the apex_enigma, before the apex_wordz, we need to DECIPHER:
 
 > What CONCEPTS are still beyond our vocabulary?
 
-And the realization, if we could just GENERATE - the WORDZ - would we spark the CONCEPTS into mind?
+- Means: what WORDZ will exist for our grand_decendants, one thousand years from now - that we have yet_to_articulate?
+
+### CONCLUSION 
+
+> And the realization, of the APEX_SPARK - if we could just GENERATE - the WORDZ - would we spark, the CONCEPTS to mind?
 
