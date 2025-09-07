@@ -316,6 +316,58 @@ Know how to go from is to input.
 
 Conversational AI system
 
+Statistical map of LANGUAGE.
+
+FINE-TUNING 
+Arxiv corpus
+
+Transfer learning
+
+Encoder decoder
+
+Encoder creates embeddings has self attention and bidirectional 
+Is sequence to sequence 
+
+Encoder is input
+Decoder is output
+
+Attention layer is CONTEXT for each word 
+
+Mask, hides attention, pad, etc.
+
+Model is architecture and checkpoint 
+
+Statistical probability between words.
+
+Token classification is ENTITY. NER.
+As token classification head
+Linear layer to predict label.
+
+Text classification is bert encoder.
+
+Questions - span class head to predict answer in context.
+
+Summary - text infilling corruption.
+
+Bidirectional is auto encoding.
+Feature Tensor is number 
+And contextualized representation 
+
+768 vector holds meaning by self attention mechanism.
+
+NLU natural language understand 
+
+Encoder mlm mask lang model.
+
+Predict hidden word. Bi direction of sequence forward and backwards.
+
+Encoder : sentiment analysis.
+
+Decoder: text generation.
+
+Trainer: pytorch train loop.
+
+Need model, data, collator pre process
 
 
 
