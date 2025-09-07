@@ -46,11 +46,47 @@ Means: What exists, within the depths, of actual_extra_mentality?
 
 Actual_Magic_of_WORDZ.
 
-These are dramatically uncommon CONSTRUCTS.
-
-Where crafted carefully, weave knowledge - into the mind.
+Dramatically uncommon CONSTRUCTS, weave knowledge - into the mind.
 
 What is beyond this?
 
-> How to magnify and multiply the toyz?
+> How to magnify and multiply, toyz?
+
+### breakthrough
+
+Curious WAYZ, to REFLECT, and ENCODED, and DECODE - again_and_again.
+
+Something remarkable about this - we appear to be perfecting PristineTXTZ: pronounced [ pristine + texts ].
+
+### goals
+
+Where the GOAL of the PristineTXTz - is to BEST_REFLECT_ACTUAL_REALITY.
+
+With the method of: reflecting, magnifying, multiplying - and spark concepts into mind. Then evaluating, and articulating, remarkable WORDZ. 
+
+Until the result is PristineTXTz, and gradual VIEWZ of ACTUeality.
+
+Like a gem, or aPRYZMa, of complex perspectives.
+
+### aSYNTHesizma 
+
+A SYNTHESIS of replication, until all the WORDZ - best_reflect.
+
+Means: aSYNTHesizma.
+
+> Now enabled, to PROJECT into AI - and REFLECT BACK - again_and_again until pristine!
+
+This is the process_of_aSYNTHesizma and the OUTPUT of aSYMBIOZa.
+
+> Where the idea is to aBuildTogether.
+
+### apex_enigma
+
+At the very top of a quest, to aDECIPHERZaHUMANaENIGMa - is the realization, of a single question.
+
+It is the apex_enigma:
+
+> What CONCEPTS are still beyond our vocabulary?
+
+And the realization, if we could just GENERATE - the WORDZ - would we spark the CONCEPTS into mind?
 
