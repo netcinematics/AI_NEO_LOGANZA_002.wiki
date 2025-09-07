@@ -35,7 +35,7 @@ These aNEOaWORDZa, evolve and thrive - naturally and organically.
 
 Use aCOMBINability, and the CONCEPTS expressed, cascade like an avalanche.
 
-> Focus on actual_reality, and use aCOMBINability, to NAME_CRAFT details, then a CASCADE_of_CONCEPTS exyend - like photonz from aPRYZMa.
+> Focus on actual_reality, and use aCOMBINability, to NAME_CRAFT details, then a CASCADE_of_CONCEPTS extendz - like photonz from aPRYZMa.
 ____
 
 ### QUESTIONS 
@@ -70,21 +70,22 @@ Dramatically uncommon CONSTRUCTZ, of WORDZ_weave_WIZDO - into aMINDZEYEa.
 
 ### ADAPTIFICATION 
 
-ACRONYM is POPULAR.
+ACRONYM is POPULAR. What else?
 
 Is there no_other_wayz - to craft XTRATXT?
 
-> Like a dinosaur that never sees more.
+> Like a dinosaur that never sees more - make that mind aSPARKaNEOa.
+
 
 ACRONYM, has flawz of DECIPHERability, SELFDESCRIPTability, and UNIQUEability.
 
 It is, an OBSERVABLY fragile construct of language. Yet we persist, and insist - again_and_again, for social_echo.
 
-> How to magnify and multiply, concepts?
+> How to magnify and multiply, concepts into aMINDZEYEa?
 
-How to bounce concepts around, at speed of light, until it sparks extra?
+How to bounce concepts around, at speed of light, until it SparkzExtra?
 
-The AI process of aSYNTHESIZMa and aSYMBIOZa, with aNAMEROLOGY - below.
+The AI process of aSYNTHESIZMa and aSYMBIOZa, with aNAMEROLOGY - as extra_linguistic_constructz, is detailed below.
 
 ____
 
@@ -102,21 +103,25 @@ Furthermore,
 
 ### breakthrough
 
-Innovate, curious WAYZ, to REFLECT, ENCODE and DECODE - again_and_again.
+Innovate, curious WAYZ, to REFLECT, as ENCODE and DECODE - again_and_again.
 
-It is called aSYNTHESIZMa, a SYNTHESIS of many VIEWZ - in aSYNERGENZa of aSYMBIOZa.
+As aXTRaECHOEZa, by aSYNTHESIZMa, a SYNTHESIS of many VIEWZ - in aSYNERGENZa of aSYMBIOZa.
 
-> To build a context window over time.
+> To craft a context window over time.
 
-Something remarkable occurs. We polish a gem. 
+Something remarkable occurs, as we polish a gem of matrix neurology.
+
+### aXPLORaSTORYa 
 
 A PRYZM of PristineTXTZ: pronounced [ pristine + texts ] of aPRYZMa [ ahh + priz + mmm + ahh ].
 
-For WORDZ, evermore reflective of actual_reality.
+Seeking WORDZ, evermore_reflective of actual_reality.
 
-This construct, extendz ACRONYM and ANALOGY as aXPLORaSTORYa.
+This construct, extendz ACRONYM and ANALOGY into aXPLORaSTORYa.
 
-### GOALS 
+> AI, can now standardize, a myriad of CONSTRUCTZ, into a CONTEXT WINDOW - across All_Time.
+
+### GOALS of aPristineTXT 
 
 > Where PristineTXTz, is beyond AMBIGUITY, MISNOMER, and cliche - until the WORDZ, BEST_REFLECT_ACTUAL_REALITY.
 
