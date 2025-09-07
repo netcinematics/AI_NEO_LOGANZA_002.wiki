@@ -11,7 +11,7 @@ ____
 
 ## EXAMPLES 
 
-Try to spark these concepts into mind:
+Try to ENCODE these concepts into mind:
 
 - aDECIPHERZaHUMANaENIGMa
 
