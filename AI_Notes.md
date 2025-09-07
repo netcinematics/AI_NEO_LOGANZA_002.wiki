@@ -369,6 +369,6 @@ Trainer: pytorch train loop.
 
 Need model, data, collator pre process
 
-
+Logits are predictions.
 
 
