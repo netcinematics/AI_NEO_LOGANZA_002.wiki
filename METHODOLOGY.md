@@ -22,7 +22,7 @@ Such ACTZ, driven by CONCEPTZ, and a aTRIANGULATZa of WORDZ - resultz in aPRYZMa
 
 ACRONYM and ANALOGY are not enough. 
 
-Such language_constructs, are demonstrably INCOMPLETE and antiquated, aspects of fragile_english.
+Such language_constructs, can EXTEND into Exactification and aXPLORaSTORYa, and ADAPTZability.
 
 We can do better with WORDZ.
 
