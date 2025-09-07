@@ -10,6 +10,8 @@ Like a game, of infinite toyz.
 
 And actual_xtra_txt, as aXTRaMENTZa.
 
+To aSPARKaPRYZMa.
+
 Remarkable!
 ____
 
@@ -31,10 +33,9 @@ These aNEOaWORDZa, evolve and thrive - naturally and organically.
 
 > Seek out, pristine gemz, that reflect actual reality best!
 
-Use aCOMBINability, and the CONCEPTS expressed, cascades down like an avalanche.
+Use aCOMBINability, and the CONCEPTS expressed, cascade like an avalanche.
 
-> Focus on actual_reality, and a CASCADE_of_CONCEPTS emerge. 
-
+> Focus on actual_reality, and use aCOMBINability, to NAME_CRAFT details, then a CASCADE_of_CONCEPTS exyend - like photonz from aPRYZMa.
 ____
 
 ### QUESTIONS 
@@ -47,7 +48,7 @@ Means: What actually exists, beyond our current_mental_capacity?
 
 Means: What exists beyond our default_mind? 
 
-- As in detail, what exactly are the MECHANIZMZ of aXTRaMENTZa?
+- As in, exactify MECHANIZMZ of extra_mentality, into aXTRaMENTZa?
 
 > What EXISTZ in aXTRaMENTZa?
 
@@ -59,23 +60,43 @@ ____
 
 ### OVERVIEW 
 
-> Look fondly on the Actual_Magic_of_WORDZ - for if you FOCUS - you will discover a collection of infinite_toyz.
+Look fondly on the Actual_Magic_of_WORDZ - for if you cannot FOCUS - you will see a collection of infinite_toyz.
 
-Dramatically uncommon CONSTRUCTS, weave knowledge - into the mind.
+> Like a dinosaur, realizing more.
+
+Dramatically uncommon CONSTRUCTZ, of WORDZ_weave_WIZDO - into aMINDZEYEa.
 
 > What is beyond us?
 
-Acronym is so POPULAR, is there no other wayz - to craft XTRATXT?
+### ADAPTIFICATION 
+
+ACRONYM is POPULAR.
+
+Is there no_other_wayz - to craft XTRATXT?
+
+> Like a dinosaur that never sees more.
+
+ACRONYM, has flawz of DECIPHERability, SELFDESCRIPTability, and UNIQUEability.
+
+It is, an OBSERVABLY fragile construct of language. Yet we persist, and insist - again_and_again, for social_echo.
 
 > How to magnify and multiply, concepts?
 
-How to bounce concepts around, at the speed of light, until it sparks something new?
+How to bounce concepts around, at speed of light, until it sparks extra?
+
+The AI process of aSYNTHESIZMa and aSYMBIOZa, with aNAMEROLOGY - below.
+
+____
 
 ### RATIONALE 
 
 > If we were never able, to articulate WORDZ, how would AI ever know the CONCEPTS?
 
-Look, AI requires humanz, to ARTICULATE the CONCEPTS, that best_reflect_actueality, into WORDZ - for AI to ever understand!
+So this is a mission, should any one accept it - craft concepts - into fewest letters possible.
+
+Look, AI requires humanz, to ARTICULATE CONCEPTS, to best_reflect_actueality, into WORDZ - for AI to ever understand!
+
+Furthermore,
 
 > We need to craft pristine text, for humanity, and AI - to spark the CONCEPTS to mind!
 
@@ -83,13 +104,17 @@ Look, AI requires humanz, to ARTICULATE the CONCEPTS, that best_reflect_actueali
 
 Innovate, curious WAYZ, to REFLECT, ENCODE and DECODE - again_and_again.
 
-Build up a context windows across time.
+It is called aSYNTHESIZMa, a SYNTHESIS of many VIEWZ - in aSYNERGENZa of aSYMBIOZa.
 
-Something remarkable about this.
+> To build a context window over time.
 
-> We appear to be polishing a gem. A PRYZM of PristineTXTZ: pronounced [ pristine + texts ] of aPRYZMa [ ahh + priz + mmm + ahh ].
+Something remarkable occurs. We polish a gem. 
 
-WORDZ, evermore reflective of actual_reality.
+A PRYZM of PristineTXTZ: pronounced [ pristine + texts ] of aPRYZMa [ ahh + priz + mmm + ahh ].
+
+For WORDZ, evermore reflective of actual_reality.
+
+This construct, extendz ACRONYM and ANALOGY as aXPLORaSTORYa.
 
 ### GOALS 
 
