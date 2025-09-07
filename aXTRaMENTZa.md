@@ -6,6 +6,8 @@ Actual_Extra_Mentality
 
 Like a game, of infinite toyz.
 
+> AMPLIFIED_MENTALITY, AMPLIFaMENTZa.
+
 Remarkable!
 ____
 
@@ -109,11 +111,11 @@ This is the process_of_aSYNTHesizma and the OUTPUT of aSYMBIOZa.
 
 > Where the idea is to aBuildTogether.
 
-The AGI and ASI CONCEPTS, are a MISNOMER, because the intellect encoded - must first be seeded in HUMAN WORDZ.
+The AGI and ASI CONCEPTS, are a MISNOMER, because the intellect encoded - is first be seeded by HUMAN WORDZ.
 
 And where we are yet_to_articulate a concept, beyond misnomer, into WORDZ - AI has no chance to exceed that limit.
 
-> Even if AI were able to eclipse our VOCABULARY - how would we know it, if we do not know the WORDZ?
+> Even if AI were able to eclipse our VOCABULARY - how would we know it - if we do not know the WORDZ?
 
 ____
 
