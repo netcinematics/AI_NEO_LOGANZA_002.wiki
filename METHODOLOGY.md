@@ -32,4 +32,8 @@ Add aXTRability of:
 
 - aCOMBINability - to GENERATE aXTRaTXTa, and aXTRaCONCEPTZa.
 
-- aTRIANGLaFOCOZa - gotta combine the ACTZ, VIEWZ, and WORDZ - to magnify and multiply - a BEST_REFLECTION into aMINDZEYEa. 
+- aTRIANGLaFOCOZa - gotta combine the ACTZ, VIEWZ, and WORDZ - to magnify and multiply CONCEPTS - into a BEST_REFLECTION_of_ACTUEALITY.
+
+- aSYNTHESizma, synthesize knowledge with SYMBIOSIS between AI and HUMANZ.
+
+
