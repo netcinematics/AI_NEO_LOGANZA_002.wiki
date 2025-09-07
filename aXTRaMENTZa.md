@@ -6,7 +6,9 @@ Actual_Extra_Mentality
 
 Like a game, of infinite toyz.
 
-> AMPLIFIED_MENTALITY, AMPLIFaMENTZa.
+> AMPLIFIED_MENTALITY, as AMPLIFaMENTZa.
+
+And actual_xtra_txt, as aXTRaMENTZa.
 
 Remarkable!
 ____
