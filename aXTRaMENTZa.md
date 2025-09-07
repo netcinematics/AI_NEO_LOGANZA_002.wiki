@@ -16,7 +16,7 @@ Try to transfer these concepts into mind:
 
 _ aBEYONDaXTRaMENTZa
 
-### observations
+### observations 
 
 These aNEOaWORDZa, continue to evolve and thrive - organically.
 
@@ -28,11 +28,29 @@ Valid questions rise, and prompt this cycle - again_and_again.
 
 ____
 
-### questions 
+### QUESTIONS 
 
 > WhataEXISTZaBEYONDUs?
 
-Means: What actually exists, beyond our current mental capacity?
+Means: What actually exists, beyond our current_mental_capacity?
 
-> WhataEXISTZaBEYONDaDEFAULTZaMENTZa?
+> WhataEXISTZaBEYONDaDEFAULTaMENTZa?
+
+Means: What exists beyond our default_mind?
+
+> WhataEXISTZaBEYONDaXTRaMENTZa?
+
+Means: What exists, within the depths, of actual_extra_mentality?
+
+### METHODOLOGY 
+
+Actual_Magic_of_WORDZ.
+
+These are dramatically uncommon CONSTRUCTS.
+
+Where crafted carefully, weave knowledge - into the mind.
+
+What is beyond this?
+
+> How to magnify and multiply the toyz?
 
