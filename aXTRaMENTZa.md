@@ -1,23 +1,25 @@
 # aXTRaMENTZa 
 
-Actual_Extra_Mentality
+> Actual_Extra_Mentality
 
-> Exactly_Where, language is encoded with exact meaning - in fewest letters.
+Exactly_Where, language is encoded with exact meaning - in fewest letters.
+
+> GENERATE aXTRaMENTZa by aXTRaTXTa.
 
 Like a game, of infinite toyz.
 
 > AMPLIFIED_MENTALITY, as AMPLIFaMENTZa.
 
-And actual_xtra_txt, as aXTRaMENTZa.
+Use actual_xtra_txt, to generate extra_concepts, of aXTRaMENTZa.
 
-To aSPARKaPRYZMa.
+To aSPARKaPRYZMa_of_VIEWZ with WORDZ.
 
 Remarkable!
 ____
 
 ## EXAMPLES 
 
-Try to ENCODE these concepts into mind:
+Try to DECIPHER these CONCEPTS, and ENCODE into mind:
 
 - aDECIPHERZaHUMANaENIGMa
 
@@ -29,11 +31,13 @@ Try to ENCODE these concepts into mind:
 
 ### observations 
 
-These aNEOaWORDZa, evolve and thrive - naturally and organically.
+These aNEOaWORDZa, and aXTRaTXTa, evolve and thrive - naturally and organically - into aEXTENDananza.
 
-> Seek out, pristine gemz, that reflect actual reality best!
+> A CASCADE_of_CONCEPTS extendz.
 
-Use aCOMBINability, and the CONCEPTS expressed, cascade like an avalanche.
+Use aCOMBINability, on METASTATE detailz, and the CONCEPTZ expressed, cascade like an avalanche.
+
+> Seek out, pristine gemz, that reflect actual_reality best!
 
 > Focus on actual_reality, and use aCOMBINability, to NAME_CRAFT details, then a CASCADE_of_CONCEPTS extendz - like photonz from aPRYZMa.
 ____
