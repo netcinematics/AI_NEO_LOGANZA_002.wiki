@@ -12,5 +12,5 @@ Generate math cover
 
 5 things about yourself header sub title different fonts
 
-Innovative, Intense, Cosmic, Creative, 
+Innovative, Intrepid, Cosmic, Creative, Adaptive 
 
