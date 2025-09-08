@@ -122,6 +122,8 @@ Zero shot - classify with zero prior training - probability of labels of guessed
 
 NER named entity recognition 
 
+Hyperparams control FINE-TUNING.
+Learning rate batch size epoch 
 
 
 
