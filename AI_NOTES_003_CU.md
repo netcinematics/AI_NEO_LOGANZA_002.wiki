@@ -28,4 +28,20 @@ Continue adding to video
 
 Microsoft sora through bing
 
-HeyGen create avatat
+HeyGen create Avatar 
+
+Lambda gpu cloud.
+
+Deep mind 
+
+lambda.ai/papers
+
+Genie 3 AI games. SIMA.
+
+Domain randomization training.
+
+Specialist and generalist
+
+Generalist better than specialist 
+
+OpenAI openGPT model lambda gpu xloud
