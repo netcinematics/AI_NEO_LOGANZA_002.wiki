@@ -1,4 +1,6 @@
-CU certificate 
+# CU certificate 
+
+## day 1
 
 Midjourney dalle 3 Nano Banana
 Image gamma.com.ai ppt graph viz
@@ -14,3 +16,16 @@ Generate math cover
 
 Innovative, Intrepid, Cosmic, Creative, Adaptive 
 
+## day 2
+
+Runway - video, pika, in video.ai
+
+NotebookLM - research GOOGLE based on docs to generate video.
+
+Notebook LM - many sources to make vid.
+
+Continue adding to video
+
+Microsoft sora through bing
+
+HeyGen create avatat
