@@ -50,4 +50,4 @@ OpenAI openGPT model lambda gpu xloud
 
 Akool voice.
 
-Soundful suno music generation 
+Soundful suno udio music generation 
