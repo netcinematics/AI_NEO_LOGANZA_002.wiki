@@ -45,3 +45,9 @@ Specialist and generalist
 Generalist better than specialist 
 
 OpenAI openGPT model lambda gpu xloud
+
+### day 3 audio
+
+Akool voice.
+
+Soundful
