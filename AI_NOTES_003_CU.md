@@ -51,3 +51,12 @@ OpenAI openGPT model lambda gpu xloud
 Akool voice.
 
 Soundful suno udio music generation 
+
+### day 4 RESEARCH 
+
+Scite, scholarcy, perplexity
+
+Semantic scholar, elicit,
+Research rabbit, connected papers.
+Litmaps.
+
