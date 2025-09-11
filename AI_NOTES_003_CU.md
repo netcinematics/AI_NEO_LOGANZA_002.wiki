@@ -53,10 +53,14 @@ Akool voice.
 Soundful suno udio music generation 
 
 ### day 4 RESEARCH 
-
+NotebookLM 
 Scite, scholarcy, perplexity
 
 Semantic scholar, elicit,
 Research rabbit, connected papers.
 Litmaps.
+
+WebLLM - cache LLM.
+
+
 
