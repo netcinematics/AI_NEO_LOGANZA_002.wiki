@@ -88,5 +88,14 @@ Entropy.
 6. O2 + I2 = 03
 7 repeat
 
+Post conditioning.
+Anchoring.
+Seed documents.
+Compare and CONTRAST papers.
+Generate image
+Explore
+System heavy lifting.
+
+5 prod ideas.
 
 
