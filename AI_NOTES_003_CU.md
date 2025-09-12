@@ -64,3 +64,13 @@ WebLLM - cache LLM.
 
 ### day 5
 
+Vibe coding agentic coding tools.
+
+Screenshot - fix this, learn as build.
+
+Cursor lovable bolt.
+
+Seeding - and doc, splice new CONCEPTS.
+
+Clouds of vectors 
+
