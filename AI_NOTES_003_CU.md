@@ -74,3 +74,19 @@ Seeding - and doc, splice new CONCEPTS.
 
 Clouds of vectors 
 
+Sequential prompting - output to input.
+
+Recursion. Staking. Mountain climbing gear.
+
+Entropy. 
+
+1. Seq prompt
+2. Define job
+3. Create sequence 
+4. Recurse sequence 
+5. I1 + O1 = O2
+6. O2 + I2 = 03
+7 repeat
+
+
+
