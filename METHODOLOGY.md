@@ -4,7 +4,7 @@ Dear Humanz, aXPLORa:
 
 - Myriad of Linguistic_MECHANIZMS,
 
-- Called TXT_MECHANIZMS.
+- Called TXT_MECHANIZMS or TXT, or aTXTa.
 
 - aSEEKYaXTRaTXTa,
 
@@ -35,5 +35,21 @@ Add aXTRability of:
 - aTRIANGLaFOCOZa - gotta combine the ACTZ, VIEWZ, and WORDZ - to magnify and multiply CONCEPTS - into a BEST_REFLECTION_of_ACTUEALITY.
 
 - aSYNTHESizma, synthesize knowledge with SYMBIOSIS between AI and HUMANZ.
+
+____
+
+## aSYNTHESIZMa 
+
+We need many VARIATIONS of TXT.
+
+- plain English DOC_Raw, 
+
+- markdown conversion MD_Raw,
+
+- AI conversion AI_Raw,
+
+- AI JSON JS_XTRA,
+
+- aXTRaTXTa 
 
 
