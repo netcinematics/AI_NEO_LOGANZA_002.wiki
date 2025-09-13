@@ -36,6 +36,9 @@ Add aXTRability of:
 
 - aSYNTHESizma, synthesize knowledge with SYMBIOSIS between AI and HUMANZ.
 
+A feedforward_loop of EverBetter_Logix.
+
+
 ____
 
 ## aSYNTHESIZMa 
