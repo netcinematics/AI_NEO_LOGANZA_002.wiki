@@ -23,7 +23,9 @@ Look, actual_extra_ability is a VIGOROUS_FOCUS. As aCHOIZEa of ADAPTability, to 
 
 This UNSEEN, strange_nature of DOUBLE_FOCUS, is to move aMINDZEYEa to aCanSee - actual_extra_VIEWZ.
 
-> To see, the other side of a closed door, you need a concept to spark into mind - to gaze though the keyhole!
+To see, the other side of a closed door, you need a concept to spark into mind - to gaze though the keyhole!
+
+> In AGE_of_AI, some will choose to... gaze though the keyhole, at our future.
 
 Such ACTZ, of methodology, driven by a FOCUS_on_CONCEPTZ, enables aTRIANGULATZa of WORDZ, into  aSYNTHESIZMa - and resultz in aPRYZMaHUMANZa.
 
@@ -31,15 +33,17 @@ Such ACTZ, of methodology, driven by a FOCUS_on_CONCEPTZ, enables aTRIANGULATZa 
 
 ### METHODOLOGY
 
->  are not enough. 
+> ACRONYM an ANALOGY are not enough. 
 
-Such language_constructs, are limited and exhibit obvious aFLAWZaDECIPHERability, and aFLAWZaSELFDESCRIPTability.
+Such language_constructs, are limited and exhibit obvious logic_flawz of: aFLAWZaDECIPHERability, and aFLAWZaSELFDESCRIPTability.
 
-ACRONYM, ANALOGY, and MISNOMER, can EXTEND into aBetteraWordza and aXTRability, with: ADAPTZability of aEXACTification, aReNamification,  aXPLORaSTORYa, and many more.
+ACRONYM, ANALOGY, and MISNOMER, can EXTEND into aBetteraWordza and aXTRability.
 
-This copious_corpus, for AI hybrid, symbiotic, and supplemental LANGUAGE.
+With: ADAPTZability of aEXACTification, aReNamification, also aXPLORaSTORYa, aWORDZaMATHZa, and many more.
 
-> Shows we can do better with WORDZ.
+This copious_corpus, of AI_Hybrid_Language, is symbiotic, and supplemental, non_distructive, non_disruptive, with non_replacement principles.
+
+> We can do better with WORDZ.
 
 ____
 
@@ -84,4 +88,31 @@ We need many VARIATIONS of TXT.
 
 - aXTRaTXTa 
 
+### process of aXTRability.
 
+For AI, a CONTINUOUS LEARNING process, is proven possible with GEMINI.
+
+It is called aSYNTHESIZMa which is the synthesis of many tools to continuously generate aXTRaTXTa, aXTRaMENTZa, aXTRaTellecta and AXI.
+
+So a pipeline_of_AXI, is currently under construction, and will probably always be changing.
+
+We explore interactions between Google Docs, which can be automatically updated by GitHub Wiki. 
+
+Then manual tooling, into vast_corpus, of same_concepts_in_many_formats. 
+
+Which can then be "seeded" into CONTEXT, for additional AI generation.
+
+And a HUMAN_FEEDFORWARD_MECHANISM, of incorporating the AI clarifications, back at the top of the cycle, the GirHub wiki - to flow through Google Docs and DOWNSTREAM_MECHANISMS.
+
+Including AUTOMATED_DOWNSTREAM_MECHANISMS, which continually update vast_corpus, I eventually at agent level.
+
+Using MULTI_MAPZ!
+
+Like separating all ALPHA_TAX, ZETA_TAX and UNDER_TAX into EXTRA_TXT_MAPS.
+
+Also, UNK_LIST, can be maintained.
+
+With CONFIRMED_DEF_MAPS.
+
+With Q & A AI_RESP_MAPS.
+ 
