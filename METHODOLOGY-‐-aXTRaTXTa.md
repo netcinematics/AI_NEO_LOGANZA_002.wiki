@@ -120,12 +120,18 @@ With Q & A AI_RESP_MAPS.
 
 - aSYNTAXa: description of SYNTAX rules.
 
-- aWORDZa: ATOMIC_TOKEN_MAPZ, all alpha, zeta, underbar - list.
+- aMAPZaWORDZa: ATOMIC_TOKEN_MAPZ, all alpha, zeta, underbar - list.
 
-- aMECHANIZMa: MAP of all mechanisms beyond ACRONYM, ANALOGY, and CLICHE. 
+- aMAPZaMECHANIZMa: MAP of all mechanisms beyond ACRONYM, ANALOGY, and CLICHE. 
 
-- aINDEXaFLAWZa: aLogixaFlawza_MAPZ, including MISNOMER of: Truth_Concept, Belief_Concept, Entropy, CLICHE.
+- aMAPZaFLAWZa: aLogixaFlawza_MAPZ, including MISNOMER of: Truth_Concept, Belief_Concept, Entropy, CLICHE.
 
-- 
+- RAW_TXT: Raw journal entry of CONCEPTZ in GitHub, as markdown.
+
+- AI_aREFLECTZa: Reflections from AI, reworded in supplemental text.
+
+- AI_aCORPORa: all texts combined by AI text tools.
+
+- aXTRaTXTa: PristineTXTz for web consumption - Google Drive API.
 
 
