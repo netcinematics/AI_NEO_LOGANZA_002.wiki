@@ -116,3 +116,16 @@ With CONFIRMED_DEF_MAPS.
 
 With Q & A AI_RESP_MAPS.
  
+- aSYMBOLZa: label maps of special tokens, for WORDMATHZ.
+
+- aSYNTAXa: description of SYNTAX rules.
+
+- aWORDZa: ATOMIC_TOKEN_MAPZ, all alpha, zeta, underbar - list.
+
+- aMECHANIZMa: MAP of all mechanisms beyond ACRONYM, ANALOGY, and CLICHE. 
+
+- aINDEXaFLAWZa: aLogixaFlawza_MAPZ, including MISNOMER of: Truth_Concept, Belief_Concept, Entropy, CLICHE.
+
+- 
+
+
