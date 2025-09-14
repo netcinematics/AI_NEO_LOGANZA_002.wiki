@@ -21,11 +21,11 @@ A crucial focus, is to seek out and explore a myriad of TXT_aMECHANIZMa that (gr
 - Meanz, actually apply many mechanizms_of_mind, reflected by AI, into aSYMBIOZa, generative of aXTRaTXTa - which is AXI [for both AI and HUMANZ].
 
 
-### aXTRaDEFINza: meanz, 
+### aXTRaDEFINZa: meanz, 
 
 Look_at_How, actual_extra_ability is a VIGOR_US_FOCUZ. As aCHOIZEa of ADAPTability, to add MECHANIZMS, so as to reliably - SPARK_EPIPHANY, into a CASCADE_of_CONCEPTS into mind.
 
-> Else it will aNeveraSparkza.
+> Else, aNeveraSparkza, and aNeveraKnowza.
 
 This UNSEEN, strange_nature of DOUBLE_FOCUS, is to move aMINDZEYEa to aCanSee - actual_extra_VIEWZ.
 
@@ -138,6 +138,8 @@ With Q & A AI_RESP_MAPS.
 
 - AI_aCORPORa: all texts combined by AI text tools.
 
+- AI_NEOz: new vocabulary, not previously seen, needs human VOCABz, and QNAz, etc. 
+
 - aXTRaTXTa: PristineTXTz for web consumption - Google Drive API.
 
 ## CONTINUOUS LEARNING | AGENTIC process | AUTO_CORPUS:
@@ -155,9 +157,11 @@ With Q & A AI_RESP_MAPS.
 - AI_DATA_MAPz _METAz
 - COUNT_MAPz   _CNTz
 - UNK_MAPz     _UNKz
-- SYMBOLz      _SYMBz
-- SYNTAXz      _TAXz
-- XTRAz        _XTRAz
+6. Generate derivative _aXTRAz:
+- aSYMBOLz      _SYMBz
+- aSYNTAXz      _TAXz
+- aNEOz         _NEOz
+- aXTRAz        _XTRAz
 
 ### How to edit?
 
