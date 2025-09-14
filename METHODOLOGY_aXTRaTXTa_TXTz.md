@@ -136,15 +136,22 @@ With Q & A AI_RESP_MAPS.
 
 ### CONTINUOUS LEARNING of AUTO_CORPUS AGENTICz process:
 
-1. Seed AI with _RAWz
-2. Generate REFLECTz as _REFz
-3. Edit _REFz & _RAWz 
-4. Seed _REFz & _RAWz to _AUTO
-5. _AUTO files batch process:
-- VOCAB_MAPz
-- QnA_MAPz
-- AI_DATA_MAPz
-- COUNT_MAPz
-- UNK_MAPz
+> TXTz -> REFz -> AUTOz -> XTRAz.
 
-> How to edit)
+1. Seed AI with human _TXTz
+2. Generate REFLECTz as ai _REFz
+3. Edit _REFz & _RAWz (exactify)
+4. Seed _REFz & _RAWz to _AUTO
+5. _AUTO process, output files to:
+- VOCAB_MAPz   _VOCABz
+- QnA_MAPz     _QNAz
+- AI_DATA_MAPz _METAz
+- COUNT_MAPz   _CNTz
+- UNK_MAPz     _UNKz
+- SYMBOLz      _SYMBz
+- SYNTAXz      _TAXz
+- XTRAz        _XTRAz
+
+> How to edit?
+
+- new file override, also pre_batch edit.
