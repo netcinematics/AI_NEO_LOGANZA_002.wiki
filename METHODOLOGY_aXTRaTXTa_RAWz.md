@@ -1,23 +1,29 @@
-# aXTRa METHODOLOGY
+# aXTRaTXTa METHODOLOGY
 
 Dear Humanz, aXPLORa: 
 
 - Myriad of Linguistic_MECHANIZMS,
 
-- Called TXT_MECHANIZMS or TXT, or aTXTa.
+- Called TXT_MECHANIZMS, 
 
-- aSEEKYaXTRaTXTa,
+- * Generate TXTz [texts], or actual_extra_text, or aTXTa.
 
-- Meanz, actually_seek_extra_concepts.
+- Combine with various AI_REFLECTIONz.
 
-A crucial focus, is to seek out and articulate a myriad aMECHANIZMaMENTZa.
+- Output aXTRaTXTa.
 
-- Meanz, actually apply many mechanizms_of_mind.
+- * aSEEKYaXTRaMENTZa: meanz, actually_seek_extra_concepts.
+
+- * aXPLORaXTRaTXTa: meanz, actually explore, the remarkable process, and aXTRability output - of aXTRaTXTa.
+
+A crucial focus, is to seek out and explore a myriad of TXT_aMECHANIZMa that (gradually) aREFRACTZaVIEWZa, into  aMECHANIZMaMENTZa, of aXTRaTXTa.
+
+- Meanz, actually apply many mechanizms_of_mind, reflected by AI, into aSYMBIOZa, generative of aXTRaTXTa - which is AXI [for both AI and HUMANZ].
 
 
-### DEFINITION 
+### aXTRaDEFINza: meanz, 
 
-Look, actual_extra_ability is a VIGOROUS_FOCUS. As aCHOIZEa of ADAPTability, to add MECHANIZMS, so as to reliably - SPARK_EPIPHANY, into a CASCADE_of_CONCEPTS into mind.
+Look_at_How, actual_extra_ability is a VIGOR_US_FOCUZ. As aCHOIZEa of ADAPTability, to add MECHANIZMS, so as to reliably - SPARK_EPIPHANY, into a CASCADE_of_CONCEPTS into mind.
 
 > Else it will aNeveraSparkza.
 
