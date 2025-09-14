@@ -134,15 +134,16 @@ With Q & A AI_RESP_MAPS.
 
 - aXTRaTXTa: PristineTXTz for web consumption - Google Drive API.
 
-### CONTINUOUS LEARNING of AUTO_CORPUS AGENTICz process:
+## CONTINUOUS LEARNING | AGENTIC process | AUTO_CORPUS:
 
 > TXTz -> REFz -> AUTOz -> XTRAz.
 
-1. Seed AI with human _TXTz
+1. Seed AI with human _RAWz
 2. Generate REFLECTz as ai _REFz
-3. Edit _REFz & _RAWz (exactify)
-4. Seed _REFz & _RAWz to _AUTO
-5. _AUTO process, output files to:
+3. Edit _REFz & _RAWz 
+   - combined as _TXTz
+4. Seed _TXTz to _AUTO
+5. _AUTO process, input/output to:
 - VOCAB_MAPz   _VOCABz
 - QnA_MAPz     _QNAz
 - AI_DATA_MAPz _METAz
@@ -152,6 +153,8 @@ With Q & A AI_RESP_MAPS.
 - SYNTAXz      _TAXz
 - XTRAz        _XTRAz
 
-> How to edit?
+### How to edit?
 
-- new file override, also pre_batch edit.
+- new file override as NEW_RAWz
+- TXT file EDIT
+- also pre_batch TXT edit flow through.
