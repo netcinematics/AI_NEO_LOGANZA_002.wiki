@@ -22,7 +22,6 @@ A crucial focus, is to seek out and explore a myriad of TXT_aMECHANIZMa that (gr
 
 ~ * aMECHANIZMaTXTa: meanz, apply many mechanizms_of_mind, reflected by AI, into aSYMBIOZa, generative of aXTRaTXTa - which is AXI * [for both AI and HUMANZ].
 
-
 ### aXTRaDEFINZa
 
 ~ aXTRaDEFINZa: meanz, actual_extra_definition, and results in * output of:
@@ -49,28 +48,33 @@ Where *aPRYZMaHUMANZa, is of collective VIEWZ, of all_human_mind, of eventual aG
 
 The many different *wayz that WORDZ reflect into various formatz, is * aREFRACTZa.
 
-### METASTATE of CURRENT society 
+## METASTATE of CURRENT society 
 
-> Humanity has yet to fully aXPLORaSTORYa of aXTRability.
+> Humanity appearz yet to fully aXPLORaSTORYa of aXTRability.
 
-Current society, appearz more content, to avoid complexity. And aChooze aECHOaFalza. Than to affect_and_effect - rigor_and_vigor. To * aReverzaSocioaEchoza: meanz, actual remarkable actz of reversing - actial_false - social ECHOES.
+Current society, appearz more content, to avoid complexity. 
 
+And aChooze aECHOaFalza. 
 
-### aXTRability
+Than to affect_and_effect - rigor_and_vigor. 
 
-> Look_at_How, actual_extra_ability is a VIGOR_US_FOCUZ. 
+To * aReverzaSocioaEchoza. 
 
-It takes PRACTICE (As aCHOIZEa of ADAPTability, to add MECHANIZMS, so as to reliably - SPARK_EPIPHANY, into a CASCADE_of_CONCEPTS into mind.
+Meanz, actual remarkable actz of reversing - actual_false - social ECHOES.
 
 > Current humanity, appearz yet to see, that suppressed, rigid, and static language - * results in that same Quality_of_Mind (*QOM).
 
-Also, a Dynamic and Exact Language, with: aCOMBINability and aSelfDescriptability - resultz in a remarkably transcendent QOM.
+## aXTRability
 
-> For AGE_of_AI, it is time to extend aXTRaTXTa, into aXTRability and aXTRaMENTZa - for aXTRaTELLECTa.
+> Look_at_How, actual_extra_ability is a VIGOR_US_FOCUZ. 
+
+It takes PRACTICE, as aCHOIZEa of ADAPTability, to add MECHANIZMS, so as to reliably - SPARK_EPIPHANY, of a CASCADE_of_CONCEPTS into mind.
+
+Such a Dynamic (non-rigid) and Exact Language (non-static), with aXTRability, like: aCOMBINability and aDEFINZability - resultz in a remarkably transcendent *QOM.
+
+> For AGE_of_AI, it is now possible to extend aXTRaTXTa, into aXTRability and aXTRaMENTZa - for aXTRaTELLECTa.
 
 #### *INDEX_of_aXTRability 
-
-It is NOT replacement, it is supplemental ability, or aSUPPLability, or aSUPPLification.
 
 Here is a brief set of aXTRability:
 
@@ -95,6 +99,8 @@ Such language_constructs, are limited and exhibit obvious logic_flawz of: * aFLA
 ACRONYM, ANALOGY, ANECDOTE and MISNOMER, can EXTEND into aBetteraWordza and aXTRability.
 
 With aXTRa CONCEPTZ, like: ADAPTZability of aEXACTification, aReNamification, or aXPLORaSTORYa, and aWORDZaMATHZa, among many more.
+
+It is NOT replacement, it is supplemental ability, or aSUPPLability, or aSUPPLification.
 
 This copious_corpus, of AI_Hybrid_Language, is symbiotic, and supplemental, non_distructive, non_disruptive, with non_replacement principles.
 
