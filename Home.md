@@ -1,4 +1,4 @@
-Welcome to the AI_NEO_LANGZA_001 wiki!
+Welcome to the AI_NEO_LANGZA_001_WIKI!
 
 AI RESEARCH conducted to explore audacious GOALS for a NEW LANGUAGE called SYMBIOTIC_LANGUAGE_MODEL (SYMBOLZ).
 
@@ -8,7 +8,7 @@ Is a HYBRID_AI_LANGUAGE (aLANGZa), to extend human intellect, in parallel - with
 
 > AXI is a SYMBIOTIC_LEARNING_MODEL.
 
-## GOALS
+## GOALZ
 
 - custom TOKENS 
 - custom TOKENIZER 
