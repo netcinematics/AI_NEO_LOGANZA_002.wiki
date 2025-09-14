@@ -116,7 +116,7 @@ With CONFIRMED_DEF_MAPS.
 
 With Q & A AI_RESP_MAPS.
  
-- aSYMBOLZa: label maps of special tokens, for WORDMATHZ.
+- aSYMBOLZa: label maps of special tokens, for WORDMATHZ, IPA symbols for US English.
 
 - aSYNTAXa: description of SYNTAX rules.
 
@@ -134,4 +134,17 @@ With Q & A AI_RESP_MAPS.
 
 - aXTRaTXTa: PristineTXTz for web consumption - Google Drive API.
 
+### CONTINUOUS LEARNING of AUTO_CORPUS AGENTICz process:
 
+1. Seed AI with _RAWz
+2. Generate REFLECTz as _REFz
+3. Edit _REFz & _RAWz 
+4. Seed _REFz & _RAWz to _AUTO
+5. _AUTO files batch process:
+- VOCAB_MAPz
+- QnA_MAPz
+- AI_DATA_MAPz
+- COUNT_MAPz
+- UNK_MAPz
+
+> How to edit)
