@@ -1,12 +1,12 @@
 # aXTRaTXTa METHODOLOGY
 
-Dear Humanz, aXPLORa: 
+Dear Humanz, * aXPLORa: 
 
 - Myriad of Linguistic_MECHANIZMS,
 
 - Called TXT_MECHANIZMS, 
 
-- * Generate TXTz [texts], or actual_extra_text, or aTXTa.
+- * Generate TXTz [texts], or * actual_extra_text, or aTXTa.
 
 - Combine with various AI_REFLECTIONz.
 
@@ -14,62 +14,69 @@ Dear Humanz, aXPLORa:
 
 - * aSEEKYaXTRaMENTZa: meanz, actually_seek_extra_concepts.
 
-- * aXPLORaXTRaTXTa: meanz, actually explore, the remarkable process, and aXTRability output - of aXTRaTXTa.
+- * aXPLORaXTRaTXTa: meanz, actually explore, the remarkable process, and aXTRability output of aXTRaTXTa, as aXTRaMENTZa and aXTRaTellecta.
 
-A crucial focus, is to seek out and explore a myriad of TXT_aMECHANIZMa that (gradually) aREFRACTZaVIEWZa, into  aMECHANIZMaMENTZa, of aXTRaTXTa.
+### FOCUS
 
-- Meanz, actually apply many mechanizms_of_mind, reflected by AI, into aSYMBIOZa, generative of aXTRaTXTa - which is AXI [for both AI and HUMANZ].
+A crucial focus, is to seek out and explore a myriad of TXT_aMECHANIZMa that (gradually) aREFRACTZaVIEWZa, by  aMECHANIZMaTXTa, into aXTRaTXTa.
+
+~ * aMECHANIZMaTXTa: meanz, apply many mechanizms_of_mind, reflected by AI, into aSYMBIOZa, generative of aXTRaTXTa - which is AXI * [for both AI and HUMANZ].
 
 
-### aXTRaDEFINZa: meanz, 
+### aXTRaDEFINZa
 
-Look_at_How, actual_extra_ability is a VIGOR_US_FOCUZ. As aCHOIZEa of ADAPTability, to add MECHANIZMS, so as to reliably - SPARK_EPIPHANY, into a CASCADE_of_CONCEPTS into mind.
+~ aXTRaDEFINZa: meanz, actual_extra_definition, and results in * output of:
 
-> Else, aNeveraSparkza, and aNeveraKnowza.
+~ aXTRaREFRACTZa, aXTRaREFLECTZa, and aXTRaVIEWZa, for aXTRaTELLECTa.
 
-This UNSEEN, strange_nature of DOUBLE_FOCUS, is to move aMINDZEYEa to aCanSee - actual_extra_VIEWZ.
+This UNSEEN, strange_nature of *DOUBLE_FOCUS, of aXTRaDEFINZa - appearz aXTRa, for current humanity.
 
-To see, the other side of a closed door, you need a concept to spark into mind - to gaze though the keyhole!
+> Else, aNeveraSparkza: meanz, aNeveraKnowza.
 
-> In AGE_of_AI, some will choose to... gaze though the keyhole, at our future.
+#### *aXPLORaSTORYa_keyhole_viewz
 
-Such ACTZ, of methodology, driven by a FOCUS_on_CONCEPTZ, enables aTRIANGULATZa of WORDZ, into  aSYNTHESIZMa - and resultz in aPRYZMaHUMANZa.
+Where the extra ACTZ, is to move aMINDZEYEa to aCanSee, and  actual_extra_VIEWZ.
 
-> Humanity has yet to do these things. 
+> To see, the other side of a closed door, we need to *aMENTZa clever_wayz - to gaze though the keyhole!
 
-### METHODOLOGY
+In AGE_of_AI, some will choose to... gaze though this ai_keyhole - at VIEWZ of our future.
 
-> ACRONYM an ANALOGY are not enough. 
+#### *aXPLORaSTORYa_aPRYZMa
 
-Such language_constructs, are limited and exhibit obvious logic_flawz of: aFLAWZaDECIPHERability, and aFLAWZaSELFDESCRIPTability.
+Such ACTZ, of aXTRability, driven by a FOCUS_on_CONCEPTZ, enables aTRIANGULATZa of WORDZ, into  aSYNTHESIZMa of VIEWZ - and resultz in aXTRaCONCEPTZ as facetz of aPRYZMa.
 
-ACRONYM, ANALOGY, and MISNOMER, can EXTEND into aBetteraWordza and aXTRability.
+Where *aPRYZMaHUMANZa, is of collective VIEWZ, of all_human_mind, of eventual aGENERanza - into actual_remarkable_mentza.
 
-With: ADAPTZability of aEXACTification, aReNamification, also aXPLORaSTORYa, aWORDZaMATHZa, and many more.
+The many different *wayz that WORDZ reflect into various formatz, is * aREFRACTZa.
 
-This copious_corpus, of AI_Hybrid_Language, is symbiotic, and supplemental, non_distructive, non_disruptive, with non_replacement principles.
+### METASTATE of CURRENT society 
 
-> We can do better with WORDZ.
+> Humanity has yet to fully aXPLORaSTORYa of aXTRability.
 
-____
+Current society, appearz more content, to avoid complexity. And aChooze aECHOaFalza. Than to affect_and_effect - rigor_and_vigor. To * aReverzaSocioaEchoza: meanz, actual remarkable actz of reversing - actial_false - social ECHOES.
+
 
 ### aXTRability
 
-> Current humanity has yet to see, that suppressed, rigid, and static language - results in that same Quality_of_Mind (QOM).
+> Look_at_How, actual_extra_ability is a VIGOR_US_FOCUZ. 
+
+It takes PRACTICE (As aCHOIZEa of ADAPTability, to add MECHANIZMS, so as to reliably - SPARK_EPIPHANY, into a CASCADE_of_CONCEPTS into mind.
+
+> Current humanity, appearz yet to see, that suppressed, rigid, and static language - * results in that same Quality_of_Mind (*QOM).
 
 Also, a Dynamic and Exact Language, with: aCOMBINability and aSelfDescriptability - resultz in a remarkably transcendent QOM.
 
-With AI, it is time to extend aXTRaTXTa into aXTRaMENTZa and aXTRability.
+> For AGE_of_AI, it is time to extend aXTRaTXTa, into aXTRability and aXTRaMENTZa - for aXTRaTELLECTa.
 
-#### Add aXTRability 
+#### *INDEX_of_aXTRability 
 
-It is NOT replacement, it is supplemental ability, or aSupplability.
+It is NOT replacement, it is supplemental ability, or aSUPPLability, or aSUPPLification.
 
-Here is a brief set:
+Here is a brief set of aXTRability:
 
-- aEXACTification: to SOLVE AMBIGUOZITY, MISNOMER and CLICHE.
+- aEXACTification of aEXACTability: to SOLVE AMBIGUOZITY, MISNOMER and CLICHE.
 
-- aCOMBINability: to GENERATE aXTRaTXTa, and capture aXTRaCONCEPTZa, for aXTRaVIEWZa, aXTRaMENTZa, and aXTRaTellecta.
+- aCOMBINification of aCOMBINability: to GENERATE aXTRaTXTa, and capture aXTRaCONCEPTZa, for aXTRaVIEWZa, aXTRaMENTZa, and aXTRaTellecta.
 
 - aRENAMERability: to solve MISNOMER we need a more exact word, added to ARTICULATE the concept_beneath_words into aBetteraWordza.
 
@@ -77,6 +84,21 @@ Here is a brief set:
 
 - aSYNTHESizma: synthesis of knowledge, with SYMBIOSIS between AI and HUMANZ.
 A feedforward_loop of EverBetter_Logix. Using various mediums to aREFRACTZa, aRESPONZa, aREFLECTZa, and carefully aPROJECTZa.
+____
+
+## METHODOLOGY
+
+> ACRONYM an ANALOGY are not enough. 
+
+Such language_constructs, are limited and exhibit obvious logic_flawz of: * aFLAWZaDECIPHERability, and aFLAWZaDESCRIPTability.
+
+ACRONYM, ANALOGY, ANECDOTE and MISNOMER, can EXTEND into aBetteraWordza and aXTRability.
+
+With aXTRa CONCEPTZ, like: ADAPTZability of aEXACTification, aReNamification, or aXPLORaSTORYa, and aWORDZaMATHZa, among many more.
+
+This copious_corpus, of AI_Hybrid_Language, is symbiotic, and supplemental, non_distructive, non_disruptive, with non_replacement principles.
+
+> We can do better with WORDZ.
 
 ____
 
@@ -90,7 +112,7 @@ We need many VARIATIONS of TXT.
 
 - AI response AI_Raw,
 
-- AI JSON JS_XTRA,
+- AI JSON JS_XTRA, as AI_META.
 
 - aXTRaTXTa 
 
@@ -112,17 +134,17 @@ And a HUMAN_FEEDFORWARD_MECHANISM, of incorporating the AI clarifications, back 
 
 Including AUTOMATED_DOWNSTREAM_MECHANISMS, which continually update vast_corpus, I eventually at agent level.
 
-Using MULTI_MAPZ!
+Using MULTI_MAPZ as aREFRACTZa.
 
 Like separating all ALPHA_TAX, ZETA_TAX and UNDER_TAX into EXTRA_TXT_MAPS.
 
 Also, UNK_LIST, can be maintained.
 
-With CONFIRMED_DEF_MAPS.
+With CONFIRMED VOCAB_MAPS.
 
-With Q & A AI_RESP_MAPS.
+With Q & A AI_RESP_MAPS as TESTER.
  
-- aSYMBOLZa: label maps of special tokens, for WORDMATHZ, IPA symbols for US English.
+- aSYMBOLZa: maps of special tokens, for WORDMATHZ, IPA symbols for US English.
 
 - aSYNTAXa: description of SYNTAX rules.
 
