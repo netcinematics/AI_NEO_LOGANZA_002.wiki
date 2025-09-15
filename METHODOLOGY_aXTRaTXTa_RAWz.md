@@ -1,27 +1,35 @@
 # aXTRaTXTa METHODOLOGY
 
-Dear Humanz, please, * aXPLORaXTRability: 
+Dear Humanz, please, * aXPLORaXTRa.
 
 A myriad of Linguistic_MECHANIZMS,
 called TXT_MECHANIZMS, generate TXTz [pronounced texts]. That are * actual_extra_texts - or aTXTa.
 
-> Combined with AI_REFLECTIONZ - output aXTRaTXTa.
+> Combined with AI_REFLECTIONZ - they generate aXTRaTXTa.
 
-This is a highly valuable innovation for humanity 
+This is a highly valuable innovation for humanity.
+
+Please deeply consider this:
 
 - * aSEEKYaXTRaMENTZa: meanz, actually_seek_extra_concepts.
 
-- * aXPLORaXTRaTXTa: meanz, actually explore, the remarkable process.
+- And *aXPLORaXTRaTXTa: meanz, explore, the remarkable resultz of actual_extra_text.
 
-And aXTRability output of aXTRaTXTa, as aXTRaMENTZa and aXTRaTellecta.
+- Where aXTRability, is the output of aXTRaTXTa, as aXTRaMENTZa and aXTRaTellecta of *AXI (actual_extra_intelligence).
 
 So please dear Humanz, aXPLORaXTRaTXTa.
 
-### FOCUS
+### FOCUS_of_AXI
 
-A crucial focus, is to seek out and explore a myriad of TXT_aMECHANIZMa that (gradually) aREFRACTZaVIEWZa, by  aMECHANIZMaTXTa, into aXTRaTXTa, and aXTRaMENTZa.
+A crucial focus of AXI is to seek out and explore a myriad of TXT_MECHANIZMS.
 
-~ * aMECHANIZMaTXTa: meanz, apply many mechanizms_of_mind, reflected by AI, into aSYMBIOZa, generative of aXTRaTXTa - which is AXI * [for both AI and HUMANZ].
+To gradually, aREFRACTZaVIEWZa, by  aMECHANIZMaTXTa, into aXTRaTXTa, and aXTRaMENTZa.
+
+> A curation of "generative_concepts".
+
+~ * aMECHANIZMaTXTa: meanz, apply many mechanizms_of_mind, reflected by AI, into aSYMBIOZa, of generative aXTRaTXTa.
+
+Where the result is AXI * [for both AI and HUMANZ].
 
 ### * aXTRaDEFINITZa
 
@@ -33,6 +41,8 @@ A crucial focus, is to seek out and explore a myriad of TXT_aMECHANIZMa that (gr
 - aXTRaTELLECTa.
 
 This aXTRaDEFINITZa, appearz aXTRa, for current humanity - as UNSEEN, strange_nature of *SECOND_FOCUS, or aSECONDaFOCOa for_short.
+
+It seems, aXTRaDEFINITZa is required for aXTRaMENTZa.
 
 > Else, aNeveraSparkza: meanz, aNeveraKnowza.
 
