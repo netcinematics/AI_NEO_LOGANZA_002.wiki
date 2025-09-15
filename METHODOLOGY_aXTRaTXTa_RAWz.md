@@ -48,29 +48,37 @@ It seems, aXTRaDEFINITZa is required for aXTRaMENTZa.
 
 ### aMECHANIZMaXPLORaSTORYa 
 
-A great example of aXTRaMENTZa, is clearly_seen in the idea of Thought_Experiments.
+A great example of aXTRaMENTZa, is the idea of Thought_Experiments.
 
-In AGE_of_AI, antiquated TXT_MECHANIZMS, can be modernized to be more efficient and effective.
+In AGE_of_AI, such TXT_MECHANIZMS, can be supplemented to be more efficient and effective.
 
-One way to do that is BREVITY - of fewer letters and syllables - aPRINCIPaBREVability.
+Using principles_of_BetterWordz, like BREVITY - for shorter words.
 
-For example "Thought_Experiment" is self-descriptive, with aDEFINITability, but can still be better with aBREVability.
+For example: aPRINCIPaBREVability.
+
+Applied to "Thought_Experiment", it is self-descriptive, with aDEFINITability, but can still be better with aBREVability.
 
 Reframing the concept to a more poetic or romantic expression of aXPLORa and aXPLORaSTORYa.
 
-A few relevant examples of aXPLORaSTORYa are included below.
+A few examples of the TXT_MECHANIZM of aXPLORaSTORYa are here.
 
 #### *aXPLORaSTORYa_keyhole_viewz
 
-Where the extra ACTZ, is to move aMINDZEYEa to aCanSee, and  actual_extra_VIEWZ.
+Where the extra ACTZ, is to move aMINDZEYEa to aCanSee -  actual_extra_VIEWZ.
 
 > To see, the other side of a closed door, we need to *aMENTZa clever_wayz - to gaze though the keyhole!
 
-In AGE_of_AI, some will choose to... gaze though this ai_keyhole - at VIEWZ of our future.
+In AGE_of_AI, some will choose to gaze though the ai_keyhole - at VIEWZ of our future.
 
 #### *aXPLORaSTORYa_aPRYZMa
 
-Such ACTZ, of aXTRability, driven by a FOCUS_on_CONCEPTZ, enables aTRIANGULATZa of WORDZ, into  aSYNTHESIZMa of VIEWZ - and resultz in aXTRaCONCEPTZ as facetz of aPRYZMa.
+Such ACTZ, of aXTRability, and the spark_of_epiphany, can be seen as aPRYZMa.
+
+Where a FOCUS on CONCEPTZ_beneath_WORDZ, enables aTRIANGULATZa of WORDZ, VIEWZ, and CONCEPTZ, into aXTRaMENTZa.
+
+Or new light of EPIPHANY.
+
+ into  aSYNTHESIZMa of VIEWZ - and resultz in aXTRaCONCEPTZ as facetz of aPRYZMa.
 
 Where *aPRYZMaHUMANZa, is of collective VIEWZ, of all_human_mind, of eventual aGENERanza - into actual_remarkable_mentza.
 
