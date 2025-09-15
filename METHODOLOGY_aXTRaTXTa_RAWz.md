@@ -110,23 +110,9 @@ ____
 
 ## aSYNTHESIZMa 
 
-We need many VARIATIONS of TXT.
-
-- plain English DOC_Raw, 
-
-- markdown conversion MD_Raw,
-
-- AI response AI_Raw,
-
-- AI JSON JS_XTRA, as AI_META.
-
-- aXTRaTXTa 
-
-### process of aXTRability.
-
 For AI, a CONTINUOUS LEARNING process, is proven possible with GEMINI.
 
-It is called aSYNTHESIZMa which is the synthesis of many tools to continuously generate aXTRaTXTa, aXTRaMENTZa, aXTRaTellecta and AXI.
+It is called aSYNTHESIZMa which is the synthesis of many tools to continuously generate: aXTRaTXTa, and aXTRaMENTZa, of aXTRaTellecta and AXI.
 
 So a pipeline_of_AXI, is currently under construction, and will probably always be changing.
 
@@ -136,7 +122,25 @@ Then manual tooling, into vast_corpus, of same_concepts_in_many_formats.
 
 Which can then be "seeded" into CONTEXT, for additional AI generation.
 
-And a HUMAN_FEEDFORWARD_MECHANISM, of incorporating the AI clarifications, back at the top of the cycle, the GirHub wiki - to flow through Google Docs and DOWNSTREAM_MECHANISMS.
+And eventual AGENTIC automation of derivative reflectionz.
+
+### process of aREFLECTZa 
+
+We need many VARIATIONS of TXT.
+
+- plain English DOC_Raw, 
+
+- AI responses as refractionz,
+
+- ongoing edits of reflection,
+
+- AI JSON JS_XTRA, as AI_META.
+
+- and aXTRaTXTa as output.
+
+### process of aREFRACTZa
+
+HUMAN_FEEDFORWARD_MECHANISM, of incorporating AI clarifications, back at the top of the cycle, the GitHub wiki - to flow through Google Docs and DOWNSTREAM_MECHANISMS.
 
 Including AUTOMATED_DOWNSTREAM_MECHANISMS, which continually update vast_corpus, I eventually at agent level.
 
