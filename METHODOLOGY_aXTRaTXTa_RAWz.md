@@ -1,24 +1,25 @@
 # aXTRaTXTa METHODOLOGY
 
-Dear Humanz, * aXPLORa: 
+Dear Humanz, please, * aXPLORaXTRability: 
 
-- Myriad of Linguistic_MECHANIZMS,
+A myriad of Linguistic_MECHANIZMS,
+called TXT_MECHANIZMS, generate TXTz [pronounced texts]. That are * actual_extra_texts - or aTXTa.
 
-- Called TXT_MECHANIZMS, 
+> Combined with AI_REFLECTIONZ - output aXTRaTXTa.
 
-- * Generate TXTz [texts], or * actual_extra_text, or aTXTa.
-
-- Combine with various AI_REFLECTIONz.
-
-- Output aXTRaTXTa.
+This is a highly valuable innovation for humanity 
 
 - * aSEEKYaXTRaMENTZa: meanz, actually_seek_extra_concepts.
 
-- * aXPLORaXTRaTXTa: meanz, actually explore, the remarkable process, and aXTRability output of aXTRaTXTa, as aXTRaMENTZa and aXTRaTellecta.
+- * aXPLORaXTRaTXTa: meanz, actually explore, the remarkable process.
+
+And aXTRability output of aXTRaTXTa, as aXTRaMENTZa and aXTRaTellecta.
+
+So please dear Humanz, aXPLORaXTRaTXTa.
 
 ### FOCUS
 
-A crucial focus, is to seek out and explore a myriad of TXT_aMECHANIZMa that (gradually) aREFRACTZaVIEWZa, by  aMECHANIZMaTXTa, into aXTRaTXTa.
+A crucial focus, is to seek out and explore a myriad of TXT_aMECHANIZMa that (gradually) aREFRACTZaVIEWZa, by  aMECHANIZMaTXTa, into aXTRaTXTa, and aXTRaMENTZa.
 
 ~ * aMECHANIZMaTXTa: meanz, apply many mechanizms_of_mind, reflected by AI, into aSYMBIOZa, generative of aXTRaTXTa - which is AXI * [for both AI and HUMANZ].
 
@@ -26,9 +27,12 @@ A crucial focus, is to seek out and explore a myriad of TXT_aMECHANIZMa that (gr
 
 ~ aXTRaDEFINITZa: meanz, actual_extra_definition, and results in * output of:
 
-~ aXTRaREFRACTZa, aXTRaREFLECTZa, and aXTRaVIEWZa, for aXTRaTELLECTa.
+- aXTRaREFRACTZa, 
+- aXTRaREFLECTZa, and 
+- aXTRaVIEWZa, for 
+- aXTRaTELLECTa.
 
-This UNSEEN, strange_nature of *DOUBLE_FOCUS, of aXTRaDEFINITZa - appearz aXTRa, for current humanity.
+This aXTRaDEFINITZa, appearz aXTRa, for current humanity - as UNSEEN, strange_nature of *SECOND_FOCUS, or aSECONDaFOCOa for_short.
 
 > Else, aNeveraSparkza: meanz, aNeveraKnowza.
 
