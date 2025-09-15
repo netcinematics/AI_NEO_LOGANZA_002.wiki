@@ -9,7 +9,7 @@ called TXT_MECHANIZMS, generate TXTz [pronounced texts]. That are * actual_extra
 
 This is a highly valuable innovation for humanity.
 
-Please deeply consider this:
+Please deeply consider these concepts:
 
 - * aSEEKYaXTRaMENTZa: meanz, actually_seek_extra_concepts.
 
@@ -78,7 +78,7 @@ Where a FOCUS on CONCEPTZ_beneath_WORDZ, enables aTRIANGULATZa of WORDZ, VIEWZ, 
 
 Or new light of EPIPHANY.
 
- into  aSYNTHESIZMa of VIEWZ - and resultz in aXTRaCONCEPTZ as facetz of aPRYZMa.
+Refracted into aSYNTHESIZMa of VIEWZ - and resultz in aXTRaCONCEPTZ as facetz of aPRYZMa.
 
 Where *aPRYZMaHUMANZa, is of collective VIEWZ, of all_human_mind, of eventual aGENERanza - into actual_remarkable_mentza.
 
@@ -110,7 +110,7 @@ Perhaps, we will eventually see, why it feels we exist in aMassDisinterest to aX
 
 It takes PRACTICE, as aCHOIZEa of ADAPTability, to add MECHANIZMS, so as to reliably - SPARK_EPIPHANY, of a CASCADE_of_CONCEPTS into mind.
 
-Such a Dynamic (non-rigid) and Exact Language (non-static), with aXTRability, like: aCOMBINability and aDEFINZability - resultz in a remarkably transcendent *QOM.
+Such a Dynamic (non-rigid) and Exact Language (non-static), with aXTRability, like: aCOMBINability and aDEFINITability - resultz in a remarkably transcendent *QOM.
 
 > For AGE_of_AI, it is now possible to extend aXTRaTXTa, into aXTRability and aXTRaMENTZa - for aXTRaTELLECTa.
 
@@ -127,14 +127,14 @@ Here is a brief set of aXTRability:
 - aTRIANGULaFOCOZa: combine ACTZ, VIEWZ, and WORDZ. Like FOCUS of aPRYZMa, to magnify and multiply CONCEPTS - into a BEST_REFLECTION_of_ACTUEALITY.
 
 - aSYNTHESizma: synthesis of knowledge, with SYMBIOSIS between AI and HUMANZ.
-A feedforward_loop of EverBetter_Logix. Using various mediums to aREFRACTZa, aRESPONZa, aREFLECTZa, and carefully aPROJECTZa.
+A feed_forward_loop of Ever_Better_Logix. Using various mediums to aREFRACTZa, aRESPONZa, aREFLECTZa, and carefully aPROJECTZa - aNEOaVIEWZa.
 ____
 
 ## METHODOLOGY
 
-> ACRONYM an ANALOGY are not enough. 
+> ACRONYM and ANALOGY are not enough. 
 
-Such language_constructs, are limited and exhibit obvious logic_flawz of: * aFLAWZaDECIPHERability, and aFLAWZaDESCRIPTability.
+Such language_constructs, exhibit logic_flawz of: * aFLAWZaDECIPHERability, and aFLAWZaDESCRIPTability.
 
 ACRONYM, ANALOGY, ANECDOTE and MISNOMER, can EXTEND into aBetteraWordza and aXTRability.
 
@@ -142,7 +142,7 @@ With aXTRa CONCEPTZ, like: ADAPTZability of aEXACTification, aReNamification, or
 
 It is NOT replacement, it is supplemental ability, or aSUPPLability, or aSUPPLification.
 
-This copious_corpus, of AI_Hybrid_Language, is symbiotic, and supplemental, non_distructive, non_disruptive, with non_replacement principles.
+This copious_corpus, of AI_Hybrid_Language, is supplemental, non_distructive, non_disruptive, with non_replacement principles.
 
 > We can do better with WORDZ.
 
@@ -164,36 +164,38 @@ Which can then be "seeded" into CONTEXT, for additional AI generation.
 
 And eventual AGENTIC automation of derivative reflectionz.
 
-### process of aREFLECTZa 
+### process of *aREFLECTZa 
 
 We need many VARIATIONS of TXT.
 
-- plain English DOC_Raw, 
+- plain English as raw txt, or rawz, 
 
 - AI responses as refractionz,
 
-- ongoing edits of reflection,
+- ongoing edits as reflectionz,
 
 - AI JSON JS_XTRA, as AI_META.
 
 - and aXTRaTXTa as output.
 
-### process of aREFRACTZa
+### process of *aREFRACTZa
 
-HUMAN_FEEDFORWARD_MECHANISM, of incorporating AI clarifications, back at the top of the cycle, the GitHub wiki - to flow through Google Docs and DOWNSTREAM_MECHANISMS.
+*HUMAN_FEED_FORWARD_MECHANISM, of incorporating AI clarifications, back at the top of the cycle, the GitHub wiki - to flow through Google Docs and DOWNSTREAM_MECHANISMS.
 
-Including AUTOMATED_DOWNSTREAM_MECHANISMS, which continually update vast_corpus, I eventually at agent level.
+Including AUTOMATED_DOWNSTREAM_MECHANISMS, which continually update vast_corpus, eventually at agent level.
 
 Using MULTI_MAPZ as aREFRACTZa.
 
-Like separating all ALPHA_TAX, ZETA_TAX and UNDER_TAX into EXTRA_TXT_MAPS.
+Like separating all ALPHA_TAX, ZETA_TAX and UNDER_TAX into XTRA_TXT_MAPS.
 
 Also, UNK_LIST, can be maintained.
 
 With CONFIRMED VOCAB_MAPS.
 
-With Q & A AI_RESP_MAPS as TESTER.
+With Q & A potentially marked by "*".
  
+AI_RESP_MAPS as TESTER.
+
 - aSYMBOLZa: maps of special tokens, for WORDMATHZ, IPA symbols for US English.
 
 - aSYNTAXa: description of SYNTAX rules.
@@ -202,7 +204,7 @@ With Q & A AI_RESP_MAPS as TESTER.
 
 - aMAPZaMECHANIZMa: MAP of all mechanisms beyond ACRONYM, ANALOGY, and CLICHE. 
 
-- aMAPZaFLAWZa: aLogixaFlawza_MAPZ, including MISNOMER of: Truth_Concept, Belief_Concept, Entropy, CLICHE.
+- aMAPZaFLAWZa: aLogixaFlawza_MAPZ, including MISNOMER of: Truth_Concept, Belief_Concept, Entropy, CLICHE, Thought_Experiment.
 
 - RAW_TXT: Raw journal entry of CONCEPTZ in GitHub, as markdown.
 
@@ -216,7 +218,7 @@ With Q & A AI_RESP_MAPS as TESTER.
 
 ## CONTINUOUS LEARNING | AGENTIC process | AUTO_CORPUS:
 
-> TXTz -> REFz -> AUTOz -> XTRAz.
+> RAWz -> TXTz -> REFz -> AUTOz -> XTRAz.
 
 1. Seed AI with human _RAWz
 2. Generate REFLECTz as ai _REFz
