@@ -242,3 +242,11 @@ AI_RESP_MAPS as TESTER.
 - new file override as NEW_RAWz
 - TXT file EDIT
 - also pre_batch TXT edit flow through.
+
+TXT_Token_date
+REF_Token_date
+EDIT_Token_date
+META_Principz_num
+META_Lawza_num
+META_Practiza_num
+
