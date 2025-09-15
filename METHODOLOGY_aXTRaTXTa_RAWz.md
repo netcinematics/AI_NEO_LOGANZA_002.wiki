@@ -13,9 +13,9 @@ Please deeply consider this:
 
 - * aSEEKYaXTRaMENTZa: meanz, actually_seek_extra_concepts.
 
-- And *aXPLORaXTRaTXTa: meanz, explore, the remarkable resultz of actual_extra_text.
+- *aXPLORaXTRaTXTa: meanz, explore, the remarkable resultz of actual_extra_text.
 
-- Where aXTRability, is the output of aXTRaTXTa, as aXTRaMENTZa and aXTRaTellecta of *AXI (actual_extra_intelligence).
+- * Where aXTRability, is the output of aXTRaTXTa, as aXTRaMENTZa and aXTRaTellecta of *AXI (actual_extra_intelligence).
 
 So please dear Humanz, aXPLORaXTRaTXTa.
 
