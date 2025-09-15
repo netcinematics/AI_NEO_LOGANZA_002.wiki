@@ -22,15 +22,29 @@ A crucial focus, is to seek out and explore a myriad of TXT_aMECHANIZMa that (gr
 
 ~ * aMECHANIZMaTXTa: meanz, apply many mechanizms_of_mind, reflected by AI, into aSYMBIOZa, generative of aXTRaTXTa - which is AXI * [for both AI and HUMANZ].
 
-### aXTRaDEFINZa
+### * aXTRaDEFINITZa
 
-~ aXTRaDEFINZa: meanz, actual_extra_definition, and results in * output of:
+~ aXTRaDEFINITZa: meanz, actual_extra_definition, and results in * output of:
 
 ~ aXTRaREFRACTZa, aXTRaREFLECTZa, and aXTRaVIEWZa, for aXTRaTELLECTa.
 
-This UNSEEN, strange_nature of *DOUBLE_FOCUS, of aXTRaDEFINZa - appearz aXTRa, for current humanity.
+This UNSEEN, strange_nature of *DOUBLE_FOCUS, of aXTRaDEFINITZa - appearz aXTRa, for current humanity.
 
 > Else, aNeveraSparkza: meanz, aNeveraKnowza.
+
+### aMECHANIZMaXPLORaSTORYa 
+
+A great example of aXTRaMENTZa, is clearly_seen in the idea of Thought_Experiments.
+
+In AGE_of_AI, antiquated TXT_MECHANIZMS, can be modernized to be more efficient and effective.
+
+One way to do that is BREVITY - of fewer letters and syllables - aPRINCIPaBREVability.
+
+For example "Thought_Experiment" is self-descriptive, with aDEFINITability, but can still be better with aBREVability.
+
+Reframing the concept to a more poetic or romantic expression of aXPLORa and aXPLORaSTORYa.
+
+A few relevant examples of aXPLORaSTORYa are included below.
 
 #### *aXPLORaSTORYa_keyhole_viewz
 
@@ -60,9 +74,13 @@ Than to affect_and_effect - rigor_and_vigor.
 
 To * aReverzaSocioaEchoza. 
 
-Meanz, actual remarkable actz of reversing - actual_false - social ECHOES.
+Meanz, actual remarkable actz of reversing - actual_false - social ECHOES - seems unpopular.
 
 > Current humanity, appearz yet to see, that suppressed, rigid, and static language - * results in that same Quality_of_Mind (*QOM).
+
+Meanz, a mind silenced, by a society preferring rigid rules, and static_concepts - appearz to result in the same quality_of_mind: silent, static, rigid.
+
+Perhaps, we will eventually see, why it feels we exist in aMassDisinterest to aXPLORaXTRability.
 
 ## aXTRability
 
