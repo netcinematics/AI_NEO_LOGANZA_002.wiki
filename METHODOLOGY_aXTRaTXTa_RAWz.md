@@ -243,6 +243,8 @@ AI_RESP_MAPS as TESTER.
 - TXT file EDIT
 - also pre_batch TXT edit flow through.
 
+## structure 
+
 TXT_Token_date
 REF_Token_date
 EDIT_Token_date
