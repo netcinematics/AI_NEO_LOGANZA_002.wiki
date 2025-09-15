@@ -13,7 +13,7 @@ Please deeply consider this:
 
 - * aSEEKYaXTRaMENTZa: meanz, actually_seek_extra_concepts.
 
-- *aXPLORaXTRaTXTa: meanz, explore, the remarkable resultz of actual_extra_text.
+- * aXPLORaXTRaTXTa: meanz, explore, the remarkable resultz of actual_extra_text.
 
 - * Where aXTRability, is the output of aXTRaTXTa, as aXTRaMENTZa and aXTRaTellecta of *AXI (actual_extra_intelligence).
 
@@ -23,13 +23,13 @@ So please dear Humanz, aXPLORaXTRaTXTa.
 
 A crucial focus of AXI is to seek out and explore a myriad of TXT_MECHANIZMS.
 
-To gradually, aREFRACTZaVIEWZa, by  aMECHANIZMaTXTa, into aXTRaTXTa, and aXTRaMENTZa.
+To gradually, aREFRACTZaVIEWZa, by  aMECHANIZMaTXTa, into aXTRaTXTa, and then curate a logic_pool of aXTRaMENTZa.
 
-> A curation of "generative_concepts".
+> A process of "generative_concepts".
 
-~ * aMECHANIZMaTXTa: meanz, apply many mechanizms_of_mind, reflected by AI, into aSYMBIOZa, of generative aXTRaTXTa.
+~ * aMECHANIZMaTXTa: meanz, apply many mechanizms_of_mind, reflected by AI, into aSYMBIOZa, of generative aXTRaTXTa, and aXTRaTellecta.
 
-Where the result is AXI * [for both AI and HUMANZ].
+Where the result is AXI * for both AI and *HUMANZ.
 
 ### * aXTRaDEFINITZa
 
