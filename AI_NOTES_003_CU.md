@@ -195,4 +195,6 @@ Response back to LLM to decode
 
 JSON rpc
 
+Packt publishing 
+
 
