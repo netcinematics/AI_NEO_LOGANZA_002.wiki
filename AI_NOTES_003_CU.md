@@ -100,8 +100,29 @@ System heavy lifting.
 
 # week 2
 
-### mcp
+## mcp
 Dr Tom Yeh AI by Hand
+
+Model context protocol mcp
+
+### No external ability 
+
+Cannot access internet.
+
+### external capability
+
+@mohsena ashraf
+
+LLM with external comms
+
+### why
+
+2 or 3 LLMs in app
+
+Calendar db etc
+
+Mcp connects together. Direct to tools and resources. Mcp servers are unified resources, standardized resources.
+
 
 
 
