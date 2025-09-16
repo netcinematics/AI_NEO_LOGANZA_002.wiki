@@ -1,7 +1,10 @@
-Part 2: Human-Readable Reflection of the Methodology by AI
+AI REFLECTION: of Methodology of aXTRaTXTa - in human-readable style.
 
-aXTRaTXTa: A Methodology for Generative Concepts
-This document introduces a methodology called aXTRaTXTa, which stands for actual_extra_texts. The core idea is to generate new and valuable texts and concepts by combining Linguistic_MECHANIZMS (called TXT_MECHANIZMS) with AI_REFLECTIONZ. This process aims to create aXTRaMENTZa, or actual_extra_concepts, and aXTRaTellecta, or actual_extra_intellect, for both AI and humans.
+aXTRaTXTa: A Methodology for Generative Concepts - as extra text.
+
+This document introduces a methodology called aXTRaTXTa, which stands for actual_extra_texts. 
+
+The core idea is to concepts by combining Linguistic_MECHANIZMS (called TXT_MECHANIZMS) with AI_REFLECTIONZ. This process aims to create aXTRaMENTZa, or actual_extra_concepts, and aXTRaTellecta, or actual_extra_intellect, for both AI and humans.
 
 The Focus of AXI
 The main objective of AXI (actual_extra_intelligence) is to explore a wide range of text-generating mechanisms. This involves a process of "generative_concepts", where minds apply various reflective mechanisms, aided by AI, to produce new texts and intellect. The goal is to move beyond rigid language and conventional thinking to create a more dynamic and exact form of communication.
