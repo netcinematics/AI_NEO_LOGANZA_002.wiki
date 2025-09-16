@@ -1,6 +1,6 @@
 Welcome to the AI_NEO_LANGZA_001_WIKI!
 
-AI RESEARCH conducted to explore audacious GOALS for a NEW LANGUAGE called SYMBIOTIC_LANGUAGE_MODEL (SYMBOLZ).
+AI RESEARCH conducted to explore audacious GOALS for a NEW LANGUAGE called SYMBIOTIC_LANGUAGE_MODEL (aSYMBIOZa).
 
 ~ aSYMBOLZa, [pronounced ah-symbols-ah]
 
