@@ -8,42 +8,42 @@ ____
 
 ### TXTZ:
 
-O - Input on phone in GitHub WIKI as .md
-O - Sync new TXT_ files down with VSCode.
+- Input on phone in GitHub WIKI as .md
+- Sync new TXT_ files down with VSCode.
 
 ### REFLECTIONZ:
 
-O - RUNTIME_AXI_REFLECTIONZ file 
-O - "RUN_AXI"
-O - is a TXT_ file present
-O - is a AXI_VOCAB file present
-O - is a AXI_DICTIONARY present
-O - OUTPUT: REFZ_ of AI_REFLECTIONZ
-O - OUTPUT: Missing ENTRIES in Vocabulary | Dictionary 
+- RUNTIME_AXI_REFLECTIONZ file 
+- "RUN_AXI"
+- is a TXT_ file present
+- is a AXI_VOCAB file present
+- is a AXI_DICTIONARY present
+- OUTPUT: REFZ_ of AI_REFLECTIONZ
+- OUTPUT: Missing ENTRIES in Vocabulary | Dictionary 
 
 ____
 
 ### EDITZ:
 
-O - MAKE EDITZ of TXTZ_ and REFZ_ until PRISTINE.
-O - COMBINE into EDITZ_ file
-O - "RUN_AXI"
-O - RUNTIME_AXI_MEMORYZ file
-O - OUTPUT: DATA_ AI_METASTATE JSON
-O - OUTPUT: QNA_
-O - OUTPUT: MEMZ_ memoryz file
+- MAKE EDITZ of TXTZ_ and REFZ_ until PRISTINE.
+- COMBINE into EDITZ_ file
+- "RUN_AXI"
+- RUNTIME_AXI_MEMORYZ file
+- OUTPUT: DATA_ AI_METASTATE JSON
+- OUTPUT: QNA_
+- OUTPUT: MEMZ_ memoryz file
 ____
 
 ### METASTATEZ:
 
-O - New aWORDZa found.
-O - New aPRINCIPZa found.
-O = New aPRACTIZa found.
-O - New aLAWZa found.
-O - New BLOCKQUOTE found.
-O - New aQUERIOa found.
-O - New QNA found.
-O - New EMPIRIC found.
-O - New CITE found.
+- New aWORDZa found.
+- New aPRINCIPZa found.
+= New aPRACTIZa found.
+- New aLAWZa found.
+- New BLOCKQUOTE found.
+- New aQUERIOa found.
+- New QNA found.
+- New EMPIRIC found.
+- New CITE found.
 ____
 
