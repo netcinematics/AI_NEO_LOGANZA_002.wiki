@@ -187,4 +187,12 @@ LLM decides tool to task within context.
 Resources is data lookup
 Tools is for action
 
+Asynchronous tasks run in parallel.
+
+Not always sequential.
+
+Response back to LLM to decode
+
+JSON rpc
+
 
