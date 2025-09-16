@@ -98,4 +98,9 @@ System heavy lifting.
 
 5 prod ideas.
 
+# week 2
+
+### mcp
+
+
 
