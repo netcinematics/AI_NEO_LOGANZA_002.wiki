@@ -13,7 +13,7 @@ ____
 
 ### REFLECTIONZ:
 
-- RUNTIME_AXI_REFLECTIONZ file 
+- PROMPT_REFLECTIONZ file 
 - "RUN_AXI"
 - is a TXT_ file present
 - is a AXI_VOCAB file present
@@ -28,7 +28,7 @@ ____
 - MAKE EDITZ of TXTZ_ and REFZ_ until PRISTINE.
 - COMBINE into EDITZ_ file
 - "RUN_AXI"
-- RUNTIME_AXI_MEMORYZ file
+- PROMPT_MEMORYZ file
 - OUTPUT: DATA_ AI_METASTATE JSON
 - OUTPUT: QNA_
 - OUTPUT: MEMZ_ memoryz file
