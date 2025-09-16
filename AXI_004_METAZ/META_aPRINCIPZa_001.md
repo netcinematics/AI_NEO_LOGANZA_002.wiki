@@ -6,21 +6,16 @@ Actual_Actz_of_Remarkable_Principles.
 
 This file contains Principles_of_actual_remarkable_WORDZ.
 
-Also it curates principles for aSYNTAXa, aLOGIXa, aFLAWZa, aSOCIOa, and aTELLECTa.
+It also collates, principles for: aSYNTAXa, aLOGIXa, aFLAWZa, aSOCIOa, and aTELLECTa.
 
 ____
 ### PRINCIPLES_of_aTELLECTa:
 
 ____
 
-### PRINCIPLES_of_aSYNTAXa:
 
 #### aPRINCIPZaSUPPLaMENTZa:
 > Actual_Extra_Ability_of_Mind (aXTRaMENTZa), is a natural RESULT of EXTRA VOCABULARY Supplement (aXTRaTXTa).
-
-____
-
-### PRINCIPLES_of_aLOGIXa:
 
 
 #### aPRINCIPZaPROCESSaTELLECTa:
@@ -40,3 +35,14 @@ ____
 
 #### aPRINCIPZaXTRaLANGZa:
 > AXI is a HYBRID_LANGUAGE for Human and AI SYMBIOSIS - called aSYMBIOZa.
+
+____
+
+### PRINCIPLES_of_aSYNTAXa:
+
+____
+
+
+## PRINCIPLES_of_aLOGIXa:
+
+____
