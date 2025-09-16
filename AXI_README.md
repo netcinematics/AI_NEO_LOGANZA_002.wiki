@@ -1,5 +1,6 @@
 
 ## WORKFLOW: 
+
 This describes AXI process.
 
 > TXTZ->REFZ->EDITZ->MAPZ->MEMZ->XTRAZ.
@@ -30,6 +31,7 @@ O - "RUN_AXI"
 O - RUNTIME_AXI_MEMORYZ file
 O - OUTPUT: DATA_ AI_METASTATE JSON
 O - OUTPUT: QNA_
+O - OUTPUT: MEMZ_ memoryz file
 ____
 
 ### METASTATEZ:
