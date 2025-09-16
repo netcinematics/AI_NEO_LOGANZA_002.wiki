@@ -101,6 +101,8 @@ System heavy lifting.
 # week 2
 
 ### mcp
+Dr Tom Ye AI by Hand
+
 
 
 
