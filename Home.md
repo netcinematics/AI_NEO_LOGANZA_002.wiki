@@ -2,11 +2,33 @@ Welcome to the AI_NEO_LANGZA_001_WIKI!
 
 AI RESEARCH conducted to explore audacious GOALS for a NEW LANGUAGE called SYMBIOTIC_LANGUAGE_MODEL (aSYMBIOZa).
 
-~ aSYMBOLZa, [pronounced ah-symbols-ah]
+~ aSYMBIOZa, [pronounced ah-symb-eye-oh-zzz-ah]
 
-Is a HYBRID_AI_LANGUAGE (aLANGZa), to extend human intellect, in parallel - with AI - as aXTRaTellecta or AXI.
+Is a remarkable HYBRID_AI_LANGUAGE (aLANGZa), to extend human intellect, in parallel - with AI - and aXTRaTXTa, aXTRaTellecta or AXI for_short.
 
 > AXI is a SYMBIOTIC_LEARNING_MODEL.
+
+____
+
+### HISTORY 
+
+An actual breakthrough was discovered post grad from university - RHYMING SONG LYRICS.
+
+____
+
+### HYPOTHESIS:
+
+The CONCEPT that current humanity, appearz to be missing, in near totality is this:
+
+> ARTICULATED_LANGUAGE, and EXTRA INTELLECT - are two sides of the same coin.
+
+#### Scientific, hypothesis:
+
+When VOCABULARY that best_reflects_actual_reality, is extended or diminished - expect the same result on intellect.
+
+This is to say, when LANGUAGE is "twizted" by MISNOMER, and CLICHE leads a mind to CONCEPTS DISJUNCT from actual_reality - a predictable set of UNSEEN_PHENOMENA occurs reliably thereafter.
+
+____
 
 ## GOALZ
 
