@@ -1,12 +1,28 @@
 Welcome to the AI_NEO_LANGZA_001_WIKI!
 
-AI RESEARCH conducted to explore audacious GOALS for a NEW LANGUAGE called SYMBIOTIC_LANGUAGE_MODEL (aSYMBIOZa).
+AI RESEARCH conducted to EXPLORE, "technical greenfield" for NEW LANGUAGE called SYMBIOTIC_LANGUAGE_MODEL - aSYMBIOZa.
 
 ~ aSYMBIOZa, [pronounced ah-symb-eye-oh-zzz-ah]
 
-Is a remarkable HYBRID_AI_LANGUAGE (aLANGZa), to extend human intellect, in parallel - with AI - and aXTRaTXTa, aXTRaTellecta or AXI for_short.
+Is a remarkable HYBRID_AI_LANGUAGE (aLANGZa), to extend human intellect, in parallel and SYMBIOSIS with AI. 
+
+Using many novel innovations of: 
+
+- NATURAL_LANGUAGE_MECHANIZMS,
+- to "generate" aXTRaTXTa,
+- into aXTRaCONCEPTZ, called aWORDZa,
+- for aXTRaVIEWZa of ACTUeality,
+- and aXTRaTellecta or AXI for_short.
 
 > AXI is a SYMBIOTIC_LEARNING_MODEL.
+
+It curates natural and healthy practices in language_hygene, like:
+
+- Disambiguation 
+- RENAMER_MISNOMER
+- Reverse Disclarity 
+- REMEDYaMALADY
+- aForGoHa
 
 ____
 
@@ -14,48 +30,17 @@ ____
 
 An actual breakthrough was discovered post grad from university - RHYMING SONG LYRICS.
 
-____
+It reveals, a CASCADE_of_CONCEPTS, for technical "aXTRability", like:
+- aEXACTability,
+- aCOMBINability,
+- aDECIPHERZability,
+- aCOMPRESSability,
+- aXTRAability
 
-### HYPOTHESIS:
-
-The CONCEPT that current humanity, appearz to be missing, in near totality is this:
-
-> ARTICULATED_LANGUAGE, and EXTRA INTELLECT - are two sides of the same coin.
-
-#### Scientific, hypothesis:
-
-When VOCABULARY that best_reflects_actual_reality, is extended or diminished - expect the same result on intellect.
-
-This is to say, when LANGUAGE is "twizted" by MISNOMER, and CLICHE leads a mind to CONCEPTS DISJUNCT from actual_reality - a predictable set of UNSEEN_PHENOMENA occurs reliably thereafter.
+Words, built by fine-crafted Principles_of_AXI - to generate WORDZ.
 
 ____
 
-## GOALZ
-
-- custom TOKENS 
-- custom TOKENIZER 
-- web LLM or SLM
-
-NEW VOCABULARY like:
-
-- business jargon 
-- niche language 
-
-### Keywords
-
-Jargon BPE classification transfer learning fine-tuning 
-
-### TUTORIALS 
-
-Key tutorials for roadmap:
-
-### TECHNOLOGIES
-
-HuggingFace.js Transformers.js
-
-BPE byte-pair-encoding
-
-WordPiece
 
 ## DESCRIPTION 
 
@@ -85,5 +70,78 @@ The Open Neural Network eXchange (ONNX) format, facilitated by the Hugging Face 
 
 This phase utilizes the transformers.js library, which is specifically designed to execute ONNX models in a web-native context.
 
+____
+
+### HYPOTHESIS:
+
+The CONCEPT that current humanity, appearz to avoid, in near totality of incompleteness is this:
+
+> ARTICULATED_LANGUAGE, and EXTRA INTELLECT - are two sides of the same coin.
+
+#### Scientific, hypothesis:
+
+Exactly_Where VOCABULARY, that best_reflects_actual_reality: is extended or diminished - expect the same result on intellectual QOM.
+
+This is to say, when LANGUAGE is "twizted" by MISNOMER, and CLICHE, or disception: it is appears to act as natural_malnourishment to mind.
+
+Exacty_Where CONCEPTS DISJUNCT from actual_reality occur, as aDISReflectzeality - a predictable set of UNSEEN_PHENOMENA metriculates reliably thereafter.
+
+Equally, to such natural_mental_malnutrition, an exact opposite METASTATE awaitz all_human_minds, where astonishingly - the aREMEDYaMALADYa is avoidance of AMBIGUOZITY as root_cauze of actual_perpetual_confuzion.
+
+#### WHY?
+
+> Becauze, disception of any kind, is inherently DISCOURAGING to the CURIOUS mind.
+
+Exactly_Where, an unhealthy phenomena occurz, of cognitive_dissonance, into a aDISTURBanza of aDISSananza, around aFesteraDISSa, must result in a SAME_STRUGGLE - for healthy minds to continuously seek_actual_reality.
+
+> Exactly_Oppozite, of "vicious cycle", is "virtuous cycle".
+
+Ironically, this work explores BOTH binaries of actual_reality. For aCOMPLETENESS, of a collection of rationality that curates BOTH aFactza and aFalza.
+
+____
+
+## GOALS
+
+- CORPUS CURATION 
+- CONTINUOUS LEARNING 
+- custom TOKENS 
+- custom TOKENIZER 
+- web LLM or SLM
+
+NEW VOCABULARY like:
+
+- business jargon 
+- niche language 
+- exploration of technical ability.
+
+### Keywords
+
+Jargon, BPE, CL, classification, 
+
+- domain specific vocabulary 
+- transfer learning, 
+- standard fine-tuning, 
+- LoRA: low rank adaptation,
+- SFT: supervised fine tuning,
+- RLHF: Reinforcement Learning by Human Feedback
+
+seeding, natural language processing, NLP, LLM, RAG.
+
+### TUTORIALS 
+
+See index for roadmap:
+
+### TECHNOLOGIES
+
+HuggingFace.js Transformers.js
+
+BPE byte-pair-encoding
+
+WordPiece. TensorFlow.
+
+
 ### High-level ACTION PLAN
+
+See vibe coded index:
+
 
