@@ -2,7 +2,7 @@ Welcome to the AI_NEO_LANGZA_001_WIKI!
 
 AI RESEARCH conducted to EXPLORE, "technical greenfield" for NEW LANGUAGE called SYMBIOTIC_LANGUAGE_MODEL - aSYMBIOZa.
 
-~ aSYMBIOZa, [pronounced ah-symb-eye-oh-zzz-ah]
+~ aSYMBIOZa, [pronounced ahh-symb-eye-oh-zzz-ahh]
 
 Is a remarkable HYBRID_AI_LANGUAGE (aLANGZa), to extend human intellect, in parallel and SYMBIOSIS with AI. 
 
@@ -16,7 +16,7 @@ Using many novel innovations of:
 
 > AXI is a SYMBIOTIC_LEARNING_MODEL.
 
-It curates natural and healthy practices in language_hygene, like:
+It curates NATURAL and HEALTHY practices for language_hygene, like:
 
 - Disambiguation 
 - RENAMER_MISNOMER
@@ -28,14 +28,14 @@ ____
 
 ### HISTORY 
 
-An actual breakthrough was discovered post grad from university - RHYMING SONG LYRICS.
+An actual breakthrough, discovered post grad from university - RHYMING SONG LYRICS!
 
 It reveals, a CASCADE_of_CONCEPTS, for technical "aXTRability", like:
 - aEXACTability,
 - aCOMBINability,
 - aDECIPHERZability,
-- aCOMPRESSability,
-- aXTRAability
+- aCOMPRESSability, 
+- all in all, aXTRAability
 
 Words, built by fine-crafted Principles_of_AXI - to generate WORDZ.
 
