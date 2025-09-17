@@ -16,7 +16,7 @@ ____
 Also, aPRINCIPTZaTELLECTa.
 
 #### aPRINCIPZaSUPPLaMENTZa:
-> Actual_Extra_Ability_of_Mind (aXTRaMENTZa), is a natural RESULT of EXTRA VOCABULARY Supplement (aXTRaTXTa).
+> Actual_Extra_Ability_of_Mind (aXTRaMENTZa), is a natural RESULT of EXTRA VOCABULARY Supplement with aXTRaTXTa.
 
 #### aPRINCIPZaPROCESSaTELLECTa:
 > We cannot have Actual_EXTRA_INTELLECT, without EXTRA_EXACT_WORDZ.
@@ -46,7 +46,6 @@ Meanz, the most effective language is the one that flows smoothly, through the h
 
 #### aPRINCIPTZaCOMBINability:
 
-
 > All_WORDZ, should be aCOMBINable.
 
 #### aPRINCIPTZaEXACTability:
@@ -70,12 +69,16 @@ Focus on ENCOURAGEMENT. Encourage_Everyone, For_Good_of_Humanity, as best_reflec
 
 > All_WORDZ, should be aForGoHa.
 
-#### aPRINCIPTZaBrevity:
-The entire point of AXI, is a syntax, to enable humanz and AI - to COMPRESS: MAX_EXACT_CLARITY, into fewest letters, AMBIGUITY, MISNOMER, Confuzion, in MIN_WORDZ.
+#### aPRINCIPTZaCompressa:
+The entire point of AXI, is a syntax, to enable humanz and AI - to COMPRESS: MAXIMUM_CLARITY, into fewest letters possible. 
+
+> The GOAL is MAX_EXACT_CLARITY, of CONCEPT expression and articulation - compressed within minimum decipherable WORDZ.
+
+Parallel to AMBIGUITY, MISNOMER, and Confuzion, aINVERZaCLARIa appearz to persist - in MIN_EXACT_WORDZ, best_reflective_of_ACTUeality. 
 
 > All_WORDZ, should be aBREVIa, except for where a few letters enable aPOETICa - in balance with aMAXaClaria.
-____
 
+____
 
 ### PRINCIPLES_of_aLOGIXa:
 
