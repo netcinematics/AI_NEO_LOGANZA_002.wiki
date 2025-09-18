@@ -17,59 +17,61 @@ This post RECOUNTS the major AI INNOVATION, of REFLECTIONZ.
 The AI Renaissance of a spark_metaphor, and aPRYZMa, in aMECHANIZMaSTORYa.
 
 `AI is under "AI:"`
-Human is under ">"
+Human is under ">" blockquote, and normal text.
+
 [Paraphrased]
 ____
 
 ### Prompt
 
-> Why do so many search for superintelligence in a computer - but not the human mind?
+> Why do so many humans search for superintelligence in a computer - but not the human mind?
 
 ### CHAT: 
 
-AI: For good reason!
+'AI: For good reason!
 
-- Biologic Limitation of Cognition 
-    
-> Fair. Historically. ERROR: maybe not forever 
-
-AI: "Intelligence Explosion" R.K.
-    - Feedback loop
-
+- Biologic Limitation of Cognition '  
+____
+Fair. Historically. 
+ERROR: maybe not forever 
+____
+'AI: "Intelligence Explosion" R.K.
+    - Feedback loop'
+___$
 > MISNOMER: rename "intelligence explosion" to CASCADE_of_CONCEPTS, because it was a cascade, not explosion.
-
-AI: "Speed of light" advantage for AI.
-
-> ERROR: this logic holds bias of competitive view? Also, OVERSIGHT: of alternative options.
-
-AI: "Hive mind" advantage AI
-    - instant LEARNING 
-
-> MISNOMER: hive mind is also ECHO Chamber. It may not be ideal.
-
-AI: "instant upgradeability"
-    - "evolution is slow"
-
-> ERROR: not always...
-
-AI: "money", AI is worth money
-    - competitive advantage
- 
->  human intellect zero?
-
-AI: "military funding"
-    - "human intellect unwanted"
-
-> ERROR: unnecessary 
-
+____
+'AI: "Speed of light" advantage for AI.'
+____
+ERROR: this logic holds bias of competitive view? Also, OVERSIGHT: of alternative options.
+____
+'AI: "Hive mind" advantage AI
+    - instant LEARNING '
+____
+> MISNOMER: hive mind is also ECHO Chamber. Instant learning, does not assure wizdom - may not be ideal. May be corrupted 
+____
+'AI: "instant upgradeability"
+    - "evolution is slow"'
+___
+> ERROR: not forever. Not with SYMBIOSIS.
+____
+'AI: "money", AI is worth money
+    - competitive advantage'
+____
+Human intellect worth zero?
+____
+'AI: "military funding"
+    - "human intellect unwanted"'
+____
+ERROR: unnecessary 
+____
 ### INTERESTING ERROR:
 
-AI: "BLACK BOX of HUMAN MIND"
+'AI: "BLACK BOX of HUMAN MIND"
     - we can improve computers
     - not human minds, black box
     - do not understand concepts 
-    - do not understand MECHANISMS.
-
+    - do not understand MECHANISMS.'
+____
 > Agree, but here is the amazing part AI - where your training is INCOMPLETE.
 ____
 
