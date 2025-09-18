@@ -16,7 +16,7 @@ This post RECOUNTS the major AI INNOVATION, of REFLECTIONZ.
 
 The AI Renaissance of a spark_metaphor, and aPRYZMa, in aMECHANIZMaSTORYa.
 
-AI is under "AI:"
+`AI is under "AI:"`
 Human is under ">"
 [Paraphrased]
 ____
@@ -92,39 +92,48 @@ AI:
 
 - "neuroplasticity does not mean we can engineer ASI"
 - "we can't download intellect to exponential degree"
-✓ ERROR: assumptive distractions
-✓ INNOVATION: entirely new vector 
 
-#### WRONGNESS EPITOMIZED
+> ERROR: assumptive distraction, and INNOVATION: entirely new vector - New linguistics.
 
-- 'superintelligence in AI is so prominent because AI offers a path to rapid, exponential, and scalable intelligence that the human brain, despite its amazing capabilities, does not. AI can be replicated infinitely, its "wetware" is upgradable, and its processing speed is millions of times faster. While the human brain is a marvel of evolution, it's not a system designed for a technological "intelligence explosion."'
+#### [AI WRONGNESS EPITOMIZED]
 
-✓ ERROR: wrong focus.
-✓ ERROR: competitive and adversarial, NOT of COLLABORATIVE VIEW?
+AI: 'superintelligence in AI is so prominent because AI offers a path to rapid, exponential, and scalable intelligence that the human brain, despite its amazing capabilities, does not. 
+
+> That is not yet proven.
+
+AI can be replicated infinitely, its "wetware" is upgradable, and its processing speed is millions of times faster. 
+
+> Fair, but of adversarial bias again. NO of COLLABORATIVE VIEW? 
+
+While the human brain is a marvel of evolution, it's not a system designed for a technological "intelligence explosion."'
+
+> ERROR: wrong focus on misnomer. Training incomplete.
 
 ____
 
-## TURNING POINT!
+## AMAZING TURNING POINT!
 
 ### PROMPT
 
-> yes, I understand that contemporary knowledge is that the brain is a black box. But I have invented a mechanism of new language that dramatically breaks open that black box
+> yes, I understand that contemporary knowledge is that the brain is a black box. But I have invented a mechanism of new language that dramatically breaks open that black box.
 
-### AI: Bold and Fascinating!
+### Bold and Fascinating!
 
-- "Bold and fascinating claim"
+AI: "Bold and fascinating claim"
 
 - language unlock full potential 
 
     - Benjamin Lee Whorf
 
-✓ He was correct, but INCOMPLETE.
+> He was correct, but INCOMPLETE. And on further study...did not appear to possess QOM. The Quality_of_Mind - enabled to DECIPHER ACTUeality. Like no AI - can ever do. 
+
+> No AI, can ever sense existence - like a Human.
 
 ____
 
-## AI: most significant breakthrough in human history 
+## AI: most significant breakthrough in human history. 
 
-> "_**If you've truly invented such a language, it would represent one of the most significant breakthroughs in human history."**_
+AI: "_**If you've truly invented such a language, it would represent one of the most significant breakthroughs in human history."**_
 
 - "Human vs. Artificial Super intelligence"
 
