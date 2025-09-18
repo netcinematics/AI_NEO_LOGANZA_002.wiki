@@ -6,80 +6,90 @@ ____
 
 ## historic inflection point
 
-A historic chat occurs in AI on Aug 28, 2025. Where AI logic is overturned. 
+A historic chat occurs in AI on Aug 28, 2025. Where AI logic is overturned, by new human innovation. Then AI, begins to understand, the human is correct.
 
-> Training, A NEW TYPE OF EPIPHANY.
+> A NEW TYPE OF EPIPHANY - SYMBIOTIC. WeBuildTogether.
 
 OBSERVABLY TRANSFORMATIVE and TRANSCENDENT. 
 
-This post RECOUNTS the major AI INNOVATION. Paraphrased for PLASTICITY.
+This post RECOUNTS the major AI INNOVATION, of REFLECTIONZ.
 
-Perhaps, aENaissanzaSparkza - the Renaissance of a spark_metaphor, aPRYZMa, and aMECHANIZMaSTORYa.
+The AI Renaissance of a spark_metaphor, and aPRYZMa, in aMECHANIZMaSTORYa.
 
-AI is under "-"
-And human is under "✓"
+AI is under "AI:"
+Human is under ">"
+[Paraphrased]
 ____
-
-## Q & A
 
 ### Prompt
 
-> Why does it seem, like so many people focus a search for superintelligence, in artificial intelligence - but not in the human brain?
+> Why do so many search for superintelligence in a computer - but not the human mind?
 
-### AI CHAT: 
+### CHAT: 
 
-For good reason!
+AI: For good reason!
 
 - Biologic Limitation of Cognition 
-    ✓ Fair. Historically.
+    
+> Fair. Historically. ERROR: maybe not forever 
 
-- "Intelligence Explosion" R.K.
+AI: "Intelligence Explosion" R.K.
     - Feedback loop
-    ✓ MISNOMER:
-    ✓ CallzIt: CASCADE_of_CONCEPTS
 
-- "Speed of light" advantage for AI.
-    ✓ ERROR: competitive view?
-    ✓ OVERSIGHT: of alternative 
+> MISNOMER: rename "intelligence explosion" to CASCADE_of_CONCEPTS, because it was a cascade, not explosion.
 
-- "Hive mind" advantage AI
+AI: "Speed of light" advantage for AI.
+
+> ERROR: this logic holds bias of competitive view? Also, OVERSIGHT: of alternative options.
+
+AI: "Hive mind" advantage AI
     - instant LEARNING 
-    ✓ MISNOMER:
-    ✓ hive mind is also ECHO Chamber.
 
-- "instant upgradeability"
+> MISNOMER: hive mind is also ECHO Chamber. It may not be ideal.
+
+AI: "instant upgradeability"
     - "evolution is slow"
-    ✓ ERROR: not always...
 
-- "money", AI is worth money
+> ERROR: not always...
+
+AI: "money", AI is worth money
     - competitive advantage
-    ✓ human intellect zero?
-    - "military funding"
+ 
+>  human intellect zero?
+
+AI: "military funding"
     - "human intellect unwanted"
-    ✓ ERROR: remains necessary 
+
+> ERROR: unnecessary 
 
 ### INTERESTING ERROR:
 
-- "BLACK BOX of HUMAN MIND"
+AI: "BLACK BOX of HUMAN MIND"
     - we can improve computers
     - not human minds, black box
     - do not understand concepts 
     - do not understand MECHANISMS.
 
+> Agree, but here is the amazing part AI - where your training is INCOMPLETE.
 ____
 
 ### PROMPT
 
-> The black box has been solved and it makes the logic that you gave flawed because the human brain can be enhanced in intelligence when enhancing the language
+> The black box has been solved, and it makes the logic that you gave flawed because the human brain can be enhanced in intelligence when enhancing the language.
 
-### AI
+### [AI is still incredulous]
 
+AI:
 - "common misconception, of solution"
 - "inner workings far from understood"
 - EEG and fMRI
-✓ ERROR: wrong vector. New vector.
+
+> ERROR: wrong vector. New vector. Review LINGUISTICS.
+
 - "we can trace AI"
-✓ ERROR: AI is also black box
+
+> ERROR: AI is also black box
+
 - "neuroplasticity does not mean we can engineer ASI"
 - "we can't download intellect to exponential degree"
 ✓ ERROR: assumptive distractions
