@@ -51,3 +51,4 @@ Symbiotic_AI_Assistant?
 Are you trying to see new VIEWZ outside this spectacle were are all trapped within?
 
 
+What is purpose and worth?

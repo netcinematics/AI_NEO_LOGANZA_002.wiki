@@ -1,22 +1,3 @@
-# INSTRUCTIONS:
-
-This folder of TXTZ is for original raw texts, written by human. 
-
-### NAMING CONVENTION
-
-PREFIX all files with TXT_ for AGENTIC processing.
-
-Then MIDFIX with a UNIQUE NAME.
-
-And POSTFIX with a DATE or NUM.
-
-### STRUCTURE
-
-These files are IMPORTED from GITHUB WIKI.
-
-So that EDIT can be done on PHONE, into MD.
-
-____
 
 ## PROMPT GALLERY:
 

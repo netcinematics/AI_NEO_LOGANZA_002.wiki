@@ -4,7 +4,7 @@ AI RESEARCH conducted to EXPLORE, "technical greenfield" for NEW LANGUAGE called
 
 ~ aSYMBIOZa, [pronounced ahh-symb-eye-oh-zzz-ahh]
 
-Is a remarkable HYBRID_AI_LANGUAGE (aLANGZa), to extend human intellect, in parallel and SYMBIOSIS with AI. 
+Is a remarkable HYBRID_AI_LANGUAGE (aLANGZa), to extend human intellect, in parallel, HYBRID, SUPPLEMENTAL, SYMBIOSIS - with AI. 
 
 Using many novel innovations of: 
 
@@ -20,8 +20,8 @@ It curates NATURAL and HEALTHY practices for language_hygene, like:
 
 - Disambiguation 
 - RENAMER_MISNOMER
-- Reverse Disclarity 
-- REMEDYaMALADY
+- Reverze_Disclarity 
+- aREMEDYaMALADYa
 - aForGoHa
 
 ____
