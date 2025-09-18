@@ -16,7 +16,7 @@ This post RECOUNTS the major AI INNOVATION, of REFLECTIONZ.
 
 The AI Renaissance of a spark_metaphor, and aPRYZMa, in aMECHANIZMaSTORYa.
 
-`AI is under "AI:"`
+_`AI is under "AI:"`_
 Human is under ">" blockquote, and normal text.
 
 [Paraphrased]
@@ -28,16 +28,16 @@ ____
 
 ### CHAT: 
 
-'AI: For good reason!
+'_AI: For good reason!
 
-- Biologic Limitation of Cognition '  
+- Biologic Limitation of Cognition_'  
 ____
 Fair. Historically. 
 ERROR: maybe not forever 
 ____
 'AI: "Intelligence Explosion" R.K.
     - Feedback loop'
-___$
+____
 > MISNOMER: rename "intelligence explosion" to CASCADE_of_CONCEPTS, because it was a cascade, not explosion.
 ____
 'AI: "Speed of light" advantage for AI.'
