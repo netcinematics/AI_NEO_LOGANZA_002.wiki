@@ -1,6 +1,10 @@
-# aTRANCENDZa
+# ORIGINstory
+
+~aTRANCENDZa
 
 Actual_ACTZ_of_Transcendence.
+
+> An instance of generative_intelligence - shown here.
 
 ____
 
