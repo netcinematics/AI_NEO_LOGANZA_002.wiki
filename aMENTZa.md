@@ -54,6 +54,6 @@ aSTORMaMENTZa and aPLACIDaMENTZa.
 
 > aSTATICaMENTZa.
 
-> Without these WORDZ, these CONCEPTZ cannot flow into MINDZEYE, as aXTRaVIEWZa.
+> Without these WORDZ, these CONCEPTZ cannot flow into MINDZEYE, as aXTRaVIEWZa. And WeCannotaKnowa.
 
 The same as the aXTRaTellecta between 
