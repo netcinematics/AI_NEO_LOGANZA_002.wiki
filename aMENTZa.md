@@ -2,6 +2,21 @@
 
 All the types of mentality, METASTATE layers - including actual_extra_mentza.
 
+____
+
+### aEMPIRaMENTZa
+
+> Empirically, numbers will show we are missing_wordz, we_need_wordz - and without_wordz our mentality is "blocked" or aBLOXa.
+
+1. Numbers show degree to which a word/concept is missing. By relative dissimilarity co-efficient. Or aVOIDZa.
+
+2. Numbers show importance of words, to link to other words, as a cascade co-efficient. Where cascade of concepts "extendz" on extended VOCABULARY.
+
+3. Numbers show degree to which cascade of concepts is limited by limited VOCABULARY - aBLOXa.
+____
+
+### aSTRATaMENTZa 
+
 Possibly the smallest mentality is aSPARKaMENTZa.
 
 Around that, aCOREaMentza.
@@ -14,11 +29,14 @@ And aCarnalaMentza above that.
 
 With aXTRaMENTZa and aXTRaTELLECTa encompassing.
 
+But that aSTRATaMENTZa is not the key topic for this aTXTa. Much more important conceptz await us. As very difficult to craft a proper aNamerizma.
+
+### aPHENOMZaMISNOMERaMENTZa
+
 > NOT higher or lower - that is an unhealthy MISNOMER - of considerable (real) damage on aInnocenzaMentza.
 
-But that aSTRATaMENTZa is not the key topic for this aTXTa. A much more important concept is very difficult to craft a proper aNamerizma.
 
-Two topics are related - and exceptionally elusive to name.
+
 
 1. What do we call the distance in mentality between a dinosaur like a raptor - and the smartest human to ever exist?
 
@@ -64,3 +82,4 @@ The same as the aXTRaTellecta between dinosaurs and humans, and then again aBeyo
 
 aPHENOMZaCHAZMa, aPHENOMZaSTATICaMENTZa and aPHENOMZaSEEKZaMENTZa.
 
+aBLOXaMENTZa, aCONFUZaMENTZa, aILLUZaMENTZa.
