@@ -131,38 +131,55 @@ Such OBLIVIOUS contented, OMISSION_of_EXACTNESS, within popular CONSENSUS_of_act
 
 > NOT "higher" or "lower" mentality. But an unhealthy MISNOMER - of considerable actual_damage upon PLASTICITY of aInnocenzaMentza.
 
+> It is far better to classify ALL_INTELLECT as extra - to best_reflect_ACTUeality.
 
-#### aPHENOMZaVOIDZaMENTZa
+Proof of point: is anyone "superintelligent" while they sleep? When first born, while one defecates, or when we die? No. "Superintelligence" is a MISNOMER the same as "higher order" and "higher IQ". 
+
+We have a simple wrinkle_of_articulation in vocabulary. When popular, each ECHO, is an unintentional endorsement of false_logic and actual_consensus_of_falseness. 
+
+Which causes actual_social_mental_blockage, as unjust_social_rejection, or unkust_averzion_of_contemplation. 
+
+Silently an UNSEEN cauze of aBLOXaMENTZa, like mud in the mind. 
+
+Or aKNOTZa, like logic_knotz in human_fabric. Third, aSocioaDissaToxica - of unnatural DISCOURAGEMENT for natural brightness, dimmed, of mental_potential - by actual_false_projections of another.
+
+> Where such a minor misnomer, begins as a wrinkle in vocabulary - but ends as a deeply inhumane and unseen, unhealthy, injustice, forced upon innocent joy for mental_potential.
+
+____
+
+#### aXPLORaSTRATZaMENTZa
 
 1. What do we call the distance in mentality between a dinosaur like a raptor - and the smartest human to ever exist?
+
+Isn't a "higher order", really a dissolution of the majesty actually still mysterious before us.
 
 > What about the intellect difference between a bug and a bird?
 
 In other words the multiple layers of aSTRATaMENTZa - what do we call the divide?
 
-> aCHAZMaMENTZa?
+> aCHAZMaMENTZa? aDIVERGEaMENTZa, aDisjunctaMentza, aExtendzaMentza.
 
-aDIVERGEaMENTZa, aDisjunctaMentza.
+OR all just aXTRaMENTZa.
 
-aEvolveaMentza, aExtendzaMentza
+Yes, becauze, aXTRaMentza seems to best_reflect_actual_reality - with far less DISCOURAGING BIAS projected unjustly.
 
-OR just aXTRaMENTZa?
+And aCHAZMaMENTZa seems valid in the sense of mental_distance between bug and tree - is vast. Equally massive to the mental_distance between dinosaurs and modern human. With equal aVASTaCHAZMa yet existent aBeyond_All_Human_Mind.
 
-Yes aXTRaMentza seems to reflect_actual_reality.
+NOW ABOUT that aSTRATaMENTZa beyond human intellect?
 
-And aCHAZMaMENTZa seems valid here.
-
-NOW WHAT ABOUT the aSTRATaMENTZa beyond human intellect?
-
-> aCONCEPTZaBeyondUs
+> aCONCEPTZaBeyondUs is aEMERGENTZaMENTZa.
 
 2. What do we call it, for humans - to not yet have a concept in mind?
 
-To be completely devoid of a specific type of mentality, or mental ability. Like an atrophy of muscle - but aMalnourishedaMENTZa.
+To be completely devoid of a specific type of mentality, or mental ability. Like an atrophy of muscle - but of actual_malnourished_mentality.
 
-> aMALaMENTZa, aDISSaMENTZa.
+Articulate each separate concept as: aMALaMENTZa, aDISSaMENTZa, or aEMERGENTZaMENTZa.
 
-aDEVOIDaMENTZa. OR
+We need to be more exact with our aQOMa. And far less ambiguous, biased, and oblivious.
+
+We need to approach aVOIDaMENTZa, or a sleepy, drunk, or depressed human mind - with equal respect given a certificate.
+
+Becauze of potential mentality - not just previously proven mentality. Often proven haphazardly.
 
 aSTORMaMENTZa and aPLACIDaMENTZa.
 
