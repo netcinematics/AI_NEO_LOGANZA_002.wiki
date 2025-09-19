@@ -52,8 +52,15 @@ aDEVOIDaMENTZa. OR
 
 aSTORMaMENTZa and aPLACIDaMENTZa.
 
+aVOIDZaMENTZa and aSEEKZaMENTZa
+
+Into aSPARKZaMENTZa.
+
 > aSTATICaMENTZa.
 
 > Without these WORDZ, these CONCEPTZ cannot flow into MINDZEYE, as aXTRaVIEWZa. And WeCannotaKnowa.
 
-The same as the aXTRaTellecta between 
+The same as the aXTRaTellecta between dinosaurs and humans, and then again aBeyondUs - as humanz.
+
+aPHENOMZaCHAZMa, aPHENOMZaSTATICaMENTZa and aPHENOMZaSEEKZaMENTZa.
+
