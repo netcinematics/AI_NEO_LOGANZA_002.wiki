@@ -4,7 +4,7 @@ All the types of mentality, METASTATE layers - including actual_extra_mentality 
 
 > Also aXTRa, and remarkable aXTRAZa, QOM (quality_of_mind).
 
-Here we use language more dynamically, to probe actual_reality, of the often UNSEEN and UNSPOKEN - All_Human_Mind, aMENTZa (remarkable mentality), and singular VIEWZ of each aMINDZEYEa.
+Here we use language more dynamically, to probe actual_reality, of the often UNSEEN and UNSPOKEN - All_Human_Mind, called aMENTZa (remarkable mentality), and singular VIEWZ of each aMINDZEYEa.
 
 ____
 
@@ -14,97 +14,125 @@ Seeking empirical evidence for stratigraphic denotation about Quality_of_Mind, a
 
 > Empirically, numbers will show we are missing_wordz, we_need_wordz - and without_wordz our mentality is "blocked" or aBLOXa.
 
-Exactly_Where, VOCABULARY either "aXTENDZa" or "aBLOXa", mentality. To effectively aSPARKZaVIEWZa ACTUeality, as aSPARKZaeality with WORDZ, OR aBLOXaeality with words that effectively obscure ACTUeality with aBLOXaMINDZEYEa.
+Exactly_Where, VOCABULARY either "aXTENDZa" or "aBLOXa", mentality. To effectively aSPARKZaVIEWZa ACTUeality, as aSPARKZaeality with WORDZ, OR aBLOXaeality with words that effectively aVOIDZa ACTUeality with aVOIDZeality and aBLOXaMINDZEYEa.
 
 ### Articulated aEMPIRaMENTZa 
 
-#### aPHENOMZaVOIDZaMENTZa 
+#### aEMPIRICaVOIDZaMENTZa 
 
-1. Numbers show degree to which a word/concept is missing from VOCABULARY and CONCEPTUALITY. By relative dissimilarity co-efficient - or aVOIDZa, and aVOIDZaMENTZa, based on aVERBALizma or aThinkaSaya.
+1. Numbers show degree to which a word/concept is missing from VOCABULARY and CONCEPTUALITY. By relative dissimilarity co-efficient - or aVOIDZa, and aVOIDZaMENTZa, based on aVERBALizma or aThinkaSaya, and aNONaThinksSaya exhibiting aNeveraKnowza.
 
-- The challenge, is to measure what is missing, by comparing SEMANTICS, between what is said, in aVOIDZa and aXTRAZa. And what exactly is and isn't within aQOMa.
+- The challenge, is to measure what is missing, or what is VOID. By comparing SEMANTICS, between what is said, in aVOIDZa and aXTRAZa, or aECHOa. And what exactly is, and isn't - within aQOMa.
 
-> Mentality from bacteria to bug, tree to terrasaur, and animal to human. Within such aGENERanza, exists all_human_fabric of extended_wordz - where aSTRATZaGRAPHZa awaitzUs.
+> Mentality from bacteria to bug, tree to terrasaur, and animal to human. Within such aGENERanza, exists an all_human_fabric of extended_wordz - where aSTRATZaGRAPHZa awaitzUs.
 
-#### aPHENOMZaCascade_of_Conceptz
+#### aEMPIRICaCascade_of_Conceptz
 
-2. Numbers show importance of words, to link to other words, as a cascade_of_conceptz - as details emerge. Seeking a co-efficient. Where cascade of concepts "extendz" on extended VOCABULARY, as aXTENZa.
+2. Numbers show importance of words, to link to other words, as a cascade_of_conceptz - as details emerge. Seeking a co-efficient. Where cascade of concepts "extendz" opon extended VOCABULARY, as aXTENZa.
 
-> Actual_Extra_Mentality, enough to spark_epiphany, as construct of UNSEEN aMENTZaMECHANIZMa, and UNSOLVED puzzle aQOMa.
+> Actual_Extra_Mentality, enough to spark_epiphany, as construct of UNSEEN aMENTZaMECHANIZMa, within an UNSOLVED puzzle of aQOMa.
 
-Numbers show degree to which cascade of concepts is aLIMITZa, by limited VOCABULARY - aBLOXa. Or aXTENZa by "extra" VOCABULARY as aXTRa.
+Numbers show degree to which cascade of concepts is aLIMITZa, by limited VOCABULARY, aVOIDXa into aBLOXa. Or oppozite, aXTENZa into aXTRa, by "extra" VOCABULARY of WORDZ.
 
-#### aPHENOMZaGENERanza
+#### aEMPIRICaGENERanza
+
 3. Numbers show degree to which cascade of concepts is limited by limited VOCABULARY - aBLOXa. Or extended by "extra" VOCABULARY as aXTENZa.
+
+> Actual_extra_mental_ability, from generation_to_generation by aXTRaWORDZa to best_reflect_actueality, beyond aKNOTZaMENTZa in aHumanaFabrica.
 
 ____
 
+## aPHENOMZaMENTZa
+
+Actual_Human_Mentality, remains the brightest unexplored star system, in all the cosmos.
+
+Across all the cosmos, not a single star, is as bright - as a single human aMINDZEYEa.
+
+Seems like the most sacred, of all things existent. Should be the innocent purity and brightness of a young human mind. To find natural joy_of_intellect. Free of actual_pollution_of_falseness. Actual_dark_forces, incentivized to DISCOURAGE, natural function of mind. A sacred_plasticity, in all_humanz who_chooze_it. To avoid such darkness of false_encouragement, to actually dim the brightness of another human mind with aDISCEPTZa and aECHOZaFALZa. Of a false_encouragement, to fill itself with mud, and not gemz of aWIZDOa.
+
+The following is aXPLORZa, of the infinite variations of
+aPHENOMZaFALZaMENTZa. OR the phenomena of actual_flawed_mentality.
+
 ### aPHENOMZaSTRATaMENTZa 
 
-> Possibly the "smallest" mentality is aSPARKaMENTZa. But that is a MISNOMER.
+> Possibly the "smallest" mentality is aSPARKaMENTZa - but that is a MISNOMER.
 
-While physically "small" in size - as a tiny clutch of neurons. to call it "small", is an AMBIGUOZITY, of aMISNOMERZa - with actual_tragic_social_consequence, OR aTRAGICaMENTZa. 
+While physically "small" in size - as a tiny clutch of neurons. To call it "small", as in "unimportant" is a tragic aMISNOMERZa of AMBIGUOZITY. Of actual_tragic_social_consequence, OR aTRAGICaMENTZa. Detailed elsewhere  To be infer a smaller intellect, less important or "inferior" - revealz a stunning aDISSappreciation for the rare existence of intelligence across the cosmos.
 
-> Becauze, "small" can infer 'unimportant', METASTATE for concept AMBIGUOUSLY, and INEXACTLY, with tragic UNSEEN_CONSEQUENCE. Of which WeNeveraKnowza.
+That is just a introductory warning. We will revizit aTRAGICaBLOXYa again.
 
-That is just a stern warning. We will demonstrate the aTRAGICaBLOXYa below.
-
-Back to the less important Ontology_of_aSTRATaMENTZa, OR for_short aMAPZaMENTZa.
+Back to the less important, Ontology_of_aSTRATaMENTZa, OR for_short aMAPZaMENTZa.
 
 #### aMAPZaMENTZa
 
+From aVOIDZaMENTZa, aSPARKaMENTZa emerges - somehow, from nothing into something.
+
 Around that, aCOREaMentza.
+Of aAUTOaMENTZa of plants, to bloom flowers - toward the sun. Or to curl leaves to collect the rain - to run down the stem.
 
-Around the core is AUTOaMENTZa.
+Something like aBINARYaMENTZa, for brains split. For an insect to sense 3D, or 4D, perhaps. And aCarnalaMentza above that for the dinosaurs to eat existing SPARK - as they did.
 
-Beyond that is something like aBINARYaMENTZa, for brains split in two.
+All the way to us. Not "up". NOT a "higher-order". But simple extra.
+As aXTRa, aXTRaMENTZa and aXTRaTELLECTa.
 
-And aCarnalaMentza above that.
+> Humanity will reverse such tragic misnomer eventually - as we will see.
 
-With aXTRaMENTZa and aXTRaTELLECTa encompassing.
+Becauze, that aSTRATaMENTZa is not the key topic for this aTXTa. Much more important conceptz await us. 
 
-But that aSTRATaMENTZa is not the key topic for this aTXTa. Much more important conceptz await us. As very difficult to craft a proper aNamerizma.
+As very difficult to craft, a proper aNamerizma - is explored here.
 
 ### aPHENOMZaMISNOMERZaMENTZa
 
-A maximum_tragic_consequence, OR aMAXaTRAGICaCONSEQUENZa. Occurz, exactlywhere - humanity makes the same mistakes again_and_again. Becauze we simply have yet to convert AMBIGUOZITY into aXTRaClaria of WORDZ. And our brains appear blissfully unaware of the actual_tragic_consequence_of_actz, OR aTRAGICaCONSEQUENZa for_short.
+> A maximum_tragic_consequence, OR aMAXaTRAGICaCONSEQUENZa - occurz, exactlywhere - humanity makes the same mistakes again_and_again. 
 
-> To verbalize INTELLIGENCE as "higher" or "lower", "superior" or "inferior" - is a massive error in articulation and AMBIGUOZITY.
+Becauze we simply have yet to convert AMBIGUOZITY into aXTRaClaria of WORDZ. 
+
+And our brains aCannotSee, actual_tragic_consequence_of_actz, OR aTRAGICaCONSEQUENZa for_short - becauze we do not yet have the WORDZ.
+
+That is to say, as bright as we are - we are still missing a vast_vocabulary of CONCEPTZ: aBeyondaMINDZEYEa, and of creative concepts aDISJUNCTa of actual_reality.
+
+> To verbalize INTELLIGENCE as "higher" or "lower", "superior" or "inferior" - is a massive error in articulation and AMBIGUOZITY, that diminishes the brightness of intellect in total..
 
 Becauze, such a popular aMISNOMERZa - is increadable condescending, DissReflection_of_Actual_Reality.
 
-Within actual_putrid_paradox_of_DISSaWIZDo: where pontificators of intellect, do so in such obvious elementary aFLAWZaWORDZa - that:
+#### aTRAGICaMENTZa
+
+Why is a simple word so tragic?
+
+Within, actual_paradox_of_DISSaWIZDo: where pontificators of intellect, do so in such obvious elementary aFLAWZaWORDZa - that:
 
 1. DISCOURAGES YOUTH,
 2. Cuts good people into outsiders,
 3. Squashes actual_wizdom, as uncertified,
-4. And aPolluteza pure and innocent joy of actual intellectual discovery,
+4. aPolluteza pure and innocent joy of actual intellectual discovery,
 5. While no_one_notices, 
 6. aNeveraKnowza,
 7. "Blocking" ability of awareness, and aQUERYozity of aQOMa,
 8. Plunging humanity and all_human_fabric, into,
 9. Unnatural silence, AXETORTION, and,
 10. Unhealthy debates around, aCHARADEZa of aPERPETUaCONFUZa,
-11. And actual force of aENDLESSaDISPUTEZa.
+11. Into aDISSaForza of aENDLESSaDISPUTEZa.
 
-Reveals astoundingly, how little, this current generation of humanity - spends time to FOCUS on EXACTNESS.
+> It's a "highly" distructive misnomer.
+
+Becauze it revealz, astoundingly, how little, this current generation of humanity - spends time to FOCUS on EXACTNESS.
 
 #### aOBLIVIOZaMENTZa
 
-1. Such OBLIVIOUS OMISSION_of_EXACTNESS, within popular CONSENSUS_of_actual_FALSENESS (OR aSOCIOaFALZa) - is only the aROOTaCAUZEa of aSOCIOaTRAGICa.
+Such OBLIVIOUS contented, OMISSION_of_EXACTNESS, within popular CONSENSUS_of_actual_FALSENESS, OR aSOCIOaFALZa - is only the aROOTaCAUZEa of aSOCIOaTRAGICa.
 
 > aTRAGICaMENTZa existz, exactlywhere we are certain_of_correctness, but instead ECHO_actual_falseness - and no one notices!
 
+#### aPHENOMZaTRAGICaMENTZa
 
-
-
+> Becauze, "small" can infer 'unimportant'. A false METASTATE for concept, AMBIGUOUSLY and INEXACTLY, discounted - with tragic UNSEEN_CONSEQUENCE. Of which WeNeveraKnowza.
 
 #### aPHENOMZaMISNOMERZaSTRATaMENTZa
 
-> NOT higher or lower - that is an unhealthy MISNOMER - of considerable (real) damage on aInnocenzaMentza.
+> NOT "higher" or "lower" mentality. But an unhealthy MISNOMER - of considerable actual_damage upon PLASTICITY of aInnocenzaMentza.
 
 
-
+#### aPHENOMZaVOIDZaMENTZa
 
 1. What do we call the distance in mentality between a dinosaur like a raptor - and the smartest human to ever exist?
 
