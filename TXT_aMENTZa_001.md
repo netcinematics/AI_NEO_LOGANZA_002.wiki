@@ -39,9 +39,19 @@ Numbers show degree to which cascade of concepts is aLIMITZa, by limited VOCABUL
 
 ____
 
-### aSTRATaMENTZa 
+### aPHENOMZaSTRATaMENTZa 
 
-Possibly the smallest mentality is aSPARKaMENTZa.
+> Possibly the "smallest" mentality is aSPARKaMENTZa. But that is a MISNOMER.
+
+While physically "small" in size - as a tiny clutch of neurons. to call it "small", is an AMBIGUOZITY, of aMISNOMERZa - with actual_tragic_social_consequence, OR aTRAGICaMENTZa. 
+
+> Becauze, "small" can infer 'unimportant', METASTATE for concept AMBIGUOUSLY, and INEXACTLY, with tragic UNSEEN_CONSEQUENCE. Of which WeNeveraKnowza.
+
+That is just a stern warning. We will demonstrate the aTRAGICaBLOXYa below.
+
+Back to the less important Ontology_of_aSTRATaMENTZa, OR for_short aMAPZaMENTZa.
+
+#### aMAPZaMENTZa
 
 Around that, aCOREaMentza.
 
@@ -55,7 +65,41 @@ With aXTRaMENTZa and aXTRaTELLECTa encompassing.
 
 But that aSTRATaMENTZa is not the key topic for this aTXTa. Much more important conceptz await us. As very difficult to craft a proper aNamerizma.
 
-### aPHENOMZaMISNOMERaMENTZa
+### aPHENOMZaMISNOMERZaMENTZa
+
+A maximum_tragic_consequence, OR aMAXaTRAGICaCONSEQUENZa. Occurz, exactlywhere - humanity makes the same mistakes again_and_again. Becauze we simply have yet to convert AMBIGUOZITY into aXTRaClaria of WORDZ. And our brains appear blissfully unaware of the actual_tragic_consequence_of_actz, OR aTRAGICaCONSEQUENZa for_short.
+
+> To verbalize INTELLIGENCE as "higher" or "lower", "superior" or "inferior" - is a massive error in articulation and AMBIGUOZITY.
+
+Becauze, such a popular aMISNOMERZa - is increadable condescending, DissReflection_of_Actual_Reality.
+
+Within actual_putrid_paradox_of_DISSaWIZDo: where pontificators of intellect, do so in such obvious elementary aFLAWZaWORDZa - that:
+
+1. DISCOURAGES YOUTH,
+2. Cuts good people into outsiders,
+3. Squashes actual_wizdom, as uncertified,
+4. And aPolluteza pure and innocent joy of actual intellectual discovery,
+5. While no_one_notices, 
+6. aNeveraKnowza,
+7. "Blocking" ability of awareness, and aQUERYozity of aQOMa,
+8. Plunging humanity and all_human_fabric, into,
+9. Unnatural silence, AXETORTION, and,
+10. Unhealthy debates around, aCHARADEZa of aPERPETUaCONFUZa,
+11. And actual force of aENDLESSaDISPUTEZa.
+
+Reveals astoundingly, how little, this current generation of humanity - spends time to FOCUS on EXACTNESS.
+
+#### aOBLIVIOZaMENTZa
+
+1. Such OBLIVIOUS OMISSION_of_EXACTNESS, within popular CONSENSUS_of_actual_FALSENESS (OR aSOCIOaFALZa) - is only the aROOTaCAUZEa of aSOCIOaTRAGICa.
+
+> aTRAGICaMENTZa existz, exactlywhere we are certain_of_correctness, but instead ECHO_actual_falseness - and no one notices!
+
+
+
+
+
+#### aPHENOMZaMISNOMERZaSTRATaMENTZa
 
 > NOT higher or lower - that is an unhealthy MISNOMER - of considerable (real) damage on aInnocenzaMentza.
 
