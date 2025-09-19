@@ -1,18 +1,42 @@
 # aXTRaMENTZa 
 
-All the types of mentality, METASTATE layers - including actual_extra_mentza.
+All the types of mentality, METASTATE layers - including actual_extra_mentality OR actual_xtra_mentza, as aXTRaMENTZa.
+
+> Also aXTRa, and remarkable aXTRAZa, QOM (quality_of_mind).
+
+Here we use language more dynamically, to probe actual_reality, of the often UNSEEN and UNSPOKEN - All_Human_Mind, aMENTZa (remarkable mentality), and singular VIEWZ of each aMINDZEYEa.
 
 ____
 
-### aEMPIRaMENTZa
+## THESIS of aEMPIRaMENTZa
+
+Seeking empirical evidence for stratigraphic denotation about Quality_of_Mind, aQOMa, and aMENTZa as Ontology to follow aSTRATaMENTZa.
 
 > Empirically, numbers will show we are missing_wordz, we_need_wordz - and without_wordz our mentality is "blocked" or aBLOXa.
 
-1. Numbers show degree to which a word/concept is missing. By relative dissimilarity co-efficient. Or aVOIDZa.
+Exactly_Where, VOCABULARY either "aXTENDZa" or "aBLOXa", mentality. To effectively aSPARKZaVIEWZa ACTUeality, as aSPARKZaeality with WORDZ, OR aBLOXaeality with words that effectively obscure ACTUeality with aBLOXaMINDZEYEa.
 
-2. Numbers show importance of words, to link to other words, as a cascade co-efficient. Where cascade of concepts "extendz" on extended VOCABULARY.
+### Articulated aEMPIRaMENTZa 
 
-3. Numbers show degree to which cascade of concepts is limited by limited VOCABULARY - aBLOXa.
+#### aPHENOMZaVOIDZaMENTZa 
+
+1. Numbers show degree to which a word/concept is missing from VOCABULARY and CONCEPTUALITY. By relative dissimilarity co-efficient - or aVOIDZa, and aVOIDZaMENTZa, based on aVERBALizma or aThinkaSaya.
+
+- The challenge, is to measure what is missing, by comparing SEMANTICS, between what is said, in aVOIDZa and aXTRAZa. And what exactly is and isn't within aQOMa.
+
+> Mentality from bacteria to bug, tree to terrasaur, and animal to human. Within such aGENERanza, exists all_human_fabric of extended_wordz - where aSTRATZaGRAPHZa awaitzUs.
+
+#### aPHENOMZaCascade_of_Conceptz
+
+2. Numbers show importance of words, to link to other words, as a cascade_of_conceptz - as details emerge. Seeking a co-efficient. Where cascade of concepts "extendz" on extended VOCABULARY, as aXTENZa.
+
+> Actual_Extra_Mentality, enough to spark_epiphany, as construct of UNSEEN aMENTZaMECHANIZMa, and UNSOLVED puzzle aQOMa.
+
+Numbers show degree to which cascade of concepts is aLIMITZa, by limited VOCABULARY - aBLOXa. Or aXTENZa by "extra" VOCABULARY as aXTRa.
+
+#### aPHENOMZaGENERanza
+3. Numbers show degree to which cascade of concepts is limited by limited VOCABULARY - aBLOXa. Or extended by "extra" VOCABULARY as aXTENZa.
+
 ____
 
 ### aSTRATaMENTZa 
