@@ -51,13 +51,13 @@ Across all the cosmos, not a single star, is as bright - as a single human aMIND
 Seems like the most sacred, of all things existent. Should be the innocent purity and brightness of a young human mind. To find natural joy_of_intellect. Free of actual_pollution_of_falseness. Actual_dark_forces, incentivized to DISCOURAGE, natural function of mind. A sacred_plasticity, in all_humanz who_chooze_it. To avoid such darkness of false_encouragement, to actually dim the brightness of another human mind with aDISCEPTZa and aECHOZaFALZa. Of a false_encouragement, to fill itself with mud, and not gemz of aWIZDOa.
 
 The following is aXPLORZa, of the infinite variations of
-aPHENOMZaFALZaMENTZa. OR the phenomena of actual_flawed_mentality.
+aPHENOMZaFALZaMENTZa. OR the phenomena to echo actual_flawed_concepts.
 
 ### aPHENOMZaSTRATaMENTZa 
 
 > Possibly the "smallest" mentality is aSPARKaMENTZa - but that is a MISNOMER.
 
-While physically "small" in size - as a tiny clutch of neurons. To call it "small", as in "unimportant" is a tragic aMISNOMERZa of AMBIGUOZITY. Of actual_tragic_social_consequence, OR aTRAGICaMENTZa. Detailed elsewhere  To be infer a smaller intellect, less important or "inferior" - revealz a stunning aDISSappreciation for the rare existence of intelligence across the cosmos.
+While physically "small" in size - as a tiny clutch of neurons. To call it "small", as in "unimportant" is a tragic MISNOMER of AMBIGUOZITY. Of actual_tragic_social_consequence, OR aTRAGICaMENTZa. To infer a smaller intellect, less important or "inferior" - revealz a stunning aDISSappreciation for the rare existence of intelligence across the cosmos.
 
 That is just a introductory warning. We will revizit aTRAGICaBLOXYa again.
 
