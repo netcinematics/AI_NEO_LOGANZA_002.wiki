@@ -2,11 +2,19 @@
 
 All the types of mentality, METASTATE layers - including actual_extra_mentality OR actual_xtra_mentza, as aXTRaMENTZa.
 
-> Also aXTRa, and remarkable aXTRAZa, QOM (quality_of_mind).
+## OVERVIEW 
 
-Here we use non-standard language more dynamically, as a linguistic mechanism, to explore actual_reality - by AI reflections!
+> This paper innovates non-standard supplemental SYNTAX for hybrid AI OPTIMIZATION of context memory experiments.
 
-This research occurs within a problem space of UNSEEN and UNSPOKEN - All_Human_Mind. With accessibility extended by the "aMENTZa" token. Meaning remarkable mentality, experiments with AI, across human perception of actual_reality, called VIEWZ of each mind, or aMINDZEYEa.
+For example: aXTRa, and remarkable aXTRAZa, QOM (quality_of_mind).
+
+Here we use non-standard language dynamically, as a linguistic mechanism, to explore actual_reality - by AI reflections!
+
+With the GOAL to articulate concepts that have not yet been compressed into token format. This paper experiments with compressed meaning into neologism for AI OPTIMIZATION.
+
+This research occurs within a problem space of UNSEEN and UNSPOKEN - All_Human_Mind. With accessibility extended by the "aMENTZa" token. 
+
+Meaning remarkable mentality, aMENTZa enables aCOMBINability experiments with AI. Where innovative tokens, articulate concepts, across human perception STRATA, of actual_reality, called VIEWZ of each mind, or aMINDZEYEa.
 
 ____
 
@@ -59,22 +67,33 @@ aPHENOMZaFALZaMENTZa. OR the phenomena to echo actual_flawed_concepts.
 
 ### aPHENOMZaSTRATaMENTZa 
 
-> Possibly the "smallest" mentality is aSPARKaMENTZa - but that is a MISNOMER.
+> The "smallest" mentality is aSPARKaMENTZa - but that is a MISNOMER.
 
-While physically "small" in size - as a tiny clutch of neurons. To call it "small", as in "unimportant" is a tragic MISNOMER of AMBIGUOZITY. Of actual_tragic_social_consequence, OR aTRAGICaMENTZa. To infer a smaller intellect, less important or "inferior" - revealz a stunning aDISSappreciation for the rare existence of intelligence across the cosmos.
+While physically "small" in size - as a tiny clutch of neurons. It not "unimportant". A tragic MISNOMER of AMBIGUOZITY. Commonly unnoticed. Of actual_tragic_social_consequence, OR aTRAGICaMENTZa. To infer a smaller intellect, less important or "inferior" - revealz aDISSappreciation for the rare existence of intelligence across the cosmos.
 
-That is just a introductory warning. We will revizit aTRAGICaBLOXYa again.
+Intellect, should have never been "higher" or "lower" - it is simply imprecise language
 
-Back to the less important, Ontology_of_aSTRATaMENTZa, OR for_short aMAPZaMENTZa.
+That said, we can explore: Ontology_of_aSTRATaMENTZa, OR for_short aMAPZaMENTZa.
 
 #### aMAPZaMENTZa
 
-From aVOIDZaMENTZa, aSPARKaMENTZa emerges - somehow, from nothing into something.
+Iterating a custom ontology, from least_aware through extra_aware (not higher or lower, misnomer, with aMENTZa and aXTRa):
 
-Around that, aCOREaMentza.
-Of aAUTOaMENTZa of plants, to bloom flowers - toward the sun. Or to curl leaves to collect the rain - to run down the stem.
+From aVOIDaMENTZa, to aSPARKaMENTZa - somehow, something emerges from nothing. This unknown state can be specified, objectively as a general aspect of strange_nature.
 
-Something like aBINARYaMENTZa, for brains split. For an insect to sense 3D, or 4D, perhaps. And aCarnalaMentza above that for the dinosaurs to eat existing SPARK - as they did.
+Around that, aSTRATa of mind appears to exist as aCOREaMentza, extending and expanding.
+
+Specifically not ascending. Such conditioning is difficult to resist, and is a great example of aBLOXYa - how ingrained narratives cause signal interference as a mental ECHO.
+
+But let's avoid_tangent, and hold_focus on components of aCOREaMentza:
+
+Like aAUTOaMENTZa of plants, to bloom flowers - toward the sun. Or to curl leaves to collect the rain - to run down the stem.
+
+Perhaps aBINARYaMENTZa, for brains split into hemispheres. 
+
+Mentality for an insect to sense 3D, and 4D, between night and day. 
+
+Then aCarnalaMentza beyond that for the dinosaurs to eat existing SPARK - as they did.
 
 All the way to us. Not "up". NOT a "higher-order". But simple extra.
 As aXTRa, aXTRaMENTZa and aXTRaTELLECTa.
