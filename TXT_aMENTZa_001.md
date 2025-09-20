@@ -167,32 +167,46 @@ And aCHAZMaMENTZa seems valid in the sense of mental_distance between bug and tr
 
 NOW ABOUT that aSTRATaMENTZa beyond human intellect?
 
-> aCONCEPTZaBeyondUs is aEMERGENTZaMENTZa.
+#### aXPLORaBEYONDaMENTZa
+
+> aCONCEPTZaBeyondUs and aEMERGENTZaMENTZa, is aBEYONDaMENTZa.
 
 2. What do we call it, for humans - to not yet have a concept in mind?
 
+What word defines the concepts that an animal cannot hold in focus - like a human?
+
 To be completely devoid of a specific type of mentality, or mental ability. Like an atrophy of muscle - but of actual_malnourished_mentality.
 
-Articulate each separate concept as: aMALaMENTZa, aDISSaMENTZa, or aEMERGENTZaMENTZa.
+The key point being, we have aYet_to_aXPLORaXTRaMENTZa.
 
-We need to be more exact with our aQOMa. And far less ambiguous, biased, and oblivious.
+#### aXPLORaAVOIDZaMENTZa
 
-We need to approach aVOIDaMENTZa, or a sleepy, drunk, or depressed human mind - with equal respect given a certificate.
+3. What is the AVERZION_of_ACTUeality called?
 
-Becauze of potential mentality - not just previously proven mentality. Often proven haphazardly.
+> If it seems like SOCIETY avoids a topic, we probably do not understand the details, and avoid it by fear - where either way - we are not learning.
 
-aSTORMaMENTZa and aPLACIDaMENTZa.
+We can articulate such concepts as: aMALaMENTZa, aDISSaMENTZa, or aVOIDaMENTZa.
 
-aVOIDZaMENTZa and aSEEKZaMENTZa
+Also,
 
-Into aSPARKZaMENTZa.
+- aSTORMaMENTZa and aSTATICaMENTZa.
 
-> aSTATICaMENTZa.
+- aVOIDZaMENTZa and aSEEKZaMENTZa
+
+Somehow into aSPARKZaMENTZa.
+
+Also, worthy of study:
+
+- aPHENOMZaCHAZMa, aPHENOMZaSTATICaMENTZa and .aPHENOMZaSEEKZaMENTZa
+
+- aBLOXaMENTZa, aCONFUZaMENTZa, aILLUZaMENTZa.
+
+### aPHENOMZaSPARKaMENTZa
 
 > Without these WORDZ, these CONCEPTZ cannot flow into MINDZEYE, as aXTRaVIEWZa. And WeCannotaKnowa.
 
 The same as the aXTRaTellecta between dinosaurs and humans, and then again aBeyondUs - as humanz.
 
-aPHENOMZaCHAZMa, aPHENOMZaSTATICaMENTZa and aPHENOMZaSEEKZaMENTZa.
+> If we do not aXPLORaXTRaMENTZa, then WeCanaNeveraKnowa aXTRaTELLECTa.
 
-aBLOXaMENTZa, aCONFUZaMENTZa, aILLUZaMENTZa.
+
