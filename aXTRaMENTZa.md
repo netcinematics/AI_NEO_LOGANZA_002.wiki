@@ -1,8 +1,6 @@
 # aXTRaMENTZa 
 
-> Actual_Extra_Mentality
-
-Exactly_Where, language is encoded with exact meaning - in fewest letters.
+> Actual_Extra_Mentality, find it, exactlywhere, language is encoded with maximum meaning - in fewest letters.
 
 > GENERATE aXTRaMENTZa by aXTRaTXTa.
 
@@ -15,6 +13,8 @@ Use actual_xtra_txt, to generate extra_concepts, of aXTRaMENTZa.
 To aSPARKaPRYZMa_of_VIEWZ with WORDZ.
 
 Remarkable!
+
+For_short, aSPARKaPRYZMaVIEWZa!
 ____
 
 ## EXAMPLES 
