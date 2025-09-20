@@ -22,4 +22,4 @@ This is a AXI_META file, with JSON objects for doc information.
 
 ____
 
-Neologism, objective, subjective, empirical, speculative, Interpreted, constructed, grounded, alignment 
+Neologism, objective, subjective, empirical, speculative, Interpreted, constructed, grounded, alignment , schema, Testable and Falsifiable
