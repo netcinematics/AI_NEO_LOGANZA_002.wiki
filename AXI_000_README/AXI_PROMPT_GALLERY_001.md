@@ -19,3 +19,7 @@ This is an AXI_VOCABULARY file, with confirmed definitions for meaning.
 This is a AXI_QnA file, for Question and Answer examples. To test your comprehension.
 This is a AXI_SYNTAX file, with syntax structure rules and principles.
 This is a AXI_META file, with JSON objects for doc information.
+
+____
+
+Neologism, objective, subjective, empirical, speculative, Interpreted, constructed, grounded, alignment 
