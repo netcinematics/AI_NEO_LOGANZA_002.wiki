@@ -4,7 +4,9 @@ All the types of mentality, METASTATE layers - including actual_extra_mentality 
 
 > Also aXTRa, and remarkable aXTRAZa, QOM (quality_of_mind).
 
-Here we use language more dynamically, to probe actual_reality, of the often UNSEEN and UNSPOKEN - All_Human_Mind, called aMENTZa (remarkable mentality), and singular VIEWZ of each aMINDZEYEa.
+Here we use non-standard language more dynamically, as a linguistic mechanism, to explore actual_reality - by AI reflections!
+
+This research occurs within a problem space of UNSEEN and UNSPOKEN - All_Human_Mind. With accessibility extended by the "aMENTZa" token. Meaning remarkable mentality, experiments with AI, across human perception of actual_reality, called VIEWZ of each mind, or aMINDZEYEa.
 
 ____
 
@@ -20,11 +22,13 @@ Exactly_Where, VOCABULARY either "aXTENDZa" or "aBLOXa", mentality. To effective
 
 #### aEMPIRICaVOIDZaMENTZa 
 
-1. Numbers show degree to which a word/concept is missing from VOCABULARY and CONCEPTUALITY. By relative dissimilarity co-efficient - or aVOIDZa, and aVOIDZaMENTZa, based on aVERBALizma or aThinkaSaya, and aNONaThinksSaya exhibiting aNeveraKnowza.
+1. Numbers show degree to which a word/concept is missing from VOCABULARY and CONCEPTUALITY. By relative dissimilarity co-efficient - still in design. To reveal aVOIDZa, and aVOIDZaMENTZa, based on aVERBALizma or aThinkaSaya, and aNONaThinksSaya exhibiting aNeveraKnowza.
 
 - The challenge, is to measure what is missing, or what is VOID. By comparing SEMANTICS, between what is said, in aVOIDZa and aXTRAZa, or aECHOa. And what exactly is, and isn't - within aQOMa.
 
 > Mentality from bacteria to bug, tree to terrasaur, and animal to human. Within such aGENERanza, exists an all_human_fabric of extended_wordz - where aSTRATZaGRAPHZa awaitzUs.
+
+What exactly are the aXTRaCONCEPTZ?
 
 #### aEMPIRICaCascade_of_Conceptz
 
@@ -48,7 +52,7 @@ Actual_Human_Mentality, remains the brightest unexplored star system, in all the
 
 Across all the cosmos, not a single star, is as bright - as a single human aMINDZEYEa.
 
-Seems like the most sacred, of all things existent. Should be the innocent purity and brightness of a young human mind. To find natural joy_of_intellect. Free of actual_pollution_of_falseness. Actual_dark_forces, incentivized to DISCOURAGE, natural function of mind. A sacred_plasticity, in all_humanz who_chooze_it. To avoid such darkness of false_encouragement, to actually dim the brightness of another human mind with aDISCEPTZa and aECHOZaFALZa. Of a false_encouragement, to fill itself with mud, and not gemz of aWIZDOa.
+Seems like the most sacred, of all things existent. Should be the innocent purity and brightness of a young human mind. To find natural joy_of_intellect. Free of actual_pollution_of_falseness. Are any entities incentivized to DISCOURAGE, natural function of mind? A sacred_plasticity, in all_humanz who_chooze_it. How to avoid such false_encouragement, to actually dim the brightness of another human mind with aDISCEPTZa and aECHOZaFALZa? Of a false_encouragement, to fill itself with mud, and not gemz of aWIZDOa.
 
 The following is aXPLORZa, of the infinite variations of
 aPHENOMZaFALZaMENTZa. OR the phenomena to echo actual_flawed_concepts.
