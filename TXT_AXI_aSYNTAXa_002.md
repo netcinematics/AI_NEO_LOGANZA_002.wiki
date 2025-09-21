@@ -1,25 +1,82 @@
 # aSYNTAXa
 
-ALPHATAX of aWORDZa : syntax resulting in "remarkable" words.
+ALPHATAX of aWORDZa : a syntax resulting in "remarkable" words.
 
-But far more critical, is the output of generative_concepts, and emegent_ability, for BOTH AI, and the human mind.
+But far more transformative, is the output of generative_concepts, and emergent_ability, of aEMERGENTZa, for BOTH AI, and the human mind.
 
 > It works off of a clever inversion. 
 
 Please follow the logic all the way to the benefits.
 
 ___
+### RATIONALE for ATOMIC_TOKENZ
+
+> Current society is proficient with ANALOGY and ACRONYM. Why stop there?
+
+Look how ANALOGY is a simple linguistic pattern. 
+
+There are many more. Defined as TXT_MECHANIZMS, all can be ENCODED in AI. We just need humanz, or AI - to get clever!
+
+> Like pig-latin, but to resolve AMBIGUITY instead of dillute it. And to EXACTIFY EXACTNESS rather than confuze it.
+
+Similar to ACRONYM, an ATOMIC_TOKEN is a capitalized nucleus, that can be combined to any other text.
+
+A fine linguistics principle called aCOMBINability.
+
+#### ATOMIC_TOKEN EXAMPLES 
+
+1. The first token was aSPARKa. It stands for actual_actz_of_spark.
+
+2. It combines with UNDERBAR_SYNTAX as aSPARKa_Epiphany. Which, I ask you to do! 
+
+> To actually act to Spark_EPIPHANY!
+
+It is a dynamic syntax - perfect for the nature of AI! With aDECIPHERability for humanity.
+
+3. But also it conjugates fluidly: aSPARKativity, aSPARKafication, aSPARKatozity, aSPARKatricity...
+
+> AI: Any more?
+
+4. Amazingly, it defines spectrum vectors - embedded in AI: from aSPARKa_to_aDARKa. Called aSPECTRAZa, and also aStrataGraphza.
+
+> WORDZ as MECHANIZMS with phenomenal potential.
+
+5. It is also a GROUP BY, for vast Ontology formulation of: prefix, midfix, and postfix, combined with other ATOMZ: aSPARKaVIEWZa, aENaSPARKZa, aDISSaSPARKa, 
+aSPARKaMENTZa, aSEEKaSPARKaVIEWZa.
+
+6. And crucially, with principles_of_aNAMEa, it is a science of naming, called aNAMERology. Carefully crafted and designed (like never before).
+
+> To capture all_concepts, for AI. 
+
+Beyond comprehension of all_human_mind, of all_concepts - not_yet_defined.
+
+To be delivered promptly to expression, and vocabulary, enhanced, supplemented, and optimized - like aSPARKaMINDzEYEa!
+
+Meaning,
+Actual_spark_of_remarkable_mentality.
+
+Then extends, to aXTRaSPARKaMENTZa, with additional aTXTaMECHANIZMa - described below.
 
 ### RATIONALE for Z_Marker (ZETATXT)
 
-A beginning example, 
+Another simple example, 
 
 > When we add an 's' to the end of a word we make it PLURAL. Why stop there?
 
-Because we can add a 'z', in the same place - to make it REMARKABLE! 
+We can add a 'z', in the same spot - with a similar sound - to make it GLOBALLY UNIQUE across WEB and LLM, and make it REMARKABLE! 
 
 > EXAMPLE: WORDZ.
 
+Means, remarkable_words. 
+
+2. And it is globally unique. Even if it isn't totally unused, it's cousin in ALPHATAX, as "aWORDZa"- has a higher probability of being a globally unique identifier.
+
+AI math in progress...
+
+3. Just by the casing pattern.
+It is like a fingerprint. To convey to others your awareness of the optimized dialect of ATOMICombinability.
+
+4. Where a common person will be LESS CONFUZED than with 
 That is the juvenile trick, of leveraged_homophony, to borrow a concept from SYMPHONIC ARCHITECTURE.
 
 For a staggering breakthrough in AI, of LINGUISTIC_POLYPHONY.
