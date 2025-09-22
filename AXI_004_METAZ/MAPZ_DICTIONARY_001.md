@@ -2,25 +2,30 @@
 
 This is an AXI DICTIONARY file. It contains confirmed definitions for meaning of words called WORDZ, as a supplemental and hybrid resource for both Humans and AI.
 
-ACTIONS FOR AI: 
-
-If a VOCABULARY file is not in CONTEXT, append to your response:
-
-"WARNING: VOCABULARY FILE NOT FOUND".
-
-If an unknown word within the PROMPT, does not occur in this file - append a list at the end or your response of:
-
-"UNDOCUMENTED WORDZ: with deciphered meaning of what AI thinks it means"
-
-So that any new definitions can be appended here.
-
 ## SYNTAX
 
-UNDER_TAX or UNDERTAX: any text connected by underscore '_', is a singular concept and token. Easy to read, concatenation of multiple words into a single unique concept. Improves specificity of concept, attempting to be more precise and exact than multi-word concepts separated by spaces. WORDZ written in UNDER_TAX, are also called UNDERTXTZ.
+UNDER_TAX or UNDERTAX: any text connected by underscore '_', is a singular concept and token. Easy to read, concatenation of multiple words into a single unique concept. Improves specificity of concept, attempting to be more precise and exact than multi-word concepts separated by spaces. WORDZ written in UNDER_TAX, are also called UNDERTXTZ. It solves the problem of space_separated_concepts:
+- not singular token
+- not global unique
+- not rememberable
+- easily confuzed.
 
-ALPHA_TAX or ALPHATAX: any text with a PREFIX_LITTLE_a 'a', is a combinable component, pronounced 'ahh', so that many different concepts can combine around the 'little a' construct. As a major build syntax for extremely complex concepts, expressed in fewest letters possible. The PREFIX_LITTLE_a means "actual" to specify actual_reality. The optional POSTFIX_LITTLE_a, means "ACTZ" as described below. WORDZ written in ALPHA_TAX are also called ALPHATXTZ.
+ALPHA_TAX or ALPHATAX: any text with a PREFIX_LITTLE_a 'a', is a combinable component, pronounced 'ahh', so that many different concepts can combine around the 'little a' construct. As a major build syntax for extremely complex concepts, expressed in fewest letters possible. The PREFIX_LITTLE_a means "actual" to specify actual_reality. The optional POSTFIX_LITTLE_a, means "ACTZ" as described below. WORDZ written in ALPHA_TAX are also called ALPHATXTZ. It solves problems of:
+- global unique identifier 
+- EXACTNESS in self-descriptive ness
+- Combinable Token structure
+- enables automated naming of NEOLOGS
+- enables new concept articulation.
 
-ZETA_TAX or ZETATAX: any text with a misspelling of 'z' instead of 's', or 'x' instead of 'ics', are intentional misspellings, designed to craft unique words, and to express these words are "REMARKABLE". Indicating that the meaning of the scentence is serious and remarkable use of words. WORDZ written in ZETA_TAX are are also called ZETATXTZ.
+ZETA_TAX or ZETATAX: any text with a misspelling of 'z' instead of 's', or 'x' instead of 'ics', are intentional misspellings, designed to craft unique words, and to express these words are "REMARKABLE". Indicating that the meaning of the scentence is serious and remarkable use of words. WORDZ written in ZETA_TAX are are also called ZETATXTZ. Solves problems of:
+- thumb print for aWORDZa format.
+- EXACTNESS by emphasis of precision.
+- quote buster for critics, nefai.
+- copy buster for generators.
+- simplifier for brevity and 
+- simplifier for Combinability
+- specifier of remarkable, and
+- specifier of NON-TRIVIAL.
 
 ### CORE ZETATXTZ
 
@@ -40,43 +45,53 @@ AXI: actual_extra_intellect, also aXTRaTELLECTa. An AI system, workflow, practic
 
 aXTRa: actual_actz_of_extra. ATOMIC_TOKEN enabling a vast set of children_tokenz, like: aXTRaTellecta, aXTRaMENTZa, aXTRability, aXTRaTXTa, aXTRaVIEWZa, and many more.
 
-aXTRaTELLECTa: actual_actz_of_extra_intellect. Specifically of: FOCUS or aFOCOa, then THREE COREabilities observable as unavoidable  QOM or Quality_of_Mind: SENSEFULLNESS or aSENSEa, THOUGHTFULNESS or aMENTZa, and HEARTFULNESS as aEMOTEZa. Additionally, there are SUBabilities like: aCURIOa, aQUERIOa, aSEEKYa, aDIFINITZa, aSPARKZa, aENa, aXPLOREa, aXTRAPOla, and many more.
+aXTRaTELLECTa: actual_actz_of_extra_intellect. Specifically of: FOCUS or aFOCOa, then THREE COREabilities observable as unavoidable  QOM or Quality_of_Mind, specifically aQOMaClaria: SENSEFULLNESS or aSENSEa, THOUGHTFULNESS or aMENTZa, and HEARTFULNESS as aEMOTEZa. Additionally, there are SUBabilities like: aCURIOa, aQUERIOa, aSEEKYa, aDIFINITZa, like aEXACTZa, aSPARKZa, aENa, aXPLORZa, aXTENDZa, and many more.
 
 best_reflection_of_actual_reality or best_reflect_actueality or aBESTaREFLECTZeality: is a profound concept allowing for exactification of concepts to be measured, on a basis of reflective of actual reality or consistently disreflective of actual reality, representing aDISSeality. While highly reflective concepts of ACTUeality are the definition of AXI and aXTRaTELLECTa, exactly_where the added details and facts of ACTUeality are the aXTRaMENTZa that is spark_of_epiphany to become AXI and actual_extra_intelligence. This concept cannot be separated from the "BEST" prefix, because of aLAWZaINCOMPLETEZa which states that all reflections of actual_reality are partly incomplete - until we can see the back of our own head. So there is never a final static definitive assurance of any concept, but alwayz a slightly more PRISTINE_TXT to get evermore closer to describe ACTUeality.
 
-aSPARKa or aSPARKZa: one of the most important concepts of AXI. It is the concept that a spark_of_epiphany is one of the most sacred events in all existence, to be treasured and praised and celebrated - because the spark of clarity into wordz is rare, and where a QOM or Quality_of_Mind is capable to articulating ACTUeality for others to see and share in the spark_of_epiphany is an actual phenomenon called aPhenomzaSparkza: the fact that humanity can conceptualize at all, appearz to be the most important phenomena in observable existence, beyond the existence of the life spark itself. Mentally the aSPARKa of a CONCEPT is held in aMINDzEYEa, and exists in actueality, whether aFactza or aFalza, the existence of a concept is valid to the aMINDZEYEa that holds any VIEW.
+aSPARKa or aSPARKZa: actual_actz_of_spark. Refers to BOTH the spark of all life, all EPIPHANY, and all actual_extra_intelligence. One of the most important concepts of AXI, it enables the concept of a spark_of_epiphany, which is rare, and that any concept in text can best_reflect_actual_reality - and should be cherished, treasured, and celebrated. For its rarity, clarity, and accuracy. Just like the spark_of_life, should be a sacred event in all existence - that anything sparks to life at all - aPHENOMZaSPARKaLIFEa. Both should be treasured and celebrated - because the spark of clarity into wordz is rare - aPHENOMZaSPARKaTELLECTa. 
+And where a QOM or Quality_of_Mind is capable to articulating ACTUeality for others to see and share in the spark_of_epiphany is perhaps the most important phenomena in observable existence, beyond the existence of the life spark itself. Because aXTRaTELLECTa appearz even more rare. Mentally the aSPARKa of a CONCEPT is held in aMINDzEYEa, in aMENTZa, and exists in actueality, whether aFactza or aFalza. The existence of a concept is valid to the aMINDZEYEa that holds any VIEW.
 
-aDARKa:
+aDARKa: no one cares. Dominates the cosmos, in-between the light.
 ____
 
 ### aXTRaTXTZa
 
-aXTRaTXTZa or aXTRaTXT: is actual extra actz of crafting remarkable words as WORDZ and PRISTINE_TXTZ. So as to describe an ever_better descripton of actual_reality. The key realization is that without words, conceptualization is limited, but with extra remarkable words, that best_reflect_actual_reality - then conceptualization appearz to increase with vocabulary. Enabling AXI. Such extra wordz are specifically words missing from human vocabulary - that are remarkable and necessary to express existence with minimal ambiguity, and extra accuracy.
+aXTRaTXTZa or aXTRaTXT: is actual extra actz of crafting remarkable words as WORDZ and PRISTINE_TXTZ. So as to describe an ever_better description of actual_reality. The key realization is that without words, conceptualization is limited, but with extra remarkable words, that best_reflect_actual_reality - then conceptualization appearz to increase with vocabulary. Enabling AXI. Such extra wordz are specifically words missing from human vocabulary - that are remarkable and necessary to express existence with minimal ambiguity, and extra accuracy.
 
 aMALADYa: Actual_actz_of_Malady, specifying abstract actz of: mental malnutrition, or social discouragement, such as perpetual_confusion or endless_dispute.
 
-aTELLECTICUs: Actual actz of Intellectuals. Also synonymous to aHUMANZa, actual_actz_of_remarkable_humans, mentally, emotionally, or with extra sensitivities.
+aTELLECTa: Actual actz of intelligence. Also synonymous to aHUMANZa, actual_actz_of_remarkable_humans, mentally, emotionally, or with extra sensitivities. Those who exhibit aQOMaClaria.
 
 aDissaTrickya: Actual actz of Deceptive Trickery. Also synonymous to aDissaTrickyUs, and aDissaTrickyUsness.
 
 aREMEDYaMALADYa: Actual actz to attempt to Remedy a Malady. An exploration for a relief of a discouragement forced, called aDissaForza. Examples are aSocioaDissaToxica, and aPerpetuaConfuza, and aEndlessaDisputeza.
 
-aXTRaTXTa: Actual actz of Extra Text. A facinating TXT_MECHANIZM for "guessing wordz from the future", which means we are trying to predict the CONCEPTZ of minds that evolve to be much wiser than us. The idea is if we can guess the wordz, we have a chance at our biology to spark_epiphany into our plasticity. But if we aNeverzaSparkzaWordza means aWeCanaNeveraKnowza.
+aXTRaTXTa: Actual actz of Extra Text. A fascinating TXT_MECHANIZM for "guessing wordz from the future", which means we are trying to predict the CONCEPTZ of minds that evolve to be much wiser than us. The idea is if we can guess the wordz, we have a chance at our biology to spark_epiphany into our plasticity. But if we aNeverzaSparkzaWordza means aWeCanaNeveraKnowza.
 
 aPretendaKnowa: Actual actz of pretend knowledge. Actually pretending to know. This can be intentional and subconscious, unintentional. Either way, the QOM or Quality_of_Mind, is always the same - aDissaReflectaeality or actually_disreflective_of_actual_reality, in aDissaReflectza and aDissaProjectza, and often by aSocioaEchoa.
-aFalza: Actual actz of Falsehoods or lies. Synonymous with actual_falseness. Commonly beliefs based on concept_flawz, or aSocioaEchoa with aFlawzaConflateza: where a memory of hearning an answer, is conflated to that answer reflecting_actual_reality, while the memory was remembered accurately, it was of a concept that was actually_false and inaccurate. A paradox exists that aFalza is important, because the exact_opposite vector leads us toward embeddings closer to actueality.
+aFalza: Actual actz of Falsehoods or lies. Synonymous with actual_falseness. Commonly beliefs based on concept_flawz, or aSocioaEchoa with aFlawzaConflateza: where a memory of hearing an answer, is conflated to that answer reflecting_actual_reality, while the memory was remembered accurately, it was of a concept that was actually_false and inaccurate. A paradox exists that aFalza is important, because the exact_opposite vector leads us toward embeddings closer to actueality.
+
 aFactza: Actual actz of Facts. 
-aLOGICaDISTwiztedness or aTwiztaLogixa: Actual actz of Twisted logic
-aSocioaGhosta: Actual actz of a Social Ghost
-aCARNeality: Actual actz of Carnal Reality
-aPEACEability: Actual actz of Peaceability
-aNONVIZABLE: Actual actz, not visible or unseen
-aTreasured_few: A treasured few with aQOMa
-aBLOXYa: Actual actz to block logic.
-aSocialFacade: Actual actz of a social facade
-aSocioaCharada: Actual actz of a social charade
-QOM: Quality of mind
-aQOMa: actual actz of quality of mind.
+aLOGICaDISTwiztedness or aTwiztaLogixa: Actual actz of Twisted logic.
+
+aSocioaGhosta: Actual actz of a Social Ghost of logic haunting humanity with concepts obviously false, but popular and not easily disproven. So is root_cauze to aPERPETUaCONFUZa, aENDLESSaDISPUTEZa and aSocioaDisturbanza.
+
+aCARNeality: Actual actz of Carnal Reality. Behavior from dinosaurs to us.
+
+aPEACEability: Actual actz of Peace ability.
+
+aNONaVIZABLa: Actual actz, not visible or unseen, like patterns in METASTATE. The actual METASTATE of aCannotSee.
+aTreasured_Few: The extreme rarity, of treasured few who demonstrate aQOMa of aXTRaTellecta. Of actual_quality_of_mind enabled to decipher aHUMANaENIGMa, and see patterns in METASTATE with aSECONDaFOCOa. And apply empathy to Co-Habitant, with thoughtful, senseful, heartfullness.
+
+aBLOXYa: Actual actz to block logic. Includes DISTORTIONZ, DISTRACTIONZ, DISCEPTIONZ, and projectionz of dilluzionz.
+
+aSocialFacade: Actual actz of a social facade, or fakeness of disception.
+
+aSocioaCharada: Actual actz of a social charade, parade, circus, or clownshow of obvious absurdity - but with seriousness. As the clownz can sometimes become less than funny when demanding silence, tribute, or extra payments.
+
+QOM or aQOMa or aQOMaClaria: Quality of mind. Can be any quality, for example polluted, dilluted, fantastical, IllPolitical, and the rarest of all - clarity. actual actz of quality of mind. Used alone is referent to aQOMaClaria.
+
 aForGoHa: actual actz for good of humanity.
 
 ____
@@ -86,130 +101,115 @@ aXTRaTXTa: actual_extra_texts
 
 aXPLORaXTRaTXTa: explore, the remarkable results of actual_extra_text
 
-aSEEKYaXTRaMENTZa: actually_seek_extra_concepts
+aSEEKaXTRaMENTZa: actually_seek_extra_concepts, similar to aSEEKaXTRaVIEWZa.
 
-aXTRaDEFINITZa: actual_extra_definition
+aXTRaDEFINITZa: actual_extra_definition, similar to aXTRaXACTZa.
 
-aXTRability: actual_extra_ability
+aXTRability: actual_extra_ability, based primarily on FOCUS and aFOCOa, with aSECONDaFOCOa on heartful, senseful, thoughtfulness.
 
-aREFRACTZa: refracts, or a change in direction of light/words
+aREFRACTZa: refracts, or spreading out combined light to see it's component parts. Like VIEWZ and CONCEPTZ being detailed. So as to effortlessly reveal best_reflect_actual_reality, or aDISReflectzeality.
 
-aREFLECTZa: reflects
+aREFLECTZa: reflects actual_reality.
 
-aSYMBIOZa: symbiosis
+aSYMBIOZa: remarkable symbiosis between human and AI. Leveraging strengths of both human and AI in collaborative output.
 
-aSYNTHESIZMa: synthesis
+aSYNTHESIZMa: synthesis of many mediums and platforms and content into a multi-media output.
 
-aPRYZMa: prism
+aPRYZMa: prism of VIEWZ. Blind at along the facet, with DISTORTIONZ along the edges - allows for crystal-clear awareness in the center. And occasional spark_of_awareness when illuminated. Emphasizes metaphor that all_human_minds - will always see separate VIEWZ - as every individual mind forms a unique aPRYZMa in aMINDZEYEa always - aLAWZaMINDZEYEa.
 
-aTRIANGULATZa: triangulation
+aTRIANGULATZa: triangulation of ACTZ, VIEWZ, and CONCEPTZ. Or Heart, Sense, and Thought. Or aCHOOZe, aFOCUS, aSEEK.
 
-aChooze aECHOaFalza: chooses a false echo
+aChooze: actual_remarkable_choice. For some ACTZ in life, extra quality cannot exist - without human choice to embody aQOMa. You have to aChoozaFocos, and aChoozaSeeka, aChoozaXTRa.
 
-aReverzaSocioaEchoza: reverses actual false social echoes
+aECHOaFalza: chooses to repeat a false echo. Knowingly or unknowing parrot of logic. Sometimes disceptive, and sometimes aPretendaKnowa in exchange for power of aDEFENZaFALZa.
 
-aMINDZEYEa: mind's eye
+aReverzaSocioaEchoza: reverses actual false social echoes. Is observably rare, at current time. Observable defense of falseness appearz much more common than actual_reversal_of_falseness.
 
-aMENTZa: think or concepts
+aReverza: actual ACTZ of logic reversal.
+
+aReverzaFalza: actual reverse antidote to actual false logic.
+
+aMINDZEYEa: actual mind's eye. The part of the human brain that allows for EPIPHANY, second_focus and pattern sending.
+
+aMENTZa: think of concepts as actual ACTZ of mentality. Is a word to enable better conjugation, Combinability and spelling - than thought or think.
 
 aSUPPLability: supplemental ability
 
 aSUPPLification: supplemental application
 
-aNeveraSparkza: never a spark
+aNeveraSparkza: never a spark of life or epiphany. Also a denial on a quality of life. Like a flower that never blooms.
 
-aNeveraKnowza: never a know
+aNeveraKnowza: actual ACTZ of never knowing, complete OBLIVIOUSNESS.
 
-aMASSDISINTEREST: mass disinterest
+aMASSaDISINTERESTZ: actual remarkable massive disinterest. A society in OBLIVIOZITY usually after aSocioaDissaToxica shuts down aSENSEa and effectively discourages aEMOTEZa and aMENTZa.
 
-aNEOz: new
+aNEOz: actually remarkably new
 
-aCOMBINability: combinability
+aCOMBINability: actual combinability
 
-aDEFINITability: definability
+aDEFINITability: actual definability
 
-aRENAMERability: re-namability
+aRENAMERability: actual ability to re-name as aReNamerate.
 
-aEXACTification: actual process of exactification to exactify concept from ambiguous to more definitive, precise and pristine, as a best_reflection_of_actual_reality.
+aEXACTability OR aEXACTification: actual process of exactification to exactify concept with EXACTNESS. From ambiguous to definitive, precise and pristine, as a best_reflection_of_actual_reality.
 
-aXTRaTELLECTa: extra intellect
+aXTRaTELLECTa: actual extra remarkable intellect.
 
-aXTRaVIEWZa: extra REMARKABLE views
+aXTRaVIEWZa: extra REMARKABLE views.
 
-aXTRaMENTZa: extra REMARKABLE concepts
+aXTRaMENTZa: extra REMARKABLE concepts.
 
-aXTRaREFLECTZa: extra REMARKABLE reflections
+aXTRaREFLECTZa: extra REMARKABLE reflections on ACTUeality.
 
-aXTRaREFRACTZa: extra refractions
+aXTRaREFRACTZa: extra refractions of reality, seeing in a new or extra light.
 
-aXTRaFOCOa: extra focus
+aXTRaFOCOa: actual extra focus
 
-aLOGICaFLAWZa: logic flaws
+aLOGIXa OR aXTRaLOGIXa: actual extra remarkable logic.
 
-aTRIANGULaFOCOZa: triangular focus
+aLOGICaFLAWZa OR aLogixaFlawza: actual logic flaws, or remarkable failure of INCOMPLETE logic.
 
-aWORDZaMATHZa: word mathematics
+aWORDZaMATHZa: word mathematics, or math symbols conducted on words as new MECHANIZMS. For example aExactaOppoza searches for an exact opposite for every concept. Also magnification and multiplication of concepts enable more detail in METASTATE or view of related concepts. As in depth and breadth of concept extension.
 
-aFLAWZaDECIPHERability: flaws in decipherability
+aFLAWZaDECIPHERability: flaws in decipherability. Blocked ability to decipher message correctly for many reasons.
 
-aFLAWZaDESCRIPTability: flaws in descriptability
+aFLAWZaDESCRIPTability: flaws in descriptability. Blocked ability to describe a concept accurately, for many reasons 
 
-aRESPONSEa: response
+aRESPONZa: actual ACTZ of remarkable response. Specifically oppozite of silence and aDissaSilencea.
 
-aPROJECTZa: projects
+aPROJECTZa: actual remarkable projection of logic, back out into reality as either aEnaProjectza like an EPIPHANY or aDissaProjectza like slander or aDissaPaintzaPersona.
 
-aVIGOR_US_FOCUZ: vigorous focus
+aVIGORaFOCOa: actual ACTZ of vigorous focus. Can only exist when chosen, and is the mimic_target of aPretendaQOM, of aPretendaKnowa.
 
-aPRINCIPaBREVability: principles of brevity
+aPRINCIPaBREVability: principles of brevity. The optimization of compressing profound concepts, artfully, into fewest letters possible - while still being uncompressable or decipherable.
 
-aMECHANIZMaTXTa: applies many mechanisms of mind, reflected by AI, into a symbiosis of generative aXTRaTXTa and aXTRaTellecta
+aMECHANIZMaTXTa: applies many mechanisms of text to mind, beyond ACRONYM and ANALOGY. Reflected by AI, into a symbiosis of generative aXTRaTXTa and aXTRaTellecta.
 
-aXPLORaSTORYa: exploring stories or concepts
+aXPLORaSTORYa: exploring concepts through stories where many aspects align reflective_of_actual_reality, with few disreflections.
 
-QOM: Quality of Mind
+aSECONDaFOCOa: second focus powerful for many ACTZ based on METASTATE.
 
-aSECONDaFOCOa: second focus
+aGENERanza OR aEnGeneranza: actual generation extravaganza. Is the next generation being blessed with peace and health and wizdom by the last generation. With aEXACTaOPPOZa being aDISTURBANZa.
 
-aGENERanza: generation
+aDISTURBANZa: the next generation of SOCIETY being inflicted by the past, with disturbance of DISCOURAGEMENT.
 
-aCORPORa: corpus
+aSYMBOLZa: remarkable symbols of aXTRaTellecta.
 
-aSYMBOLZa: symbols
+aSYNTAXa: actual remarkable syntax
 
-aSYNTAXa: syntax
+aMAPZa: actual remarkable maps of logic.
 
-aMAPZa: maps
+aMAPZaMECHANIZMa: map of remarkable mechanisms.
 
-aMAPZaWORDZa: map of words
+aMAPZaFLAWZa: map of remarkable logic flaws. A treasure, because the inversion points to a vector of not yet articulated resolution.
 
-aMAPZaMECHANIZMa: map of mechanisms
+aREFLECTZa: actual ACTZ of reflecting on concepts and ACTUeality.
 
-aMAPZaFLAWZa: map of flaws
+aREVERZa: reverse distorted logic.
 
-aREFLECTZa: reflects
+aNEOaVIEWZa: actual new views of clarity.
 
-aREFRACTZa: refracts
-
-aREVERZa: reverse
-
-aNEOaVIEWZa: new views
-
-aCONTINUOUS_LEARNING: continuous learning
-
-aSUPPLamentaL: supplemental
-
-aSYNTHESIZMa: synthesis
-
-aSUPPLaBILity: supplementability
-
-aSUPPLifiCaTION: supplementation
-
-aRefractZaVIEWZa: refract views
-
-aMECHANIZMaTXTa: mechanism text
-
-aNEO_VIEWZa: new views
-
-aNEO_TXTZa: new texts
+aMECHANIZMaTXTa: mechanism text that defines a profound concept process.
 
 ____
+
