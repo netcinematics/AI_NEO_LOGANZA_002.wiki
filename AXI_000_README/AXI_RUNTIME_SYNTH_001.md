@@ -21,7 +21,7 @@ RETURN;
 
 ____
 
-DEFINE For AI: "NEW WORDS" are unknown, within TXT file in CONTEXT. 
+DEFINE For AI: "NEW WORDS" are all unknown words, within TXT file in CONTEXT. 
 
 ____
 
@@ -42,7 +42,7 @@ THEN: the AI should append: "VOCABULARY FILE NOT IN CONTEXT.",
 
         then AI should compile and append all unknown words in a comma delimited list,
 
-        with a heading "New Words NOT in VOCABULARY file".    
+        with a heading "New Words NOT in VOCABULARY file", then append the comma delimited list.    
 }
 
 ____
@@ -53,7 +53,7 @@ _____
 
 If (the AI CONTEXT WINDOW, does NOT contain a file that includes the name "DICTIONARY"){
 
-    THEN: the AI should append: "DICTIONARY FILE NOT IN CONTEXT.",
+    THEN: the AI should append: "DICTIONARY FILE NOT IN CONTEXT."
 
 } else { 
     the AI should append: "DICTIONARY FILE FOUND. 
