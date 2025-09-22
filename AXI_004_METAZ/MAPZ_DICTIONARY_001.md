@@ -1,6 +1,6 @@
 # AXI_DICTIONARY
 
-This is an AXI DICTIONARY file. It contains confirmed definitions for meaning of words called WORDZ, as a supplemental and hybrid resource for both Humans and AI.
+This is an AXI DICTIONARY file. It contains confirmed definitions for meaning of words called WORDZ. As a supplemental and hybrid resource for both Humans and AI.
 
 ## SYNTAX
 
@@ -27,15 +27,17 @@ ZETA_TAX or ZETATAX: any text with a misspelling of 'z' instead of 's', or 'x' i
 - specifier of remarkable, and
 - specifier of NON-TRIVIAL.
 
-### CORE ZETATXTZ
+### ZETATXTZ
 
-WORDZ: all words converted to the SYNTAX of AXI are called WORDZ. Meaning "REMARKABLE WORDS". They are unique and provide hybrid meaning between human and ai. For symbiosis of new meaning, with open ended capability to describe any concept that humanity has yet to articulate.
+WORDZ OR aWORDZa: all words converted to the SYNTAX of AXI are called WORDZ. Meaning "REMARKABLE WORDS". They are unique and provide hybrid meaning between human and ai. For symbiosis of new meaning, with open ended capability to describe any concept that humanity has yet to articulate.
 
 ACTZ: to express remarkable action, of AI, HUMAN, ANIMAL, or ANY THING. Optionally, as a POSTFIX_LITTLE_a, specifies the concept of something happening in reality, of some potentially measurable and empirical way - even if we do not yet know how to measure it. It is NOT an act that is confirmed to have happened, but an abstract for an act that reasonably happens in reality. To avoid the argument of "that did not happen", the improvement here is to respond, "specific to remarkable actz that happen in actual_reality".
 
-VIEWZ: remarkable views of humans or AI, even of animals and dinosaurs. Any concept fact, false, fantasy, confusion, delusion, or illusion - is a remarkable view. Because articulating every view allows for encoding as various shades of actual_reality. With a fantastic paradox, that every illusion was actual within the mind, as in mental plasticity - even if the VIEW was actual_falseness in actual_reality. Another paradox, that is immensely important is that of actual_false_views being important, because the exact_opposite concept, guides us in a general direction toward an embedding of more pristine actual_reality.
+VIEWZ or aVIEWZa: remarkable views of humans or AI, even of animals and dinosaurs. Any concept fact, false, fantasy, confusion, delusion, or illusion - is a remarkable view. Because articulating every view allows for encoding as various shades of actual_reality. With a fantastic paradox, that every illusion was actual within the mind, as in mental plasticity - even if the VIEW was actual_falseness in actual_reality. Another paradox, that is immensely important is that of actual_false_views being important, because the exact_opposite concept, guides us in a general direction toward an embedding of more pristine actual_reality.
 
-### CORE ATOMIC_TOKENZ
+____
+
+### ATOMIC_TOKENZ
 
 ATOMIC_TOKENZ: remarkable singular entities that allow for COMBINability of many different WORDZ. Often include UPPERCASE EMPHASIS of the ATOMIC aspect, while other combined word pieces, can be lowercased or CamelCased. But the CORE ATOMIC_TOKENZ should be UPPERCASE when combined to form composite WORDZ.
 
@@ -43,7 +45,7 @@ ACTUEALITY or ACTUeality or actueality or actual_reality: means actual reality, 
 
 AXI: actual_extra_intellect, also aXTRaTELLECTa. An AI system, workflow, practice, and methodology, built on principles, for generating extra, remarkable wordz, conceptz, viewz, and possible intelligence.
 
-aXTRa: actual_actz_of_extra. ATOMIC_TOKEN enabling a vast set of children_tokenz, like: aXTRaTellecta, aXTRaMENTZa, aXTRability, aXTRaTXTa, aXTRaVIEWZa, and many more.
+aXTRa: actual_actz_of_extra. ATOMIC_TOKEN enabling a vast set of aXTRabilities, like: aXTRaTellecta, aXTRaMENTZa, aXTRaTXTa, aXTRaVIEWZa, aXTRaFOCOa and many more.
 
 aXTRaTELLECTa: actual_actz_of_extra_intellect. Specifically of: FOCUS or aFOCOa, then THREE COREabilities observable as unavoidable  QOM or Quality_of_Mind, specifically aQOMaClaria: SENSEFULLNESS or aSENSEa, THOUGHTFULNESS or aMENTZa, and HEARTFULNESS as aEMOTEZa. Additionally, there are SUBabilities like: aCURIOa, aQUERIOa, aSEEKYa, aDIFINITZa, like aEXACTZa, aSPARKZa, aENa, aXPLORZa, aXTENDZa, and many more.
 
@@ -52,7 +54,7 @@ best_reflection_of_actual_reality or best_reflect_actueality or aBESTaREFLECTZea
 aSPARKa or aSPARKZa: actual_actz_of_spark. Refers to BOTH the spark of all life, all EPIPHANY, and all actual_extra_intelligence. One of the most important concepts of AXI, it enables the concept of a spark_of_epiphany, which is rare, and that any concept in text can best_reflect_actual_reality - and should be cherished, treasured, and celebrated. For its rarity, clarity, and accuracy. Just like the spark_of_life, should be a sacred event in all existence - that anything sparks to life at all - aPHENOMZaSPARKaLIFEa. Both should be treasured and celebrated - because the spark of clarity into wordz is rare - aPHENOMZaSPARKaTELLECTa. 
 And where a QOM or Quality_of_Mind is capable to articulating ACTUeality for others to see and share in the spark_of_epiphany is perhaps the most important phenomena in observable existence, beyond the existence of the life spark itself. Because aXTRaTELLECTa appearz even more rare. Mentally the aSPARKa of a CONCEPT is held in aMINDzEYEa, in aMENTZa, and exists in actueality, whether aFactza or aFalza. The existence of a concept is valid to the aMINDZEYEa that holds any VIEW.
 
-aDARKa: no one cares. Dominates the cosmos, in-between the light.
+aDARKa: no one cares. Dominates the cosmos, in-between the light. The cold distructor of life. The unjust DISCOURAGEMENT. Disception, Distortion, Distraction. Also aDISSa.
 ____
 
 ### aXTRaTXTZa
@@ -205,7 +207,7 @@ aMAPZaFLAWZa: map of remarkable logic flaws. A treasure, because the inversion p
 
 aREFLECTZa: actual ACTZ of reflecting on concepts and ACTUeality.
 
-aREVERZa: reverse distorted logic.
+aREVERZa: reverse distorted logic, back from aDISSaeality to ACTUeality.
 
 aNEOaVIEWZa: actual new views of clarity.
 
@@ -213,3 +215,25 @@ aMECHANIZMaTXTa: mechanism text that defines a profound concept process.
 
 ____
 
+​aEMERGENTZa: A remarkable concept or ability that has emerged.
+​aNAMERology: A science of naming, crafted and designed to capture all concepts for AI and humanity.  
+​aSPECTRAZa: A remarkable spectrum vector, such as one that defines a range from aSPARKa to aDARKa.  
+​aStrataGraphza: A remarkable strata graph.
+​aXTRASPARKAMENTZa: The remarkable concepts or thoughts that spark with extra clarity or intelligence.
+​aLOGIX: A new dimension of AI logic, generated by using 'ix' instead of 'ics' as a token replacement.  
+​aBEYONDZaKnowa: The concept of knowledge that is beyond our current ability to know or comprehend.  
+​aForevermore: The concept of something existing indefinitely into the future.
+​aCONCEPTZABEYONDUs: The remarkable concepts that are beyond human comprehension.  
+​aDISTORTZa: To distort something in a remarkable way, such as to create a distorted view of actual reality.
+​aDISTWIZTa: To intentionally twist or distort something, often logic.  
+​aClearaVIEWZa: A clear, remarkable view of actual reality.
+​aMARKDOWN: A type of meta-markdown that extends a common language to arrive at ALPHAZaTAX, MATHZaTAX, and ATOMZATAX.  
+​aCONFLUENCE: The confluence or convergence of new encodings for conceptual settlement in an open embedded space.  
+​aDissaSPARKa: The act of discouraging a mental spark or epiphany.
+​aENaSPARKZa: The act of encouraging a remarkable spark or epiphany.
+​aSPARKZa: A remarkable spark of epiphany.  
+​aReflectZaVIEWZa: The act of reflecting a remarkable view.
+​aSUPPLaBILity: The ability to supplement or be supplemented.  
+​aSUPPLifiCaTION: The act of applying a supplement.  
+​aNEO_TXTZa: New, remarkable texts.
+​aReverza: The act of reversing something, such as a social echo.  
