@@ -74,11 +74,13 @@ aSPARKa or aSPARKZa: actual_actz_of_spark. Refers to BOTH the spark of all life,
 And where a QOM or Quality_of_Mind is capable to articulating ACTUeality for others to see and share in the spark_of_epiphany is perhaps the most important phenomena in observable existence, beyond the existence of the life spark itself. Because aXTRaTELLECTa appearz even more rare. Mentally the aSPARKa of a CONCEPT is held in aMINDzEYEa, in aMENTZa, and exists in actueality, whether aFactza or aFalza. The existence of a concept is valid to the aMINDZEYEa that holds any VIEW.
 
 aDARKa: no one cares. Dominates the cosmos, in-between the light. The cold distructor of life. The unjust DISCOURAGEMENT. Disception, Distortion, Distraction. Also aDISSa.
+
+Concepts_Under_Words or concept_beneath_words: specifies the logical practice of FOCUS on the words and CONCEPTS to compare and CONTRAST them to see conjunctness and disjunctness.
 ____
 
 ### aXTRaTXTZa
 
-aXTRaTXTZa or aXTRaTXT: is actual extra actz of crafting remarkable words as WORDZ and PRISTINE_TXTZ. So as to describe an ever_better description of actual_reality. The key realization is that without words, conceptualization is limited, but with extra remarkable words, that best_reflect_actual_reality - then conceptualization appearz to increase with vocabulary. Enabling AXI. Such extra wordz are specifically words missing from human vocabulary - that are remarkable and necessary to express existence with minimal ambiguity, and extra accuracy.
+aXTRaTXTZa or aXTRaTXT: is actual extra actz of crafting remarkable words as WORDZ and PRISTINE_TXTZ. So as to describe an ever_better description of actual_reality. The key realization is that without words, conceptualization is limited, but with extra remarkable words, that best_reflect_actual_reality - then conceptualization appearz to increase with vocabulary. Enabling AXI. Such extra wordz are specifically words missing from human vocabulary - that are remarkable and necessary to express existence with minimal ambiguity, and extra accuracy. A fascinating TXT_MECHANIZM for "guessing wordz from the future", which means we are trying to predict the CONCEPTZ of minds that evolve to be much wiser than us. The idea is if we can guess the wordz, we have a chance at our biology to spark_epiphany into our plasticity. But if we aNeverzaSparkzaWordza means aWeCanaNeveraKnowza
 
 aMALADYa: Actual_actz_of_Malady, specifying abstract actz of: mental malnutrition, or social discouragement, such as perpetual_confusion or endless_dispute.
 
@@ -88,11 +90,11 @@ aDissaTrickya: Actual actz of Deceptive Trickery. Also synonymous to aDissaTrick
 
 aREMEDYaMALADYa: Actual actz to attempt to Remedy a Malady. An exploration for a relief of a discouragement forced, called aDissaForza. Examples are aSocioaDissaToxica, and aPerpetuaConfuza, and aEndlessaDisputeza.
 
-aXTRaTXTa: Actual actz of Extra Text. A fascinating TXT_MECHANIZM for "guessing wordz from the future", which means we are trying to predict the CONCEPTZ of minds that evolve to be much wiser than us. The idea is if we can guess the wordz, we have a chance at our biology to spark_epiphany into our plasticity. But if we aNeverzaSparkzaWordza means aWeCanaNeveraKnowza.
+### aFLAWZa and aFALZa
 
 aPretendaKnowa: Actual actz of pretend knowledge. Actually pretending to know. This can be intentional and subconscious, unintentional. Either way, the QOM or Quality_of_Mind, is always the same - aDissaReflectaeality or actually_disreflective_of_actual_reality, in aDissaReflectza and aDissaProjectza, and often by aSocioaEchoa.
 
-aFalza: Actual actz of Falsehoods or lies or INCOMPLETE logic. Synonymous with actual_falseness. Common beliefs based on concept_flawz, or aSocioaEchoa.
+aFALZa: Actual actz of Falsehoods or lies or INCOMPLETE logic. Synonymous with actual_falseness. Common beliefs based on concept_flawz, or aSocioaEchoa.
 
 aFlawzaConflateza: where a memory of hearing an answer, is conflated to that answer reflecting_actual_reality, while the memory was remembered accurately, it was of a concept that was actually_false and inaccurate or incomplete all along. A paradox exists that aFalza is important, because the exact_opposite vector leads us toward embeddings closer to actueality.
 
