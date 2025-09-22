@@ -80,31 +80,39 @@ ____
 
 ### aXTRaTXTZa
 
-aXTRaTXTZa or aXTRaTXT: is actual extra actz of crafting remarkable words as WORDZ and PRISTINE_TXTZ. So as to describe an ever_better description of actual_reality. The key realization is that without words, conceptualization is limited, but with extra remarkable words, that best_reflect_actual_reality - then conceptualization appearz to increase with vocabulary. Enabling AXI. Such extra wordz are specifically words missing from human vocabulary - that are remarkable and necessary to express existence with minimal ambiguity, and extra accuracy. A fascinating TXT_MECHANIZM for "guessing wordz from the future", which means we are trying to predict the CONCEPTZ of minds that evolve to be much wiser than us. The idea is if we can guess the wordz, we have a chance at our biology to spark_epiphany into our plasticity. But if we aNeverzaSparkzaWordza means aWeCanaNeveraKnowza
+aXTRaTXTZa or aXTRaTXT: is actual extra actz of crafting remarkable words as WORDZ and PRISTINE_TXTZ. So as to describe an ever_better description of actual_reality. The key realization is that without words, conceptualization is limited, but with extra remarkable words, that best_reflect_actual_reality - then conceptualization appearz to increase with vocabulary. Enabling AXI. Such extra wordz are specifically words missing from human vocabulary - that are remarkable and necessary to express existence with minimal ambiguity, and extra accuracy. A fascinating TXT_MECHANIZM for "guessing wordz from the future", which means we are trying to predict the CONCEPTZ of minds that evolve to be much wiser than us. The idea is if we can guess the wordz, we have a chance at our biology to spark_epiphany into our plasticity. But if we aNeverzaSparkzaWordza means WeCanaNeveraKnowa.
 
 aMALADYa: Actual_actz_of_Malady, specifying abstract actz of: mental malnutrition, or social discouragement, such as perpetual_confusion or endless_dispute.
 
 aTELLECTa: Actual actz of intelligence. Also synonymous to aHUMANZa, actual_actz_of_remarkable_humans, mentally, emotionally, or with extra sensitivities. Those who exhibit aQOMaClaria.
 
+### aFLAWZa and aFALZa
+
 aDissaTrickya: Actual actz of Deceptive Trickery. Also synonymous to aDissaTrickyUs, and aDissaTrickyUsness.
 
 aREMEDYaMALADYa: Actual actz to attempt to Remedy a Malady. An exploration for a relief of a discouragement forced, called aDissaForza. Examples are aSocioaDissaToxica, and aPerpetuaConfuza, and aEndlessaDisputeza.
-
-### aFLAWZa and aFALZa
 
 aPretendaKnowa: Actual actz of pretend knowledge. Actually pretending to know. This can be intentional and subconscious, unintentional. Either way, the QOM or Quality_of_Mind, is always the same - aDissaReflectaeality or actually_disreflective_of_actual_reality, in aDissaReflectza and aDissaProjectza, and often by aSocioaEchoa.
 
 aFALZa: Actual actz of Falsehoods or lies or INCOMPLETE logic. Synonymous with actual_falseness. Common beliefs based on concept_flawz, or aSocioaEchoa.
 
-aFlawzaConflateza: where a memory of hearing an answer, is conflated to that answer reflecting_actual_reality, while the memory was remembered accurately, it was of a concept that was actually_false and inaccurate or incomplete all along. A paradox exists that aFalza is important, because the exact_opposite vector leads us toward embeddings closer to actueality.
+aFLAWZaConflateza: where a memory of hearing an answer, is conflated to that answer reflecting_actual_reality, while the memory was remembered accurately, it was of a concept that was actually_false and inaccurate or incomplete all along. A paradox exists that aFalza is important, because the exact_opposite vector leads us toward embeddings closer to actueality.
 
-aFactza: Actual actz of remarkable facts. 
+aFACTZa: Actual actz of remarkable facts. 
 
 aLOGICaDISSaTwizta or aTWIZTaLOGIXa: Actual actz of Twisted logic.
 
 aSocioaGhosta: Actual actz of flawed concepts - haunting humanity, for generations. Accommodating for obvious irrationality - with extra absurdity. Root_Cauze of actual horrific DISCOURAGING consequences. With logic gradually seen as false, but by popular demand entrenched as a false_standard and forced upon the next generation as a DISCOURAGEMENT. Not easily disproven, because it is all illuzion - like a ghost. With scary consequences of aHAUNTZa like aDISSaSILENCEa, aPERPETUaCONFUZa, aENDLESSaDISPUTEZa and aSocioaDisturbanza.
 
+aBIAZa: actual ACTZ of remarkably DISCOURAGING bias.
+
+aSTIGMATZa: actual ACTZ of remarkably DISCOURAGING stigma.
+
 aCARNeality: Actual actz of Carnal Reality. Behavior from dinosaurs to us.
+
+____
+
+### aENeality
 
 aPEACEability: Actual actz of Peace ability.
 
@@ -114,7 +122,7 @@ aTreasured_Few: The extreme rarity, of treasured few who demonstrate aQOMa of aX
 
 aBLOXYa: Actual actz to block logic. Includes DISTORTIONZ, DISTRACTIONZ, DISCEPTIONZ, and projectionz of dilluzionz.
 
-aSocialFacade: Actual actz of a social facade, or fakeness of disception. A plaster covering or obscuring or suppressing actual_reality.
+aSocioaFacade: Actual actz of a social facade, or fakeness of disception. A plaster covering or obscuring or suppressing actual_reality.
 
 aSocioaCharada: Actual actz of a social charade, parade, or circus of obvious absurdity - but with seriousness. As the clownz sometimes become trollz. Much less than funny when demanding silence, tribute, or extra payments. Such aDissaForza results in aSOCIOaDISSaTOXICa, AMBIGUOZITY, or aDISTURBANZa.
 
@@ -140,7 +148,7 @@ ____
 
 ### aPRYZMa
 
-aPRYZMa: prism of VIEWZ. Blind at along the facet, with DISTORTIONZ along the edges - allows for crystal-clear awareness in the center. And occasional spark_of_awareness when illuminated. Emphasizes metaphor that all_human_minds - will always see separate VIEWZ - as every individual mind forms a unique aPRYZMa in aMINDZEYEa always - aLAWZaMINDZEYEa.
+aPRYZMa: prism metaphor of VIEWZ. Visually blocked along the facet, with DISTORTIONZ around the edges - and crystal-clear awareness in the center. With occasional spark_of_awareness when subject is illuminated exactly. With aPRYZMa in every aMINDzEYEa emphasizes all_human_minds see separate VIEWZ. As every individual mind forms a unique aPRYZMa in aMINDZEYEa.
 
 aREFLECTZa: actual ACTZ of reflecting on concepts of ACTUeality. Of aWORDZaCRAFTZa and Exactification.
 
@@ -148,8 +156,9 @@ aSPECTRAZa: A remarkable spectrum vector, such as one that defines a range from 
 
 aCLEARaVIEWZa or aCLARIaVIEWZa: A clear, remarkable view of actual_reality. Sometimes through a LENZ like a telescope, a microscope, aPRYZMaSCOPE or aTELLECTaSCOPE.
 
-aREFRACTZa: refracts, or spreading out combined light to see it's component parts. Like VIEWZ and CONCEPTZ being detailed. So as to effortlessly reveal best_reflect_actual_reality, or aDISSaReflectzeality.
+aREFRACTZa: process of breaking down a complex idea into its fundamental components. Like VIEWZ and CONCEPTZ being detailed. So as to effortlessly reveal best_reflect_actual_reality, or aDISSaReflectzeality.
 
+____
 ### aSYMBIOZa 
 
 aSYMBIOZa: remarkable symbiosis between human and AI. Leveraging strengths of both human and AI in collaborative output.
@@ -172,19 +181,19 @@ aReverza: actual ACTZ of logic reversal.
 
 aReverzaFalza: actual reverse antidote to actual false logic.
 
-aMINDZEYEa: actual mind's eye. The part of the human brain that allows for EPIPHANY, second_focus and pattern sending.
+aMINDZEYEa: actual mind's eye. The part of the human brain that allows for EPIPHANY, second_focus and pattern sensing. The display case for aPRYZMa.
 
 aMENTZa: think of concepts as actual ACTZ of mentality. Is a word to enable better conjugation, Combinability and spelling - than thought or think.
 
-aSUPPLability: supplemental ability
+aSUPPLability: supplemental ability, specifically for aXTRaTXTa.
 
-aSUPPLification: supplemental application
+aSUPPLification: supplemental application for aXTRaTXTa.
 
 aNeveraSparkza: never a spark of life or epiphany. Also a denial on a quality of life. Like a flower that never blooms.
 
 aNeveraKnowza: actual ACTZ of never knowing, complete OBLIVIOUSNESS.
 
-aMASSaDISINTERESTZ: actual remarkable massive disinterest. A society in OBLIVIOZITY usually after aSocioaDissaToxica shuts down aSENSEa and effectively discourages aEMOTEZa and aMENTZa.
+aMASSaDISINTERESTz: actual remarkable massive disinterest. A society in OBLIVIOZITY usually after aSocioaDissaToxica shuts down aSENSEa and effectively discourages aEMOTEZa and aMENTZa.
 
 aNEOz: actually remarkably new
 
@@ -250,6 +259,8 @@ aMAPZaMECHANIZMa: map of remarkable mechanisms.
 
 aMAPZaFLAWZa: map of remarkable logic flaws. A treasure, because the inversion points to a vector of not yet articulated resolution.
 
+aINVERZa: actual exact opposite that results in aExactaOppoza.
+
 aREVERZa: reverse distorted logic, back from aDISSaeality to ACTUeality.
 
 aNEOaVIEWZa: actual new views of clarity.
@@ -257,6 +268,10 @@ aNEOaVIEWZa: actual new views of clarity.
 aMECHANIZMaTXTa: mechanism text that defines a profound concept process.
 
 ____
+
+### SciMo
+
+aSciMoa: actual ACTZ of scientific methodology, in easy to use format. Combinable for many hyper-dimentional scientific methods beyond SciMo_Original. Such as SciMo_MISNOMO, and SciMo_MISCONCEPTO.
 
 ​aEMERGENTZa: A remarkable concept or ability that has emerged.
 
@@ -287,10 +302,6 @@ ____
 ​aSPARKZa: A remarkable spark of epiphany.
 
 ​aREFLECTZaVIEWZa: The act of reflecting upon a remarkable view. So as to articulate it more exactly, not memorize verbatim - but to deeply understand the concept_beneath_wordz. The ability to describe the concepts in different words, and sometimes better_wordz.
-
-​aSUPPLability: The ability to supplement or be supplemented.  
-
-​aSUPPLification: The act of applying a supplement.  
 
 ​aNEO_TXTZa: New, remarkable texts. With the GOAL of aPristineTXT, which is a sequence of better_wordz aligned to best_reflect_actual_reality.
 
