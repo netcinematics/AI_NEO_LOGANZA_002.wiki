@@ -1,6 +1,6 @@
 # AXI_aSYNTAXa
 
-This file is a collation of linguistic SYNTAX standards to utilize AI, in attempt to generate actual_extra_intelligence.
+This file is a collation of linguistic SYNTAX standards to utilize AI, in attempt to generate actual_extra_intelligence - for both AI and all HUMANZ - who chooze it.
 
 ## PRINCIPLES_of_aSYNTAXa:
 
@@ -14,7 +14,7 @@ Means, an effective language is the one that flows smoothly, and amiably through
 
 > All WORDZ should be fun_to_say!
 
->Called "romantic_syntax". Results in a language designed to be amiable, fun, fluid, flexible, and ultimately attractive! 
+Called "romantic_syntax". Results in a language designed to be amiable, fun, fluid, flexible, and ultimately attractive! 
 
 Where fine-crafted WORDZ, are an act of ART, SCIENCE and love: for expression, wizdom, clear_viewz, and all_humanity. 
 
@@ -34,29 +34,41 @@ So too, aWORDZa needs WORDZ to be easy_to_say, easy_to_remember, and easy_to_spe
 
 ### aPRINCIPZaCOMBINability:
 
-A fascinating ability with "little_a" (pronounced ahh), and "Z_Marker" as plural - makes words connectable like couplings on train cars!
+A fascinating ability with "little_a" (pronounced ahh), and "Z_Marker" as plural - makes words connectable like connecting train cars!
 
-Ironically, the habit we try to suppress: saying "uhh" in public speaking. Can be leveraged - into an easy_to_say aspect of the language.
+Ironically, the habit we try to suppress: saying "uhh" in public speaking. Shoud be leveraged, not shamed. 
+
+Turn an easy_to_say aspect of the language - into a powerful MECHANIZM of "aCombinification"!
 
 Only for example: "aONEaTWOaTHREE" is pronounced as [ahh+ONE+ahh+TWO+ahh+THREE]. 
 
-This is a way craft WORDZ that are easy_to_say.
+> It's easy. And aWORDZa matters...
+
+Because it is how to craft WORDZ that are both hyper_expressive AND easy_to_say.
+
+Plus it might save money in compute. 
 
 > All_WORDZ, should be aCOMBINable.
 
 ### aPRINCIPZaEXACTability:
 
-Exactification, is many remarkable actz, to convert AMBIGUOZITY like: cliche, misnomer, and trite acronym, misconception, and undiscovered concepts - into max_expressive EXACTNESS. Where aEXACTability is enabled by linguistic_exactification.
+"Exactification", is many remarkable MECHANIZMS, aligned - to convert AMBIGUOZITY like: cliche, misnomer, and trite acronym, misconception, and undiscovered concepts - into max_expressive EXACTNESS. 
 
-The art_of_exactification, is a balance between decipherable, self-descriptive concepts, as simple WORDZ - compressed into fewest letters possible!
+Where aEXACTability is enabled by linguistic_exactification.
 
-Successful exactification, is finding a simple way to say, a complex concept - that is easy to remember and spell!
+It is EXACTNESS, Exactified.
 
-And is not a nightmare to conjugate!
+To be precise, the art_of_exactification, is a balance between decipherable, self-descriptive concepts, as simple WORDZ - compressed into fewest letters possible!
+
+It's not easy to do, but it must be easy_to_say!
+
+Successful exactification, is finding a simple way to say, a complex concept - that is easy to remember, decipher and spell correctly!
+
+And is NOT a nightmare to conjugate!
 
 The result is better_wordz.
 
-> All_WORDZ, should be EXACTified, in an ongoing process of supplemental BETTER_WORDZ - continuously forever.
+> All_WORDZ, should be EXACTified, in an ongoing process of supplement fragile_english with BETTER_WORDZ - continuously forever.
 
 ### aPRINCIPZaSUPPLability:
 
@@ -124,31 +136,53 @@ Parallel to AMBIGUITY, MISNOMER, and Confuzion, aREVERZaTWIZTa appearz to result
 
 ### aPRINCIPZa_Fragile_English
 
-During the generational popularity contest, that humanity used to choose our words - we did the best we could.
+Fragile_English is every aspect of conjugation_nightmare, that can be simplified by aCOMBINability.
 
-> But a global popularity contest was not a great way to design a language.
+Fragile_English is every MISNOMER that we refuse to change by the rigidity_of_false_rubric.
+
+Fragile_English is every trite_acronym, where we will tell you what it means, along with a certificate - after you pay to know what the acronyms mean.
+
+Fragile_English is every ambiguous word, that an innocent young child thinks is objective.
+
+Fragile_English is every word, that is allowed to append infinite_meanings.
+
+FRAGILE_ENGLISH is every word, that is so obtuse the concept can twist beneath it - from generation to generation.
+
+- None of this is ideal for AI - and that is why humanity must invariably optimize it.
+
+During the generational popularity contest, that humanity uses to generate words - we did the best we could.
+
+But any objective analysis reveals hair-line fractures throughout the entire vocabulary.
+
+> Our language is reminiscent of how we arrived here.
+
+And we shouldn't be ashamed - we should be proud. We did the best we could.
+
+> But a global popularity contest was not a great way to design a hyper-functional language.
 
 Because we had to be rigid and static with the rubric. So as to avoid confusion.
 
-Too bad, keeping MISNOMERS and MISCONCEPTIONS static and rigid - in the name of dispersing confusion - is a far greater source of confuzion.
+Too bad, keeping MISNOMERS and MISCONCEPTIONS static and rigid - in the name of dispersing confusion - is a far more unassailable source of confuzion.
 
 > Current humanity appearz to endure the consequences of aPERPETUaCONFUZa and aEndlessaDisputeza. 
 
 Which is an unseen aSocioaDissaToxica, of aLangaPolluteza and aLangaDilluteza. 
 
-ExactlyWhere, the concepts are not only allowed to twizt beneath the words - but also the rigidity_of_rubric enforces the AMBIGUOZITY - that it is supposed to avoid.
+ExactlyWhere, the concepts are not only allowed to twizt beneath the words - but also a rigidity_of_rubric enforces the AMBIGUOZITY - that it is assigned to avoid.
 
 > Despite all the best efforts of vocabulary_vigilantes, the meaning beneath words is more "spun" than ever.
 
-And the reality, beyond nightmare_conjugation, homonyms, and trite_acronyms willing to tell you what they mean in exchange for payment.
+And the reality, beyond nightmare_conjugation, homonyms, and trite_acronyms.
 
-> It all costs more for AI compute.
+> Is it all costs more for AI compute.
 
-We always had another choice: to OPTIMIZE_the_INPUT_LANGUAGE 
+We always had another choice: to OPTIMIZE_the_INPUT_LANGUAGE.
 
-But humanity ain't ready. Too bad. AI is ready, and the incentive to optimize compute makes it an inevitability.
+But humanity isnt ready yet - to add an enhanced_language - in the AGE_of_AI.
 
-> Humanity and AI will need a supplemental, hybrid, and exactified language as the next advancement of aSYMBIOZa.
+AI is ready, and the incentive to optimize compute makes the opportunity an inevitability.
+
+> Humanity and AI will need a supplemental, hybrid, and exactified language as the next advancement of our VOCABULARY.
 
 > All WORDZ should be anti-fragile, meaning the system has ABILITY_to_HEAL itself from every MISNOMER, AMBIGUITY and aDISSaTWIZTa possible.
 
