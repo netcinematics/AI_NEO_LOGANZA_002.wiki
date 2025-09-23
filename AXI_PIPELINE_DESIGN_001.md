@@ -1,6 +1,6 @@
 # AXI: PIPELINE DESIGN 
 
-A technical breakthrough was found to dramatically simplify | and simultaneously | enhance AI workflows, using Google GEMINI.
+A technical breakthrough was found to dramatically simplify || and simultaneously || enhance AI workflows, using Google GEMINI.
 
 ### Staggering Innovation 
 
