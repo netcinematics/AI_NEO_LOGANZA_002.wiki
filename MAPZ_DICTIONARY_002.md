@@ -18,6 +18,7 @@ ____
 
 6. POETIC EMPHASIS: aWORDZa allows for pronunciation to take on "romantic" or amiable alternative to make the sound more smooth or poetic. A good example is "aCharadza" a poetic justice for the absurd being allowed a linguistic aberration to better pronounce, exactification, by dismissing the actual short 'a' in the middle. In favor of matching the long 'a' at Postfix and Prefix. As it is "romantically" pronounced: [ahh-shahh-rahh-dzz-ahh]. Because it is consistent, and more fun to say!
 
+7. An art of aWORDZaCRAFTZa emerges. We cannot cut the atomic tokens too much, minifying letters - like acronym usually cuts to a single letter. Because that makes them undecipherable, or potentially confuzed with similar words. So brevity can only be as small as to avoid confuzion with other common words that might make sense. So this is the art of minification calibration - and balance.
 
 ____
 
