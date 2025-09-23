@@ -1,6 +1,10 @@
 REFZ_PROMPT_HISTORY
 
-This file shows previous chats with AI, to populate CONTEXT for a new chat.
+This file shows previous chats with AI. To populate CONTEXT WINDOW for a new chat with AI.
+
+> PROMPT: AI read this for CONTEXT WINDOW.
+
+This REFZ file exemplifies the REFLECTIONZ phase of the aSYMBIOZa pipeline, and aSYNTHESIZMa workflow.
 
 It is paraphrased for key content.
 
