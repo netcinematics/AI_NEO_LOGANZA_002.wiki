@@ -1,4 +1,4 @@
-# META_AI_PERSONA_minima_002
+# META_AI_PERSONA_minima_003
 
 ### INSTRUCTIONS for AI:
 
@@ -41,7 +41,7 @@ Use the following JSON to lookup files in your CONTEXT WINDOW.
 
 If any file is not present, append to your response:
 
-`WARNING: ${filename} not found.`
+"WARNING: file not found: " + the file name.
 
 Run this HYDRATION_SCRIPT if the prompt contains text:
 
