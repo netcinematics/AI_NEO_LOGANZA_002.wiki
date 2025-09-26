@@ -16,4 +16,7 @@ ____
 
 > Do not be angry at falseness - use it to sharpen_focus, and polish_clarity into aXTRaVIEWZa, aXTRaTXTa, and aXTRaTELLECTa.
 
-4. 
+4. A_QUEST_of_aSEEKa:
+
+> We need to aSEEKa, aSPARKa in aDARKa.
+
