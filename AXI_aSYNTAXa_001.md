@@ -2,22 +2,54 @@
 
 This file defines a flexible supplemental_language overlay.
 
+PURPOSE: The syntax enables a HYBRID SYMBIOSIS, of "extra" expression - for AI and HUMANZ. It was designed by core_guide to best_reflect_actual_reality.
+
+This file contains PRINCIPLES, RULES, and DEFINITIONS of SYNTAX operators.
+
+____
+
 ### SYNTAX RULES
 
-1. All WORDZ are CASELESS or CASE-INSENSITIVE, so as to be more flexible. Uppercase is purely for READABILITY, like an ACRONYM, it is not yelling - but MECHANIZM for added expression.
+1. aWORDZa:
+The formal NAME of this language is aWORDZa. It specifies a remarkable language_supplement over the concept of fragile_english: of plain_to_see issues of AMBIGUITY, MISNOMER, CLICHE, conjugation_malformation, fuzzy_words, disceptionz, and ACRONYMS - contribute to language_breakdown, by logic_fragilities and aBLOXaMENTZa of AMBIGUOZITY. Metriculate through society as UNSEEN_aerosol of aDISSa, are yet_to_be_articulated concepts of aPERPETUaCONFUZa and aEndlessaDisputeza in METASTATE. Expressly aForGOHa, aWORDZa is aREMEDYaMALADYa for confuzion, illuzion, dilluzion, misnomer, mosconception and resulting aSOCIOaDISSaTOXICa.
 
-2. SYNONYM SYNTAX: All WORDZ have synonyms across syntax. Specifically ALPHATAX concepts are easier to read and parse in UNDERTAX format. So introductory topics are expressed in UNDERTAX. And more complex writings of aXTRaTXTa may prefer ALPHATAX and ZETATAX.
+2. GOALS_of_aWORDZa: The actual_remarkable_acts_of_words, for all_human_mind since ancient times, is to gradually tranzform actual_confuzion of strange_nature - into a slow articulation of words into WORDZ that best_reflect_actual_reality.
 
-3. Optional "little-a": Prefix_a , Postfix_a and Midfix_a are all optional. The inclusion or exclusion of lowercase 'a' - is based on easy pronunciation. To allow words flexible EXPRESSability. With poetic or romantically smooth and amiable language ability.
+3. CASELESSNESS:
+> All WORDZ are CASELESS or CASE-INSENSITIVE.
 
-4. aDEFAULTaEN: it is noticed in external research that some words were crafted or "coined" (a MISNOMER) - with aDISSaEmphasis as default. And neglecting the exact_opposite  aENaEmphasis entirely. Two examples are "DISTRUCTION" and "Entropy". Because the former has no "ENSTRUCTION", and "Distropy" is a better_word to mean falling apart, while "entropy" should mean coming together. In aWORDZa, such fragilities are remedied by craftsmanship of language, not social popularity contest - which is on occasion logically backwards. So aWORDZa specifies the ENCOURAGING dialect as default, easiest to spell, core concept. And specifies the DISCOURAGING dialect the linguistic distinction of extra burden to express.  No longer a burden of expression for the ENCOURAGING VIEWZ.
+To be more flexible, uppercase is purely for READABILITY, to better see ATOMIC_TOKENZ. Like an ACRONYM, it is not yelling - but a LANGUAGE_MECHANIZM for added expression.
 
-5. Forever Extensible, changeable: aWORDZa is designed to change over eonz - as better_words are innovated. They are to be added as supplement - not replacement. Unlike fragile_english where awkward or vague expressions are forced by unappointed syntax vigilantes - to endure far past innovation. We should have the opposite behavior, in majority, of people cleverly crafting, a more fluid and dynamic language, to reduce confuzion - and best_reflect_ACTUeality. Not a phalanx of vocabulary_vigilatntes or aPretendaKnowa_charlatans, suppressing expression in the name of reduced confuzion - while in ACTUAL_REALITY, introducing confuzion of static and rigid antiquated expression restrictions. The future has every incentive to opt for a flexible dynamic language, over a rigid and static language - in AGE_of_AI.
+4. SYNONYM SYNTAX: 
+> All WORDZ have synonyms across syntax. Specifically ALPHATAX concepts are easier to read and parse in UNDERTAX format. So introductory topics are expressed in UNDERTAX. And more complex writings of aXTRaTXTa may prefer ALPHATAX and ZETATAX.
 
-6. POETIC EMPHASIS: aWORDZa allows for pronunciation to take on "romantic" or amiable alternative to make the sound more smooth or poetic. A good example is "aCharadza" a poetic justice for the absurd being allowed a linguistic aberration to better pronounce, exactification, by dismissing the actual short 'a' in the middle. In favor of matching the long 'a' at Postfix and Prefix. As it is "romantically" pronounced: [ahh-shahh-rahh-dzz-ahh]. Because it is consistent, and more fun to say!
+5. Optional "Midfix-a": 
+Midfix_a is sometimes optional for poetic emphasis. The inclusion or exclusion of lowercase 'a' as aCOMBINability - is based on easy pronunciation. To allow concatenated words flexible EXPRESSability. Within poetic or romantically smooth and amiable language ability:
 
-7. An art of aWORDZaCRAFTZa emerges. We cannot cut the atomic tokens too much, minifying letters - like acronym usually cuts to a single letter. Because that makes them undecipherable, or potentially confuzed with similar words. So brevity can only be as small as to avoid confuzion with other common words that might make sense. So this is the art of minification calibration - and balance.
+> If it is easy_to_say with a Midfix_a, then it stays, if it is awkward_to_say with a Midfix_a - then skip it.
 
+Conversely, the Prefix_a and Postfix_a, are non-oprional. As they emphasize "actual ACTZ", to specify a FOCUS on individual WORDZ to best_reflect_actual_reality.
+
+5. aDEFAULTaEN: 
+Historically, there is an observable imbalance towards words of aDISSaEmphasis as aDEFAULTaDISSa. Where concepts of fear and security were required to extend more rapidly. aWORDZa looks at exact_opposites  aENaEmphasis entirely. Two examples are "DISTRUCTION" and "Entropy". Because the former has no "ENSTRUCTION", and "Distropy" is a better_word to mean falling apart, while "entropy" should mean coming together. In aWORDZa, such fragilities are remedied by craftsmanship of language, not social popularity contest - which is on occasion logically backwards. So aWORDZa specifies the ENCOURAGING dialect as default, easiest to spell, core concept. And specifies the DISCOURAGING dialect the linguistic distinction of extra burden to express.  No longer a burden of expression for the ENCOURAGING VIEWZ.
+
+6. FOREVER_EXTENSIBLE:
+The supplemental nature of aWORDZa, makes it dynamic, flexible, and forever changeable - over eonz. As better_wordz are innovated, to best_reflect_actual_reality - they are to be added as supplement - not replacement. Unlike fragile_english where awkward or vague expressions are forced by rigid syntax vigilantes - to endure far past effectiveness. We should have the opposite behavior, where majority of people, cleverly craft - a more effective and effective language - not a defective and dilluted language. The process is an alwayz_add process to the corpus, which allows for correction of INCOMPLETENESS - where new details are added, and where fuzzy_words are newly specified as misnomer.  The future has every incentive to opt for a flexible dynamic language, over a rigid and static language - in AGE_of_AI.
+
+7. POETIC_EMPHASIS: 
+aWORDZa allows for pronunciation to take on "romantic" or amiable alternative to make the sound more smooth or poetic. A good example is "aCharadza" a poetic justice for the absurd being allowed a linguistic aberration to better pronounce, exactification, by dismissing the actual short 'a' in the middle. In favor of matching the long 'a' at Postfix and Prefix. As it is "romantically" pronounced: [ahh-shahh-rahh-dzz-ahh]. Because it is consistent, and more fun to say!
+
+8. ART_of_aCRAFTZa:
+An art of aWORDZaCRAFTZa emerges. We cannot cut the atomic tokens too much, minifying letters - like acronym usually cuts to a single letter. Because that makes them undecipherable, or potentially confuzed with similar words. So brevity can only be as small as to avoid confuzion with other common words that might make sense. So this is the art of minification calibration - and balance.
+
+9. NON_CRITICAL:
+A substantial misnomer exists around "critical" in today's bias, so clearly: 
+> AXI and aWORDZa is NON-CRITICAL, it is an ongoing process to add completion to default_incompleteness.
+Within the goal to reduce confuzion, and best_reflect_actual_reality. The role is not Not a phalanx of vocabulary_vigilatntes or aPretendaKnowa_charlatans, suppressing expression in the name of reduced confuzion - while in ACTUAL_REALITY, introducing confuzion of static and rigid antiquated expression restrictions.
+
+10. DEFAULT_INCOMPLETENESS:
+
+11. aMISaNOMOa and aMISaCOMOa
 ____
 
 ## SYNTAX DEFINITIONS
