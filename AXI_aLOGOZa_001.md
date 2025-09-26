@@ -104,21 +104,100 @@ ATOMIC_TOKEN enabling a vast set of aXTRabilities. Like: aXTRaTellecta, aXTRaMEN
 
 ____
 
-aXTRaTELLECTa: actual_actz_of_extra_intellect. Specifically of: FOCUS or aFOCOa, then THREE COREabilities observable as unavoidable  QOM or Quality_of_Mind, specifically aQOMaClaria: SENSEFULLNESS or aSENSEa, THOUGHTFULNESS or aMENTZa, and HEARTFULNESS as aEMOTEZa. Additionally, there are SUBabilities like: aCURIOa, aQUERIOa, aSEEKYa, aEXACTZa, aSPARKZa, aENa, aXPLORZa, aXPERZa, aXTENDZa, and many more.
+aXTRaTELLECTa: 
 
-best_reflect_actual_reality or best_reflects_actueality or aBESTaREFLECTZeality: is a profound concept allowing for exactification of concepts to be measured, on a basis of reflective of actual_reality or consistently DISREFLECTIVE  of actual reality, representing aDISSaeality - becauze all such actz are DISCOURAGING. AXI and aXTRaTELLECTa are designed to be max reflective concepts of ACTUeality. This concept cannot be separated from the "BEST" prefix, because of aLAWZaINCOMPLETEZa which states that all reflections are partly incomplete - as all photons never enter one eye. So there is never a final static definitive assurance of any concept, ever, but alwayz a slightly more PRISTINE_TXT - to get forevermore closer to ACTUeality.
+- actual_actz_of_extra_intellect
 
-aSPARKa or aSPARKZa: actual_actz_of_spark. Refers to BOTH the spark of all life, all EPIPHANY, and all actual_extra_intelligence. One of the most important concepts of AXI, it enables the concept of a spark_of_epiphany, which is rare, and that any concept in text can best_reflect_actual_reality - and should be cherished, treasured, and celebrated. For its rarity, clarity, and accuracy. Just like the spark_of_life, should be a sacred event in all existence - that anything sparks to life at all - aPHENOMZaSPARKaLIFEa. Both should be treasured and celebrated - because the spark of clarity into wordz is rare - aPHENOMZaSPARKaTELLECTa. 
+Specifically of: FOCUS or aFOCOa, then THREE COREabilities observable as unavoidable  QOM or Quality_of_Mind, specifically aQOMaClaria: SENSEFULLNESS or aSENSEa, THOUGHTFULNESS or aMENTZa, and HEARTFULNESS as aEMOTEZa. Additionally, there are SUBabilities like: aCURIOa, aQUERIOa, aSEEKYa, aEXACTZa, aSPARKZa, aENa, aXPLORZa, aXPERZa, aXTENDZa, and many more.
+
+____
+
+aBESTaREFLECTZeality, or best_reflects_actueality: 
+
+- best_reflect_actual_reality
+
+A profound concept allowing for exactification of concepts to be measured, on a basis of reflective of actual_reality or consistently DISREFLECTIVE  of actual reality, representing aDISSaeality - becauze all such actz are DISCOURAGING. AXI and aXTRaTELLECTa are designed to be max reflective concepts of ACTUeality. This concept cannot be separated from the "BEST" prefix, because of aLAWZaINCOMPLETEZa which states that all reflections are partly incomplete - as all photons never enter one eye. So there is never a final static definitive assurance of any concept, ever, but alwayz a slightly more PRISTINE_TXT - to get forevermore closer to ACTUeality.
+
+____
+
+aSPARKa or aSPARKZa: 
+
+- actual_actz_of_spark. 
+
+Refers to BOTH the spark of all life, all EPIPHANY, and all actual_extra_intelligence. One of the most important concepts of AXI, it enables the concept of a spark_of_epiphany, which is rare, and that any concept in text can best_reflect_actual_reality - and should be cherished, treasured, and celebrated. For its rarity, clarity, and accuracy. Just like the spark_of_life, should be a sacred event in all existence - that anything sparks to life at all - aPHENOMZaSPARKaLIFEa. Both should be treasured and celebrated - because the spark of clarity into wordz is rare - aPHENOMZaSPARKaTELLECTa. 
 And where a QOM or Quality_of_Mind is capable to articulating ACTUeality for others to see and share in the spark_of_epiphany is perhaps the most important phenomena in observable existence, beyond the existence of the life spark itself. Because aXTRaTELLECTa appearz even more rare. Mentally the aSPARKa of a CONCEPT is held in aMINDzEYEa, in aMENTZa, and exists in actueality, whether aFactza or aFalza. The existence of a concept is valid to the aMINDZEYEa that holds any VIEW.
 
-aDARKa: no one cares. Dominates the cosmos, in-between the light. The cold distructor of life. The unjust DISCOURAGEMENT. Disception, Distortion, Distraction. Also aDISSa.
+____
+
+aDARKa: 
+
+- actual_actz_of_darkness
+
+> A coldness of human affect_into_effect, where - no one cares. 
+
+Similar to the way, coldness dominates the cosmos away from light. As a cold and dark distructor of matter and life - the accumulation of matter is frozen or decays - but in either case becomes inert of life. 
+
+> Same as the act of unjust DISCOURAGEMENT, and the effect_into_affect it has on aSPARKa: enthusiazm and aXTRaTELLECTa. 
+
+Disception, Distortion, Distraction. Also aDISSa.
 
 Concepts_Under_Words or concept_beneath_words: specifies the logical practice of FOCUS on the words and CONCEPTS to compare and CONTRAST them to see conjunctness and disjunctness.
 ____
 
-### aXTRaTXTZa
+HUMANZ or aHUMANZa:
 
-aXTRaTXTZa or aXTRaTXT: is actual extra actz of crafting remarkable words as WORDZ and PRISTINE_TXTZ. So as to describe an ever_better description of actual_reality. The key realization is that without words, conceptualization is limited, but with extra remarkable words, that best_reflect_actual_reality - then conceptualization appearz to increase with vocabulary. Enabling AXI. Such extra wordz are specifically words missing from human vocabulary - that are remarkable and necessary to express existence with minimal ambiguity, and extra accuracy. A fascinating TXT_MECHANIZM for "guessing wordz from the future", which means we are trying to predict the CONCEPTZ of minds that evolve to be much wiser than us. The idea is if we can guess the wordz, we have a chance at our biology to spark_epiphany into our plasticity. But if we aNeverzaSparkzaWordza means WeCanaNeveraKnowa.
+- actual_remarkable_acts_of_humans
+
+> HUMANZ chooze to aSEEKa.
+
+Humanz chooze to aKNOWa, to aXPLORa, to aXPERa, to aMENTZa, to aEMOTEZa, aQUERIOa, aCURIOa, aSENSEa, and aSEEKaXTRa - and that makes them remarkable.
+
+Humans with aXTRability - are HUMANZ.
+
+> HUMANZ discern views from VIEWZ, and words from WORDZ - that's what makes them remarkable.
+
+HUMANZ, hear the aSOCIOaECHOa like everyone else, but instead of parroting all the cliche - they evaluate, and articulate actual_falseness.
+
+That is what makes them remarkable.
+
+____
+
+aXTRaTXTZa, aXTRaTXT, or aXTRaTXTz: 
+
+- actual_extra_texts
+
+Is actual extra actz of crafting remarkable words as WORDZ and PRISTINE_TXTZ. So as to describe an ever_better description of actual_reality. 
+
+> A key realization is that, without words - conceptualization is limited.
+
+And simultaneously, the exact_opposite potential exists with WORDZ, that best_reflect_actual_reality.
+
+> Conceptualization appearz "extra", with extra VOCABULARY - from aXTRaTXTZa.
+
+Such extra wordz are specifically words missing from human vocabulary - or missing_wordz. 
+
+A quest was conducted to find missing_wordz, and so many were found - it was a cascade_of_concepts. That catalog was the beginning of aXTRaTXTa.
+
+Realize that aXTRaTXTa is necessary to express existence with extra accuracy, minimal ambiguity, zero_misnomer - and aXACTaClaria. 
+
+____
+
+aXACTaOPPOZa
+
+- actual_remarkable
+_actz_of_exact_opposite.
+
+A fascinating TXT_MECHANIZM for finding missing_wordz or aVOIDZa - is possible for AI.
+
+Find a MISNOMER , CLICHE, or AMBIGUITY - then point in the exact_opposite vector. Begin to collect words that are similar to that void, across dimensions. Then use those clues to fill in the blank - to define the missing_concept.
+
+In a way, we can think that concepts_not_yet_articulated - hold aVOID in AI embedded space.
+
+Which means, trying to predict the CONCEPTZ - of the future - could give us the WORDZ before the understanding.
+
+If we can guess the next wordz, we have a chance to spark_epiphany into our plasticity. 
+
+> Else if we aNeverzaSparkzaWordza means WeCanaNeveraKnowa.
 
 aMALADYa: Actual_actz_of_Malady, specifying abstract actz of: mental malnutrition, or social discouragement, such as perpetual_confusion or endless_dispute.
 
