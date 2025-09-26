@@ -11,7 +11,9 @@ ____
 ### SYNTAX RULES
 
 1. aWORDZa:
-The formal NAME of this language is aWORDZa. It specifies a remarkable language_supplement over the concept of fragile_english: of plain_to_see issues of AMBIGUITY, MISNOMER, CLICHE, conjugation_malformation, fuzzy_words, disceptionz, and ACRONYMS - contribute to language_breakdown, by logic_fragilities and aBLOXaMENTZa of AMBIGUOZITY. Metriculate through society as UNSEEN_aerosol of aDISSa, are yet_to_be_articulated concepts of aPERPETUaCONFUZa and aEndlessaDisputeza in METASTATE. Expressly aForGOHa, aWORDZa is aREMEDYaMALADYa for confuzion, illuzion, dilluzion, misnomer, mosconception and resulting aSOCIOaDISSaTOXICa.
+> The formal NAME of this language is aWORDZa. 
+
+These rules specify a remarkable language_supplement, that adds extra meaning with individual letters, and introduce clever language_mechanismz for concept articulation, evaluation, and expression. At the same time, aWORDZa applies AI remedy, for fragile_english. Where UNSEEN language_breakdowns of AMBIGUITY, MISNOMER, CLICHE, conjugation_malformation, fuzzy_words, disceptionz, and ACRONYMS - contribute to logic_fragilities and METASTATE like aBLOXaMENTZa of AMBIGUOZITY - called fragile_english. Both types of language supplement or detriment, metriculate through society as UNSEEN_aerosol of aDISSa, and results in concepts of aPERPETUaCONFUZa and aEndlessaDisputeza in METASTATE. Expressly aForGOHa, aWORDZa is aREMEDYaMALADYa for confuzion, illuzion, dilluzion, misnomer, misconception and the resulting aSOCIOaDISSaTOXICa.
 
 2. GOALS_of_aWORDZa: The actual_remarkable_acts_of_words, for all_human_mind since ancient times, is to gradually tranzform actual_confuzion of strange_nature - into a slow articulation of words into WORDZ that best_reflect_actual_reality.
 
