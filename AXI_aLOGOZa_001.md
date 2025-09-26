@@ -14,17 +14,13 @@ VIEWZ or aVIEWZa: remarkable views of humans or AI, even of animals and dinosaur
 
 ____
 
-### ATOMIC_TOKENZ
-
-ATOMIC_TOKENZ: remarkable singular entities that allow for COMBINability of many different WORDZ. Often include UPPERCASE EMPHASIS of the ATOMIC aspect, while other combined word pieces, can be lowercased or CamelCased. But the CORE ATOMIC_TOKENZ should be UPPERCASE when combined to form composite WORDZ.
-
 ACTUEALITY or ACTUeality or actueality or actual_reality: means actual reality, as a replacement for “truth” 
 
 AXI: actual_extra_intellect, also aXTRaTELLECTa. An AI system, workflow, practice, and methodology, built on principles, for generating extra, remarkable wordz, conceptz, viewz, and possible intelligence.
 
 aXTRa: actual_actz_of_extra. ATOMIC_TOKEN enabling a vast set of aXTRabilities, like: aXTRaTellecta, aXTRaMENTZa, aXTRaTXTa, aXTRaVIEWZa, aXTRaFOCOa and many more.
 
-aXTRaTELLECTa: actual_actz_of_extra_intellect. Specifically of: FOCUS or aFOCOa, then THREE COREabilities observable as unavoidable  QOM or Quality_of_Mind, specifically aQOMaClaria: SENSEFULLNESS or aSENSEa, THOUGHTFULNESS or aMENTZa, and HEARTFULNESS as aEMOTEZa. Additionally, there are SUBabilities like: aCURIOa, aQUERIOa, aSEEKYa, aDIFINITZa, like aEXACTZa, aSPARKZa, aENa, aXPLORZa, aXTENDZa, and many more.
+aXTRaTELLECTa: actual_actz_of_extra_intellect. Specifically of: FOCUS or aFOCOa, then THREE COREabilities observable as unavoidable  QOM or Quality_of_Mind, specifically aQOMaClaria: SENSEFULLNESS or aSENSEa, THOUGHTFULNESS or aMENTZa, and HEARTFULNESS as aEMOTEZa. Additionally, there are SUBabilities like: aCURIOa, aQUERIOa, aSEEKYa, aEXACTZa, aSPARKZa, aENa, aXPLORZa, aXPERZa, aXTENDZa, and many more.
 
 best_reflect_actual_reality or best_reflects_actueality or aBESTaREFLECTZeality: is a profound concept allowing for exactification of concepts to be measured, on a basis of reflective of actual_reality or consistently DISREFLECTIVE  of actual reality, representing aDISSaeality - becauze all such actz are DISCOURAGING. AXI and aXTRaTELLECTa are designed to be max reflective concepts of ACTUeality. This concept cannot be separated from the "BEST" prefix, because of aLAWZaINCOMPLETEZa which states that all reflections are partly incomplete - as all photons never enter one eye. So there is never a final static definitive assurance of any concept, ever, but alwayz a slightly more PRISTINE_TXT - to get forevermore closer to ACTUeality.
 
