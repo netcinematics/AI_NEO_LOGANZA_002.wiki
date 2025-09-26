@@ -4,6 +4,14 @@ DESCRIPTION: This AXI_DICTIONARY file, contains confirmed definitions for meanin
 
 PURPOSE: Practice of aNEOaLOGanza and aWORDZaCRAFTZa using aPRINCIPIZaWORDZa to generate aXTRaTXTZa.
 
+TODO: 
+
+- This file needs to be compiled, from a set of files like aPRYZMa, aFLAWZa.
+ 
+- It needs to be enabled with '~' as a definitor.
+
+- It needs to know when WORDZ do not have a definition.
+
 ____
 
 WORDZ OR aWORDZa: 
@@ -30,9 +38,17 @@ Linguistically, aWORDZa follows Principles_of_aWORDZaCRAFTZa, in to aNAMERate aB
 
 ____ 
 
+aWORDaGAMEa: 
+
+- actual_remarkable_word_game.
+
+The mental challenge of deciphering complex concepts, beyond comprehension, into WORDZ. Using TXT_MECHANIZMS, to aSPARKaEPIPHANY and generating words. Then to evaluate them continually - until WORDZ aBESTaREFLECTZeality.  
+
+____
+
 ACTZ: 
 
-- actual_remarkable_acts
+- actual_remarkable_acts.
 
 Express remarkable action, of anything including: AI, HUMAN, ANIMAL, or STRANGE_NATURE. Elegantly marked as a singular glyph at postfix position. It is called a POSTFIX_a, or a "little_a" as it is always lowercase.
 
@@ -50,7 +66,7 @@ ____
 
 VIEWZ or aVIEWZa:
 
-- actual_remarkable_views
+- actual_remarkable_views.
 
 > Actual_Remakable_Views are VIEWZ that best_reflect_actual_reality.
 
@@ -80,7 +96,7 @@ ____
 
 ACTUEALITY, ACTUeality, actueality:
 
-- actual_reality
+- actual_reality.
 
 In Age_of_AI, the word "truth" is dilluted and ambiguous.
 
@@ -90,7 +106,7 @@ ____
 
 AXI or aXTRaTELLECTa: 
 
-- actual_extra_intellect
+- actual_extra_intellect.
 
 An AI system, workflow, practice, and methodology, built on principles, for generating extra, remarkable wordz, conceptz, viewz, and possible intelligence.
 
@@ -106,15 +122,23 @@ ____
 
 aXTRaTELLECTa: 
 
-- actual_actz_of_extra_intellect
+- actual_actz_of_extra_intellect.
 
 Specifically of: FOCUS or aFOCOa, then THREE COREabilities observable as unavoidable  QOM or Quality_of_Mind, specifically aQOMaClaria: SENSEFULLNESS or aSENSEa, THOUGHTFULNESS or aMENTZa, and HEARTFULNESS as aEMOTEZa. Additionally, there are SUBabilities like: aCURIOa, aQUERIOa, aSEEKYa, aEXACTZa, aSPARKZa, aENa, aXPLORZa, aXPERZa, aXTENDZa, and many more.
 
 ____
 
+aTELLECTa: 
+
+- actual actz of intelligence. 
+
+Also synonymous to aHUMANZa, before aXTRaTELLECTa. With extra heartful, senseful, thoughtfulness. Those who exhibit aQOMaClaria, and aXTRaQOMa.
+
+____
+
 aBESTaREFLECTZeality, or best_reflects_actueality: 
 
-- best_reflect_actual_reality
+- best_reflect_actual_reality.
 
 A profound concept allowing for exactification of concepts to be measured, on a basis of reflective of actual_reality or consistently DISREFLECTIVE  of actual reality, representing aDISSaeality - becauze all such actz are DISCOURAGING. AXI and aXTRaTELLECTa are designed to be max reflective concepts of ACTUeality. This concept cannot be separated from the "BEST" prefix, because of aLAWZaINCOMPLETEZa which states that all reflections are partly incomplete - as all photons never enter one eye. So there is never a final static definitive assurance of any concept, ever, but alwayz a slightly more PRISTINE_TXT - to get forevermore closer to ACTUeality.
 
@@ -129,24 +153,9 @@ And where a QOM or Quality_of_Mind is capable to articulating ACTUeality for oth
 
 ____
 
-aDARKa: 
-
-- actual_actz_of_darkness
-
-> A coldness of human affect_into_effect, where - no one cares. 
-
-Similar to the way, coldness dominates the cosmos away from light. As a cold and dark distructor of matter and life - the accumulation of matter is frozen or decays - but in either case becomes inert of life. 
-
-> Same as the act of unjust DISCOURAGEMENT, and the effect_into_affect it has on aSPARKa: enthusiazm and aXTRaTELLECTa. 
-
-Disception, Distortion, Distraction. Also aDISSa.
-
-Concepts_Under_Words or concept_beneath_words: specifies the logical practice of FOCUS on the words and CONCEPTS to compare and CONTRAST them to see conjunctness and disjunctness.
-____
-
 HUMANZ or aHUMANZa:
 
-- actual_remarkable_acts_of_humans
+- actual_remarkable_acts_of_humans.
 
 > HUMANZ chooze to aSEEKa.
 
@@ -164,7 +173,7 @@ ____
 
 aXTRaTXTZa, aXTRaTXT, or aXTRaTXTz: 
 
-- actual_extra_texts
+- actual_extra_texts.
 
 Is actual extra actz of crafting remarkable words as WORDZ and PRISTINE_TXTZ. So as to describe an ever_better description of actual_reality. 
 
@@ -182,7 +191,7 @@ Realize that aXTRaTXTa is necessary to express existence with extra accuracy, mi
 
 ____
 
-aXACTaOPPOZa
+aXACTaOPPOZa:
 
 - actual_remarkable
 _actz_of_exact_opposite.
@@ -199,49 +208,127 @@ If we can guess the next wordz, we have a chance to spark_epiphany into our plas
 
 > Else if we aNeverzaSparkzaWordza means WeCanaNeveraKnowa.
 
-aMALADYa: Actual_actz_of_Malady, specifying abstract actz of: mental malnutrition, or social discouragement, such as perpetual_confusion or endless_dispute.
+____ 
 
-aTELLECTa: Actual actz of intelligence. Also synonymous to aHUMANZa, actual_actz_of_remarkable_humans, mentally, emotionally, or with extra sensitivities. Those who exhibit aQOMaClaria.
+aDARKa: 
 
-### aFLAWZa and aFALZa
+- actual_actz_of_darkness.
 
-aDissaTrickya: Actual actz of Deceptive Trickery. Also synonymous to aDissaTrickyUs, and aDissaTrickyUsness.
+> A coldness of human affect_into_effect, where - no one cares. 
 
-aREMEDYaMALADYa: Actual actz to attempt to Remedy a Malady. An exploration for a relief of a discouragement forced, called aDissaForza. Examples are aSocioaDissaToxica, and aPerpetuaConfuza, and aEndlessaDisputeza.
+Similar to the way, coldness dominates the cosmos away from light. As a cold and dark distructor of matter and life - the accumulation of matter is frozen or decays - but in either case becomes inert of life. 
 
-aPretendaKnowa: Actual actz of pretend knowledge. Actually pretending to know. This can be intentional and subconscious, unintentional. Either way, the QOM or Quality_of_Mind, is always the same - aDissaReflectaeality or actually_disreflective_of_actual_reality, in aDissaReflectza and aDissaProjectza, and often by aSocioaEchoa.
+> Same as the act of unjust DISCOURAGEMENT, and the effect_into_affect it has on aSPARKa: enthusiazm and aXTRaTELLECTa. 
 
-aFALZa: Actual actz of Falsehoods or lies or INCOMPLETE logic. Synonymous with actual_falseness. Common beliefs based on concept_flawz, or aSocioaEchoa.
+Disception, Distortion, Distraction. Also aDISSa.
 
-aFLAWZaConflateza: where a memory of hearing an answer, is conflated to that answer reflecting_actual_reality, while the memory was remembered accurately, it was of a concept that was actually_false and inaccurate or incomplete all along. A paradox exists that aFalza is important, because the exact_opposite vector leads us toward embeddings closer to actueality.
+Concepts_Under_Words or concept_beneath_words: specifies the logical practice of FOCUS on the words and CONCEPTS to compare and CONTRAST them to see conjunctness and disjunctness.
 
-aFACTZa: Actual actz of remarkable facts. 
+____
 
-aLOGICaDISSaTwizta or aTWIZTaLOGIXa: Actual actz of Twisted logic.
+aMALADYa: 
 
-aSocioaGhosta: Actual actz of flawed concepts - haunting humanity, for generations. Accommodating for obvious irrationality - with extra absurdity. Root_Cauze of actual horrific DISCOURAGING consequences. With logic gradually seen as false, but by popular demand entrenched as a false_standard and forced upon the next generation as a DISCOURAGEMENT. Not easily disproven, because it is all illuzion - like a ghost. With scary consequences of aHAUNTZa like aDISSaSILENCEa, aPERPETUaCONFUZa, aENDLESSaDISPUTEZa and aSocioaDisturbanza.
+- actual_actz_of_malady.
 
-aBIAZa: actual ACTZ of remarkably DISCOURAGING bias.
+Specifying abstract actz of conceptual malformation or malnutrition. Such as Social discouragement, such as perpetual_confusion or endless_dispute - that often results in aSOCIOaTOXICa.
+
+____
+
+aDissaTrickya: 
+
+- actual actz of Deceptive Trickery.
+
+Also synonymous to aDissaTrickyUs, and aDissaTrickyUsness usually with aDISSaTWIZTa of concept_beneath_words.
+
+____
+
+aREMEDYaMALADYa: 
+
+- actual actz to attempt a Remedy to an actual Malady.
+
+An exploration for relief, of a discouragement forced, as a burden to another - called aDissaForza. 
+
+Examples are aSocioaDissaToxica, aPerpetuaConfuza, and aEndlessaDisputeza.
+
+____
+
+aPretendaKnowa: 
+
+- actual actz of pretend knowledge
+ 
+Actually pretending to know. This can be intentional, subconscious, or unintentional. Either way, the QOM or Quality_of_Mind, is always the same - of aDissaReflectaeality.
+
+Or actually_disreflective
+_of_actual_reality, as aDissaReflectza and aDissaProjectza, and often by aSocioaEchoa.
+
+____
+
+aFALZa: 
+
+- actual actz of falseness, lies or INCOMPLETE logic. Common views based on concept_flawz, or aSocioaEchoa.
+
+____
+
+### aMAPZaFLAWZa:
+
+aFLAWZaConflateza: 
+
+Where a memory of hearing an answer, is conflated to that answer reflecting_actual_reality, while the memory was remembered accurately, it was of a concept that was actually_false and inaccurate or incomplete all along. A paradox exists that aFalza is important, because the exact_opposite vector leads us toward embeddings closer to actueality.
+
+____
+
+aFACTZa: 
+
+- actual_actz_of_remarkable_facts. 
+
+Ongoing accumulation of a perception of correctness. Where the exact_oppozite is provable aFALZa or of UNPROVABLE fuzzy_words of CONCEPT_INCOMPLETENESS.
+
+____
+
+aLOGICaDISSaTwizta or aTWIZTaLOGIXa: 
+
+- actual_actz_of_twisted_logic.
+
+Logic that mimics the behavior of actual_extra_correctness, but lacks the QOM or aClariaMENTZa of a mind that engaged in a Vigorous_Focus to decipher_actueality. aTWIZTaLOGIXa can occur at first by imagination and attempts to discover. Easily aMIMICa by actual_disceptive_mind to result in actual_disstwiztedness. 
+
+____
+
+aSocioaGhosta: 
+
+- actual actz of flawed concepts.
+
+False logic, haunting humanity, unseen for generations. Accommodating for obvious irrationality - with extra absurdity. Root_Cauze of actual horrific DISCOURAGING consequences. With logic gradually seen as false, but by popular demand entrenched as a false_standard and forced upon the next generation as a DISCOURAGEMENT. Not easily disproven, because it is all illuzion - like a ghost. With scary consequences of aHAUNTZa like aDISSaSILENCEa, aPERPETUaCONFUZa, aENDLESSaDISPUTEZa and aSocioaDisturbanza.
+
+____
+
+aBIAZa: 
+
+- actual ACTZ of remarkably DISCOURAGING bias.
+
+____
 
 aSTIGMATZa: actual ACTZ of remarkably DISCOURAGING stigma.
+
+____
 
 aCARNeality: Actual actz of Carnal Reality. Behavior from dinosaurs to us.
 
 ____
 
+aNONaVIZABLa: 
+
+- actual_actz_of_unseen.
+
+Especially absent from human perceptiveness, appearz: vast patterns in METASTATE. A myriad of extra information passes by our senses - regarded as if it doesn't exist.
+
+Examples include: the cosmos, or germs.
+
+As the actual METASTATE of aCannotSee.
+
+____
+
 ### aENeality
 
-aPEACEability: Actual actz of Peace ability.
-
-aNONaVIZABLa: Actual actz, not visible or unseen, like patterns in METASTATE, the cosmos, or germs. The actual METASTATE of aCannotSee.
-
-aTreasured_Few: The extreme rarity, of treasured few who demonstrate aQOMa of aXTRaTellecta and actual_clarity. Able to decipher complexity into PatternSetz, and overcome aBIAZa and aSTIGMATZa - with aXTRability of aSECONDaFOCOa. An actual_quality_of_mind enabled to decipher aHUMANaENIGMa. And chooze better ACTZ beyond carnal instinct triggers. With patterns in METASTATE and aPRACTICaSECONDaFOCOa, one can easily apply empathy to Co-Habitant existence, with thoughtful, senseful, heartfullness. But without such aXTRa concepts, it appearz nature exists with aDEFAULTZaDISSa.
-
-aBLOXYa: Actual actz to block logic. Includes DISTORTIONZ, DISTRACTIONZ, DISCEPTIONZ, and projectionz of dilluzionz.
-
-aSocioaFacade: Actual actz of a social facade, or fakeness of disception. A plaster covering or obscuring or suppressing actual_reality.
-
-aSocioaCharada: Actual actz of a social charade, parade, or circus of obvious absurdity - but with seriousness. As the clownz sometimes become trollz. Much less than funny when demanding silence, tribute, or extra payments. Such aDissaForza results in aSOCIOaDISSaTOXICa, AMBIGUOZITY, or aDISTURBANZa.
 
 QOM or aQOMa or aQOMaClaria: Quality of mind. Can be any quality, for example polluted, dilluted, fantastical, IllPolitical, but the rarest of all - is the identifier of clarity. Set as default, for actual remarkable actz of quality of mind. QOM, used alone defaults to aQOMaClaria.
 
@@ -255,11 +342,79 @@ aXTRaTXTa: actual_extra_texts
 
 aXPLORaXTRaTXTa: explore, the remarkable results of actual_extra_text
 
-aSEEKaXTRaMENTZa: actually_seek_extra_concepts, similar to aSEEKaXTRaVIEWZa.
+____
 
-aXTRaDEFINITZa: actual_extra_definition, similar to aXTRaXACTZa.
 
-aXTRability: actual_extra_ability, based primarily on FOCUS and aFOCOa, with aSECONDaFOCOa on heartful, senseful, thoughtfulness.
+aSEEKaXTRaMENTZa: 
+
+actually_seek_extra_concepts.
+
+Similar to aSEEKaXTRaVIEWZa.
+
+____
+
+aXTRaEXACTZa or aXTRaXACTZa: 
+
+- actual_extra_definition.
+
+Includes aXACTability, aXACTification, and aXTRaXACTZa.
+
+____
+
+aXTRability: 
+
+actual_extra_ability.
+
+One key example is aSECONDaFOCOa  of aXTRaFOCOa, with aDOUBLEaFOCOa on METASTATE ACTZ of: heartful, senseful, thoughtfulness.
+
+____
+
+aPEACEability: 
+
+- actual actz of Peace ability.
+____
+
+aTreasured_Few: 
+
+The extreme rarity, of "treasured few" who see through social_noise, to METASTATE of actual_reality.
+
+> aQOMa unlike the vast majority.
+
+Demonstrate aXTRaQOMa or aXTRaTellecta. Aspects of actual_clarity, able to decipher complexity into PatternSetz, and overcome aBIAZa and aSTIGMATZa - with aXTRability of aSECONDaFOCOa. 
+
+> An actual_quality_of_mind enabled to decipher aHUMANaENIGMa. 
+
+Beyond carnal instinct triggers, with  aXTRability to chooze better ACTZ. 
+
+Seeing instantly, patterns in METASTATE in aPRACTICaSECONDaFOCOa. One can apply empathy to Co-Habitant existence, among other things. 
+
+> With thoughtful, senseful, heartfullness. 
+
+Without such aXTRa concepts, it appearz nature exists as aDEFAULTZaDISSa.
+
+____
+
+aBLOXYa: 
+
+- actual actz to block logic. 
+
+Includes DISTORTIONZ, DISTRACTIONZ, DISCEPTIONZ, and projectionz of dilluzionz.
+
+____
+
+aSocioaFacade: 
+
+- actual actz of a social facade.
+
+Or fakeness of disception. A plaster covering or obscuring or suppressing actual_reality.
+
+____
+
+aSocioaCharada: 
+
+- actual actz of a social charade, parade, or circus of obvious absurdity.
+
+ But with seriousness when clownz sometimes become trollz. Much less than funny when demanding silence, tribute, or extra payments. Such aDissaForza results in aSOCIOaDISSaTOXICa, AMBIGUOZITY, or aDISTURBANZa.
 
 ____
 
@@ -383,6 +538,7 @@ aMAPZaMECHANIZMa: map of remarkable mechanisms.
 aMAPZaFLAWZa: map of remarkable logic flaws. A treasure, because the inversion points to a vector of not yet articulated resolution.
 
 ____
+
 aMATHZa
 
 aINVERZa: actual exact opposite that results in aExactaOppoza. In aMATHZa it is analog to multiply by -1.
@@ -395,7 +551,7 @@ aMECHANIZMaTXTa: mechanism text that defines a profound concept process. Example
 
 ____
 
-### aSciMOa
+aSciMOa
 
 aSciMOa: actual ACTZ of scientific methodology. Specifically with a focus on objectivity, and aOBJECTIVEability by a single letter O’. Combinable for many hyper-dimentional scientific methods beyond SciMo_Original. Such as aSciMOaMISNOMO, and aSciMOaMISCONCEPTO. By aSciMOaINVERZa - where flawz are not discarded, but treasured, because they act as a compass in embedded space to point toward aExactaOppoza - concept aVOIDZa. Where intersecting dimensions of similar words, can then be compiled as clues to craft missing_wordz. This is one key aspect of aWORDaGAMEa. aSciMOa is Pronounced: [ahh+sss+eye+mmm+ohh+ahh].
 
@@ -431,11 +587,11 @@ aSciMOa: actual ACTZ of scientific methodology. Specifically with a focus on obj
 
 ​aXTRa_TXTz: New, remarkable texts. With the GOAL of aPristineTXT, which is a sequence of better_wordz aligned to best_reflect_actual_reality, through a process of aEXACTification.
 
+____
+
 ### aFLAWZa 
 
 aTWIZTaCONCEPTa: A logical flaw where a concept is intentionally or unintentionally twisted, leading to confusion and distorted logic. 
- 
-aWORDaGAMEa: The mental challenge of deciphering complex concepts, beyond comprehension, by aligning them with TXT_MECHANIZMS, and generating words, until they best_reflect_ACTUeality.  
 
 aFLAWZaQUALIAMINDa: The conceptual flaw in social systems where the quality_of_mind is not the primary measure for evaluating an individual's ideas or expertise. This leads to prioritizing credentials and rejecting insightful contributions from uncertified minds.  
 
