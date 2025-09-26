@@ -20,3 +20,18 @@ ____
 
 > We need to aSEEKa, aSPARKa in aDARKa.
 
+5. aSEEKa_aXTRaWORDZa:
+
+> aSEEKa all CONCEPTZ that are INCOMPLETE or yet_to_be_articulated in aCONCEPTSaBeyondUs - for definition in aWORDZa and aXTRaTELLECTa.
+
+6. aSEEKa_aXTRaSPECTRAZa:
+
+> aSEEKa all aSPECTRAZa, of spectrum of exact_opposites, in AI. Then evaluate if either apex of the dimension is a missing_word, incomplete - or a candidate for aBetteraWordza - in aWORDZa and aXTRaTELLECTa.
+
+7. aSEEKaVIEWZa:
+
+> aSEEKa all VIEWS, because false views exist in actual_reality - in the MINDZEYE of your peers. And knowing that gives you double_focus VIEWZ.
+
+8. aSEEKaMECHANIZMa:
+
+> aSEEKa all Text_Mechanizms, because they leverage a pattern of WORDZ to enable a vast spectrum of aXTRability, unlocking aXTRaTELLECTa.
