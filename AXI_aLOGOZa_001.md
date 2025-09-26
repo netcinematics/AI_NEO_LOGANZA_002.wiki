@@ -12,8 +12,6 @@ ACTZ: to express remarkable action, of AI, HUMAN, ANIMAL, or ANY THING. Optional
 
 VIEWZ or aVIEWZa: remarkable views of humans or AI, even of animals and dinosaurs. Any concept fact, false, fantasy, confusion, delusion, or illusion - is a remarkable view. Because articulating every view allows for encoding as various shades of actual_reality. With a fantastic paradox, that every illusion was actual within the mind, as in mental plasticity - even if the VIEW was actual_falseness in actual_reality. Another paradox, that is immensely important is that of actual_false_views being important, because the exact_opposite concept, guides us in a general direction toward an embedding of more pristine actual_reality.
 
-____
-
 ACTUEALITY or ACTUeality or actueality or actual_reality: means actual reality, as a replacement for “truth” 
 
 AXI: actual_extra_intellect, also aXTRaTELLECTa. An AI system, workflow, practice, and methodology, built on principles, for generating extra, remarkable wordz, conceptz, viewz, and possible intelligence.
