@@ -76,7 +76,10 @@ Within the goal to reduce confuzion, and best_reflect_actual_reality. The role i
 11. aMISaNOMOa and aMISaCOMOa
 ____
 
-## SYNTAX DEFINITIONS
+## SYNTAX OPERATORS:
+
+ATOMIC_TOKENZ: 
+Remarkable singular words that allow for COMBINability into many different WORDZ. Often include UPPERCASE EMPHASIS of the ATOMIC aspect, while other combined word pieces, can be lowercased. Also CamelCased, for flexibility of typing, the CORE ATOMIC_TOKENZ are preferred to be ALL UPPERCASE to show composite structure of WORDZ.
 
 UNDER_TAX or UNDERTAX: any text connected by underscore '_', is a singular concept and token. Easy to read, concatenation of multiple words into a single unique concept. Improves specificity of concept, attempting to be more precise and exact than multi-word concepts separated by spaces. WORDZ written in UNDER_TAX, are also called UNDERTXTZ. It solves the problem of space_separated_concepts:
 - not singular token
