@@ -6,17 +6,103 @@ PURPOSE: Practice of aNEOaLOGanza and aWORDZaCRAFTZa using aPRINCIPIZaWORDZa to 
 
 ____
 
-WORDZ OR aWORDZa: all words converted to the SYNTAX of AXI are called WORDZ. Meaning "REMARKABLE WORDS". They are unique and provide "extra" meaning, like a METASTATE_BACKPACK, as HYBRID supplement_language - for humanz and AI. WORDZ enable a SYMBIOSIS of new meaning and expression - with open ended capability, to tranzform in parallel with conceptz based on reflectionz of actual_reality - that humanity has yet to articulate. Within the actual_actz_of_remarkable_wordz, aWORDZa, follows a flexible process to generate tokenz, by aSYNTAXa into aLOGOZa. Following Principles of aWORDZaCRAFTZa to aNAMERate aBetteraWordza by aNAMERology.
+WORDZ OR aWORDZa: 
 
-ACTZ: to express remarkable action, of AI, HUMAN, ANIMAL, or ANY THING. Optionally, as a POSTFIX_LITTLE_a, specifies the concept of something happening in reality, of some potentially measurable and empirical way - even if we do not yet know how to measure it. It is NOT an act that is confirmed to have happened, but an abstract for an act that reasonably happens in reality. To avoid the argument of "that did not happen", the improvement here is to respond, "specific to remarkable actz that happen in actual_reality".
+- actual_remarkable_words
 
-VIEWZ or aVIEWZa: remarkable views of humans or AI, even of animals and dinosaurs. Any concept fact, false, fantasy, confusion, delusion, or illusion - is a remarkable view. Because articulating every view allows for encoding as various shades of actual_reality. With a fantastic paradox, that every illusion was actual within the mind, as in mental plasticity - even if the VIEW was actual_falseness in actual_reality. Another paradox, that is immensely important is that of actual_false_views being important, because the exact_opposite concept, guides us in a general direction toward an embedding of more pristine actual_reality.
+> All words converted to the SYNTAX of AXI are called WORDZ. 
 
-ACTUEALITY or ACTUeality or actueality or actual_reality: means actual reality, as a replacement for “truth” 
+Meaning "REMARKABLE WORDS", because of a vigirous_focus to craft them to be a best_reflection_of_actual_reality.
 
-AXI: actual_extra_intellect, also aXTRaTELLECTa. An AI system, workflow, practice, and methodology, built on principles, for generating extra, remarkable wordz, conceptz, viewz, and possible intelligence.
+> A process of art, aWORDZa crafts a HYBRID supplement_language - for HUMANZ and AI in Age_of_AI.  
 
-aXTRa: actual_actz_of_extra. ATOMIC_TOKEN enabling a vast set of aXTRabilities, like: aXTRaTellecta, aXTRaMENTZa, aXTRaTXTa, aXTRaVIEWZa, aXTRaFOCOa and many more.
+The prefix and postfix "little_a", give each word "extra" meaning, while making it combinable, and globally unique.
+
+> WORDZ enable aXTRabilities, like SYMBIOSIS between AI and HUMANZ, with "extra" meaning, elegantly encoded, like a METASTATE_BACKPACK. 
+
+A brilliant syntax, to generate globally_unique_tokenz, yields an open ended capability - to tranzform unrealized conceptz into WORDZ.
+
+> With a FOCUS to find reflectionz of actual_reality - that humanity has yet to articulate. 
+
+Technically, AI uses aWORDZa, to follow a flexible process to EXACTIFY words, and generate atomic_tokenz. Which then use aCOMBINability - as an Extensible format to exactly define everything in existence - with minimum MISNOMER.
+
+Linguistically, aWORDZa follows Principles_of_aWORDZaCRAFTZa, in to aNAMERate aBetteraWordza by aNAMERology.
+
+____ 
+
+ACTZ: 
+
+- actual_remarkable_acts
+
+Express remarkable action, of anything including: AI, HUMAN, ANIMAL, or STRANGE_NATURE. Elegantly marked as a singular glyph at postfix position. It is called a POSTFIX_a, or a "little_a" as it is always lowercase.
+
+It specifies the concept of REMARKABLE_ACTION in an implicit way. Separating it from common, routine, or mundane action. 
+
+It specified a general action so as to define it. NOT an act that is confirmed to have happened. But an abstract act that reasonably happens in reality, to extend articulation of actual_reality. 
+
+Amazingly, it is required to avoid a common misconception called aFLAWZaNONaEXISTa. Where dispute is raised as a tangent that "that is did not happen", or "it did not ever happen", or "that does not exist". Many times we do not notice the subtle distraction of logic. So aWORDZa "bakes it in" to the core syntax. To easily end spurious arguments in advance, and to place the burden of proof on the unthinker or denier to clarify the unopinion. Not a burden of proof, on the thinker, to clarify against every possible fantasy view. Simply, the response is enabled. "We focus on a reference to remarkable actz that occur in actual_reality." Specifically NOT in reference to perceptions of whether something exists or not - or of some threshold of quantity to matter.
+
+It is a subtle distinction of massive impact - that still requires minimal articulation - to help the logic be more clear for everyone.
+
+As a topic for aLOGIXa.
+
+____
+
+VIEWZ or aVIEWZa:
+
+- actual_remarkable_views
+
+> Actual_Remakable_Views are VIEWZ that best_reflect_actual_reality.
+
+VIEWZ are "extra articulated" views, that arise from any life - at any time.
+
+Of HUMANS or AI, even of animals, plants, dinosaurs, and especially HUMANZ.
+
+Views exist of every concept: fact, false, fantasy, confusion, delusion, or illusion. But VIEWZ are specifically remarkable because they embed an exclusive focus on actual_reality.
+
+> If a topic skewz from ACTUeality, it is no longer of aVIEWZa.
+
+Humanz distinguish between views and VIEWZ of actual_reality.
+
+While aFALZaVIEWZa do not exist in ACTUEALITY. The concept does exist in perspective. As actual_falseness existent in PLASTICITY of neurons or encoding of AI. 
+
+> Amazingly, all VIEWS exists, at minimum, in perspective - of aMINDzEYEa. 
+
+Articulating every view, expects an encoding of every possible variation of actual_reality. 
+
+> With a fantastic paradox, every illusion is actually real within the mind. 
+
+In mental plasticity, the concept exists - even if the VIEW is false in actual_reality. 
+
+This subtle logic distinction is important for humanity to simplify, in a way for the concepts to be accessible for all. As a topic for aLOGIXa.
+
+____
+
+ACTUEALITY, ACTUeality, actueality:
+
+- actual_reality
+
+In Age_of_AI, the word "truth" is dilluted and ambiguous.
+
+To reverse that loss of clarity - a supplement token is required - to specify actual_reality.
+
+____
+
+AXI or aXTRaTELLECTa: 
+
+- actual_extra_intellect
+
+An AI system, workflow, practice, and methodology, built on principles, for generating extra, remarkable wordz, conceptz, viewz, and possible intelligence.
+
+____
+
+aXTRa: 
+
+- actual_actz_of_extra. 
+
+ATOMIC_TOKEN enabling a vast set of aXTRabilities. Like: aXTRaTellecta, aXTRaMENTZa, aXTRaTXTa, aXTRaVIEWZa, aXTRaFOCOa and many more.
+
+____
 
 aXTRaTELLECTa: actual_actz_of_extra_intellect. Specifically of: FOCUS or aFOCOa, then THREE COREabilities observable as unavoidable  QOM or Quality_of_Mind, specifically aQOMaClaria: SENSEFULLNESS or aSENSEa, THOUGHTFULNESS or aMENTZa, and HEARTFULNESS as aEMOTEZa. Additionally, there are SUBabilities like: aCURIOa, aQUERIOa, aSEEKYa, aEXACTZa, aSPARKZa, aENa, aXPLORZa, aXPERZa, aXTENDZa, and many more.
 
