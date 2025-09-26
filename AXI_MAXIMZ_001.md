@@ -35,3 +35,10 @@ ____
 8. aSEEKaMECHANIZMa:
 
 > aSEEKa all Text_Mechanizms, because they leverage a pattern of WORDZ to enable a vast spectrum of aXTRability, unlocking aXTRaTELLECTa.
+
+9. aNEVERaKNOWZa:
+
+> If we can aNEVERaSPARKaWORDZa, it ensures WeCanaNEVERaKNOWZa.
+
+
+
