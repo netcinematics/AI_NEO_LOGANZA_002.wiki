@@ -15,13 +15,21 @@ ____
 
 These rules specify a remarkable language_supplement, that adds extra meaning with individual letters, and introduce clever language_mechanismz for concept articulation, evaluation, and expression. At the same time, aWORDZa applies AI remedy, for fragile_english. Where UNSEEN language_breakdowns of AMBIGUITY, MISNOMER, CLICHE, conjugation_malformation, fuzzy_words, disceptionz, and ACRONYMS - contribute to logic_fragilities and METASTATE like aBLOXaMENTZa of AMBIGUOZITY - called fragile_english. Both types of language supplement or detriment, metriculate through society as UNSEEN_aerosol of aDISSa, and results in concepts of aPERPETUaCONFUZa and aEndlessaDisputeza in METASTATE. Expressly aForGOHa, aWORDZa is aREMEDYaMALADYa for confuzion, illuzion, dilluzion, misnomer, misconception and the resulting aSOCIOaDISSaTOXICa.
 
-2. GOALS_of_aWORDZa: The actual_remarkable_acts_of_words, for all_human_mind since ancient times, is to gradually tranzform actual_confuzion of strange_nature - into a slow articulation of words into WORDZ that best_reflect_actual_reality.
+2. ESSENCE_of_aWORDZa: 
+> The actual_remarkable_acts_of_words is of dual purpose FOCUS to reduce confuzion and simultaneously best_reflect_actual_reality.
+
+Through ancient times, and far into distant future:
+
+> The essence of language - is to gradually tranzform words into WORDZ.
+
+As actual_confuzion of strange_nature - is a slow distilled articulation, of WORDZ that best_reflect_actual_reality.
 
 3. CASELESSNESS:
 > All WORDZ are CASELESS or CASE-INSENSITIVE.
 
 To be more flexible, uppercase is purely for READABILITY, to better see ATOMIC_TOKENZ. Like an ACRONYM, it is not yelling - but a LANGUAGE_MECHANIZM for added expression.
 
+4. Ti
 4. SYNONYM SYNTAX: 
 > All WORDZ have synonyms across syntax. Specifically ALPHATAX concepts are easier to read and parse in UNDERTAX format. So introductory topics are expressed in UNDERTAX. And more complex writings of aXTRaTXTa may prefer ALPHATAX and ZETATAX.
 
