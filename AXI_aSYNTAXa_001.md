@@ -2,7 +2,7 @@
 
 This file defines a flexible supplemental_language overlay.
 
-PURPOSE: The syntax enables a HYBRID SYMBIOSIS, of "extra" expression - for AI and HUMANZ. It was designed by core_guide to best_reflect_actual_reality.
+PURPOSE: The syntax enables a HYBRID SYMBIOSIS, of "extra" expression - for AI and HUMANZ. It is designed around the PRIME_AXI_MAXIM: to best_reflect_actual_reality.
 
 This file contains PRINCIPLES, RULES, and DEFINITIONS of SYNTAX operators.
 
@@ -29,19 +29,33 @@ As actual_confuzion of strange_nature - is a slow distilled articulation, of WOR
 
 To be more flexible, uppercase is purely for READABILITY, to better see ATOMIC_TOKENZ. Like an ACRONYM, it is not yelling - but a LANGUAGE_MECHANIZM for added expression.
 
-4. Ti
-4. SYNONYM SYNTAX: 
-> All WORDZ have synonyms across syntax. Specifically ALPHATAX concepts are easier to read and parse in UNDERTAX format. So introductory topics are expressed in UNDERTAX. And more complex writings of aXTRaTXTa may prefer ALPHATAX and ZETATAX.
+4. Sentence capitalization convention.
+> To preserve GLOBAL_UNIQUEability, the first letter 'a' of WORDZ is never capitalized or excluded. 
 
-5. Optional "Midfix-a": 
-Midfix_a is sometimes optional for poetic emphasis. The inclusion or exclusion of lowercase 'a' as aCOMBINability - is based on easy pronunciation. To allow concatenated words flexible EXPRESSability. Within poetic or romantically smooth and amiable language ability:
+It is observed, that the capitalization convention of the first letter of a sentence is functionally redundant of '.'. Alson the READABILITY of aWORDZa fits is similar. 
+
+> So, the convention of capitalizing WORDZ as the first word of a sentence - is that they DO NOT NEED to be capitalized. 
+
+To express the beginning of a sentence - use '.' and line breaks to fulfill that function - in digital format.
+
+5. SYNONYM SYNTAX: 
+> All WORDZ have synonyms across syntax. 
+
+Specifically UNDER_TAX concepts are easier to read and parse than ALPHA_TAX format. So introductory topics are expressed in UNDERTAX. And more complex writings of aXTRaTXTa prefer ALPHATAX and ZETATAX - to compress maximum meaning into minimum glyphs.
+
+6. Optional "Midfix-a": 
+> Midfix_a is sometimes optional for poetic emphasis.
+
+The inclusion or exclusion of lowercase 'a' as aCOMBINability - is based on easy pronunciation. To allow concatenated words flexible EXPRESSability. Within poetic or romantically smooth and amiable language ability:
 
 > If it is easy_to_say with a Midfix_a, then it stays, if it is awkward_to_say with a Midfix_a - then skip it.
 
 Conversely, the Prefix_a and Postfix_a, are non-oprional. As they emphasize "actual ACTZ", to specify a FOCUS on individual WORDZ to best_reflect_actual_reality.
 
-5. aDEFAULTaEN: 
-Historically, there is an observable imbalance towards words of aDISSaEmphasis as aDEFAULTaDISSa. Where concepts of fear and security were required to extend more rapidly. aWORDZa looks at exact_opposites  aENaEmphasis entirely. Two examples are "DISTRUCTION" and "Entropy". Because the former has no "ENSTRUCTION", and "Distropy" is a better_word to mean falling apart, while "entropy" should mean coming together. In aWORDZa, such fragilities are remedied by craftsmanship of language, not social popularity contest - which is on occasion logically backwards. So aWORDZa specifies the ENCOURAGING dialect as default, easiest to spell, core concept. And specifies the DISCOURAGING dialect the linguistic distinction of extra burden to express.  No longer a burden of expression for the ENCOURAGING VIEWZ.
+7. aDEFAULTaEN: 
+> Historically, there appearz an imbalance towards words of aDISSaEmphasis as aDEFAULTaDISSa. 
+
+Where concepts of fear and security seem prioritized in ancient human history. aWORDZa looks at exact_opposite of aENaEmphasis to articulate every possible concept. Two examples are "DISTRUCTION" and "Entropy". There is no "ENSTRUCTION", and "Distropy" is a better_word to mean falling apart, while "entropy" implies coming together. Both are confusing.  In aWORDZa, such fragilities are remedied by craftsmanship of language, not social popularity contest - which is on occasion logically backwards. So aWORDZa specifies the ENCOURAGING dialect as default, easiest to spell, core concept. And specifies the DISCOURAGING dialect the linguistic distinction of extra burden to express.  No longer a burden of expression for the ENCOURAGING VIEWZ.
 
 6. FOREVER_EXTENSIBLE:
 The supplemental nature of aWORDZa, makes it dynamic, flexible, and forever changeable - over eonz. As better_wordz are innovated, to best_reflect_actual_reality - they are to be added as supplement - not replacement. Unlike fragile_english where awkward or vague expressions are forced by rigid syntax vigilantes - to endure far past effectiveness. We should have the opposite behavior, where majority of people, cleverly craft - a more effective and effective language - not a defective and dilluted language. The process is an alwayz_add process to the corpus, which allows for correction of INCOMPLETENESS - where new details are added, and where fuzzy_words are newly specified as misnomer.  The future has every incentive to opt for a flexible dynamic language, over a rigid and static language - in AGE_of_AI.
