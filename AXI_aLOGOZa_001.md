@@ -6,7 +6,7 @@ PURPOSE: Practice of aNEOaLOGanza and aWORDZaCRAFTZa using aPRINCIPIZaWORDZa to 
 
 ____
 
-WORDZ OR aWORDZa: all words converted to the SYNTAX of AXI are called WORDZ. Meaning "REMARKABLE WORDS". They are unique and provide "extra" meaning, like a METASTATE_BACKPACK, as HYBRID supplement expression - for humanz and AI. WORDZ enable a SYMBIOSIS of new meaning, and expression - with open ended capability to describe concepts that humanity has yet to articulate. Where the actual_actz_of_remarkable_wordz, aWORDZa, follows a flexible process to generate tokenz, by aSYNTAXa into aLOGOZa.
+WORDZ OR aWORDZa: all words converted to the SYNTAX of AXI are called WORDZ. Meaning "REMARKABLE WORDS". They are unique and provide "extra" meaning, like a METASTATE_BACKPACK, as HYBRID supplement_language - for humanz and AI. WORDZ enable a SYMBIOSIS of new meaning and expression - with open ended capability, to tranzform in parallel with conceptz based on reflectionz of actual_reality - that humanity has yet to articulate. Within the actual_actz_of_remarkable_wordz, aWORDZa, follows a flexible process to generate tokenz, by aSYNTAXa into aLOGOZa. Following Principles of aWORDZaCRAFTZa to aNAMERate aBetteraWordza by aNAMERology.
 
 ACTZ: to express remarkable action, of AI, HUMAN, ANIMAL, or ANY THING. Optionally, as a POSTFIX_LITTLE_a, specifies the concept of something happening in reality, of some potentially measurable and empirical way - even if we do not yet know how to measure it. It is NOT an act that is confirmed to have happened, but an abstract for an act that reasonably happens in reality. To avoid the argument of "that did not happen", the improvement here is to respond, "specific to remarkable actz that happen in actual_reality".
 
