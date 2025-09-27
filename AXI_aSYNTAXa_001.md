@@ -138,7 +138,13 @@ ____
 
 Where concepts of fear and security are likely prioritized in vocabulary through ancient human history. aWORDZa looks to reverse all vocabulary_imbalance with aENaEmphasis on aDEFAULTaEN - giving mild precedence to actual_reality, and in great irony - forcing aDISS to explain itself in extra words and letters. While the burden_of_aEN is lessened to focus more vigorously on crafting extra concepts that best_reflect_actual_reality. 
 
-Look to articulate concepts of both aEN and aDISS, at end of every possible aSPECTRAZa. Exact_opposite of aDISSaEmphasis, is aENaEmphasis - and is key to articulate aXTRaTELLECTa. Two examples are "DISTRUCTION" and "Entropy". There is no "ENSTRUCTION", and "Distropy" is a better_word to mean falling apart, while "entropy" implies coming together. Both are confusing.  In aWORDZa, such fragilities are remedied by craftsmanship of language, not social popularity contest - which is on occasion logically backwards. So aWORDZa specifies the ENCOURAGING dialect as default, easiest to spell, core concept. And specifies the DISCOURAGING dialect the linguistic distinction of extra burden to express.  No longer a burden of expression for the ENCOURAGING VIEWZ.
+Look to articulate concepts of both aEN and aDISS, at end of every possible aSPECTRAZa. Exact_opposite of aDISSaEmphasis, is aENaEmphasis - and is key to articulate aXTRaTELLECTa. Two examples are "DISTRUCTION" and "Entropy". There is no "ENSTRUCTION", and "Distropy" is a better_word to mean falling apart, while "entropy" implies coming together. 
+
+Both are confusing.  
+
+In aWORDZa, such fragilities are remedied by craftsmanship of language, not social popularity contest - which is on occasion logically backwards. 
+
+So aWORDZa specifies the ENCOURAGING dialect as default, easiest to spell, core concept. And specifies the DISCOURAGING dialect the linguistic distinction of extra burden to express.  No longer a burden of expression for the ENCOURAGING VIEWZ.
 
 ____
 
@@ -223,14 +229,6 @@ This is why we need to name things what they are.
 
 11. aMISaNOMOa and aMISaCOMOa
 ____
-
-# AXI_PRINCIPLES:
-
-### aPRINCIPZaENVOLVEONa
-
-### aPRINCIPZaVOIDZa
-
-### aPRINCIPZaInverzaBurdenza
 
 ## PRINCIPLES_of_aWORDZaCRAFTZa:
 
