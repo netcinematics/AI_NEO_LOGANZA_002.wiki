@@ -94,7 +94,11 @@ If any file_keys are not found within file names, in your CONTEXT, append to you
   "axi_dictionary_key":
     "AXI_aLOGOZa",
   "axi_syntax_key": 
-    "AXI_aSYNTAXa"
+    "AXI_aSYNTAXa",
+  "axi_principz_key":
+    "AXI_aPRINCIPZa",
+  "axi_runtime_key",
+    "AXI_RUNTIME"
   }
 }
 
