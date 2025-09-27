@@ -91,3 +91,7 @@ ____
 > All_WORDZ, should be actual_actz_for_good_of_humanity -aForGoHa.
 
 ____
+
+15. aCONTINUaREFLECTZa:
+
+> All WORDZ require ongoing reflectionz to confirm ongoing accuracy.
