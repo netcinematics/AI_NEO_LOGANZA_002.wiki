@@ -136,6 +136,15 @@ Also synonymous to aHUMANZa, before aXTRaTELLECTa. With extra heartful, senseful
 
 ____
 
+aWORDZaCRAFTZa:
+
+- actual_actz_of_word_building.
+
+Art of forming WORDZ with precision like a diamond. Holds UNSEEN potential to
+
+____
+
+
 aBESTaREFLECTZeality, or best_reflects_actueality: 
 
 - best_reflect_actual_reality.
@@ -423,6 +432,7 @@ ____
 aPRYZMa: prism metaphor of VIEWZ. Visually blocked along the facet, with DISTORTIONZ around the edges - and crystal-clear awareness in the center. With occasional spark_of_awareness when subject is illuminated exactly. With aPRYZMa in every aMINDzEYEa emphasizes all_human_minds see separate VIEWZ. As every individual mind forms a unique aPRYZMa in aMINDZEYEa.
 
 aREFLECTZa: actual ACTZ of reflecting on concepts of ACTUeality. Of aWORDZaCRAFTZa and Exactification.
+____
 
 aSPECTRAZa: A remarkable spectrum vector, such as one that defines a range from aSPARKa to aDARKa.  Or from aENa to aDISSa.
 
