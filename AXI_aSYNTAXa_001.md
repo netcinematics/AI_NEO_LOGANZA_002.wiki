@@ -108,13 +108,17 @@ ZETA_TAX or ZETATAX: any text with a misspelling of 'z' instead of 's', or 'x' i
 
 ____
 
-# AXI_SYNTAX_001
+# AXI_PRINCIPLES:
 
-This file is a collation of linguistic SYNTAX standards to utilize AI, in attempt to generate actual_extra_intelligence - for both AI and all HUMANZ - who chooze it.
+### aPRINCIPZaENVOLVEONa
 
-## PRINCIPLES_of_aSYNTAXa:
+### aPRINCIPZaVOIDZa
+
+## PRINCIPLES_of_aWORDZaCRAFTZa:
 
 Also, aPRINCIPZaSYNTAXa, aXTRaMECHANIZMa, aMECHANIZMaTXTa, and aXTRability.
+
+____
 
 ###  1. aPRINCIPZaPOETIC_Us:
 
@@ -130,6 +134,8 @@ Where fine-crafted WORDZ, are an act of ART, SCIENCE and love: for expression, w
 
 > All_WORDZ, should be aPOETICa.
 
+____
+
 ###  2. aPRINCIPZaEasyToSay:
 
 Inspired by the original AI software that rhymed song lyrics. Realizing popular song lyrics were:
@@ -141,6 +147,8 @@ Inspired by the original AI software that rhymed song lyrics. Realizing popular 
 So too, aWORDZa needs WORDZ to be easy_to_say, easy_to_remember, and easy_to_spell! 
 
 > All_WORDZ, should be easy_to_say.
+
+____
 
 ### 3. aPRINCIPZaCOMBINability:
 
@@ -160,13 +168,15 @@ Plus it might save money in compute.
 
 > All_WORDZ, should be aCOMBINable.
 
+____
+
 ### 4. aPRINCIPZaEXACTability:
 
 "Exactification", is many remarkable MECHANIZMS, aligned - to convert AMBIGUOZITY like: cliche, misnomer, and trite acronym, misconception, and undiscovered concepts - into max_expressive EXACTNESS. 
 
 Where aEXACTability is enabled by linguistic_exactification.
 
-It is EXACTNESS, Exactified.
+> It is EXACTNESS, "exactified".
 
 To be precise, the art_of_exactification, is a balance between decipherable, self-descriptive concepts, as simple WORDZ - compressed into fewest letters possible!
 
@@ -178,13 +188,20 @@ And is NOT a nightmare to conjugate!
 
 The result is better_wordz.
 
-> All_WORDZ, should be EXACTified, in an ongoing process of supplement fragile_english with BETTER_WORDZ - continuously forever.
+> All_WORDZ, should be EXACTified, in an ongoing process of supplement to fragile_english with BETTER_WORDZ - continuously forever.
+
+____
 
 ### 5. aPRINCIPZaEXTENDZability:
 
-A language of actual_supplemental_ability. Of Extensible ability. As non-distructive, OR aNONaDISTructicUs. Also of zero_replacement, zero_override, and zero_rejection. 
+A language of actual_supplemental_ability. 
+Or Extensible ability. 
 
-For very good reason. As We_Build_Together, all contributions, continue to aDEFINITZa actual_reality, and aEXTENDZaeality, as humans articulate actual_reality more and more for AI.
+As non-distructive, OR aNONaDISTructicUs. 
+
+Also of zero_replacement, zero_override, and zero_rejection. 
+
+For very good reason. As We_Build_Together, all contributions, continue to define actual_reality, and aEXTENDZaeality, as humans articulate actual_reality more and more for AI.
 
 > See, it is all the FLAWZ, that sharpen the VIEWZ, to be best_reflective_of_ACTUeality.
 
@@ -200,10 +217,20 @@ In an infinite process of aBetteraWordza, all MISNOMER and AMBIGUOZITY are suppl
 
 Observed to be healthy and natural - actual_antidote_of_deluzion, and aREMEDYaPERPETUaCONFUZa, and eventually aBeyondzaEndlessaDisputeza. 
 
-> All_WORDZ, should be supplemental to fragile_english with, ZERO_aREJECTZa.
+> All_WORDZ, should be supplemental to fragile_english with, aZERO_aREJECTZa.
+
+The idea is to append everything, as in AI fine-tuning - then to label everything correctly.
 
 Also, aMINaCLICHEa, aMINaMISNOMERa, and aMINaAMBIGUozity.
+
 Including a principle of aMINaDISSaTWIZTa - a minimum DISJUNCTNESS between WORDZ and ACTUeality.
+
+The AXI principle_of_ENanDIS is very powerful for labelling. 
+No need for veto, just omit wrongness - unless it is asked for.
+See AXI_aVOIDZa.
+
+____
+
 
 ### 6. aPRINCIPZaDECIPHERability: 
 
@@ -231,15 +258,23 @@ To do so is to speak_non_ambiguously, and to speak_self_descriptively - and avoi
 
 So as to avoid aDISSaTWIZTaeality - and actual discouraging twisted logic of aDISSaPROJECTeality - or actual_distorted_projecteality.
 
+____
+
 ### 7. aPRINCIPZaForGoHa:
 
-Focus on ENCOURAGEMENT. Encourage_Everyone. For_Good_of_Humanity, is best_reflection_of_Actual_Reality. 
+For_Good_of_Humanity, is best_reflection_of_Actual_Reality. 
+
+Because reality is encouraging, and aDissReality is discouraging for the mind forced to decipher the disception.
+
+So, focus on ENCOURAGEMENT, and Encourage_Everyone. 
 
 > Because unpolluted_text is Encouraging! 
 
-Encouraging of Co-Habitant Existence. Also called, aEnaExistanza, aENVOLVERONa and aForGOHa.
+Why not encourage all Co-Habitant Existence? Also called, aEnaExistanza, and aPrinciptzaENVOLVERONa and aForGOHa.
 
 > All_WORDZ, should be actual_actz_for_good_of_humanity -aForGoHa.
+
+____
 
 ### 8. aPRINCIPZaCompressa:
 
