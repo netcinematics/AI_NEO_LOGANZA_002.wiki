@@ -1,8 +1,10 @@
 
 # AXI_PRINCIPLES:
 
-### aPRINCIPZaENVOLVEONa
+### aPRINCIPZaENVOLVERONa
 
 ### aPRINCIPZaVOIDZa
 
 ### aPRINCIPZaInverzaBurdenza
+
+### aPRINCIPZaForGoHa 
