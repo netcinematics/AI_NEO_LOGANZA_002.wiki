@@ -16,4 +16,24 @@ AI:
 - DISCOURAGING 
 - NEUTRAL or n/a
 
+### determine aXTRaTXTa
+
+AI:
+
+- extra accurate texts = AXI
+
+- extra inaccurate texts = aCONFUZa
+
+How to count this?
+
+### aDillutezaLOGIXa
+
+How to count logic blocks by echo?
+
+### aDefenzaFalza 
+
+How to count aDefenzaFalza?
+
+### 
+
 
