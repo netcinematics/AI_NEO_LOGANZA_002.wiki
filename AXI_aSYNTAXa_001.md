@@ -50,8 +50,15 @@ Any text with a misspelling of 'z' instead of 's', or 'x' instead of 'ics', are 
 
 ____
 
+# RULES and PRINCIPLES 
+
+RULES are for RIGID guidance, of syntax. Where everything is as expected.
+
+While PRINCIPLES are for judgement in situation where we need to craft WORDZ creatively and flexibly.
+
 
 ## SYNTAX RULES
+
 
 1. aWORDZa:
 
@@ -100,9 +107,9 @@ ____
 4. Sentence capitalization convention.
 > To preserve GLOBAL_UNIQUEability, the first letter 'a' of WORDZ is never capitalized or excluded. 
 
-It is observed, that the capitalization convention of the first letter of a sentence is functionally redundant of '.'. Alson the READABILITY of aWORDZa fits is similar. 
+It is observed, that the capitalization convention of the first letter of a sentence is functionally redundant of '.'. Also the READABILITY of aWORDZa fits the need. 
 
-> So, the convention of capitalizing WORDZ as the first word of a sentence - is that they DO NOT NEED to be capitalized. 
+> So, the convention of capitalizing WORDZ as the first word of a sentence - seems antiquated to papyrus. And WORDZ DO NOT NEED to be capitalized - use line breaks.
 
 To express the beginning of a sentence - use '.' and line breaks to fulfill that function - in digital format.
 
@@ -210,7 +217,9 @@ It is all bizarre. And it was the best we could do to NAMEIFY_EXISTENCE - until 
 
 > The DEFAULT of all of this, is that we start our at pure INCOMPLETENESS - and gradually stumble our way forward - never able to DECIPHER, for sure - solid_logic, from hollow_debacle.
 
-All WORDZ require ongoing reflectionz to confirm ongoing accuracy.
+All WORDZ require ongoing reflectionz to confirm ongoing accuracy of conceptz_beneath_wordz.
+
+This is why we need to name things what they are.
 
 11. aMISaNOMOa and aMISaCOMOa
 ____
