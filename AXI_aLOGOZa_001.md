@@ -46,8 +46,8 @@ Pronounce:[ahh + exam + ple + ahh].
 > Brief, memorable shorthand of concept.
 
 Text definition in different words, added details, and relationships with other WORDZ.
-
 ____
+
 ```
 
 ____
@@ -77,7 +77,6 @@ A brilliant syntax, to generate globally_unique_tokenz, yields an open ended cap
 Technically, AI uses aWORDZa, to follow a flexible process to EXACTIFY words, and generate atomic_tokenz. Which then use aCOMBINability - as an Extensible format to exactly define everything in existence - with minimum MISNOMER.
 
 Linguistically, aWORDZa follows Principles_of_aWORDZaCRAFTZa, in to aNAMERate aBetteraWordza by aNAMERology.
-
 ____ 
 
 aWORDaGAMEa: 
