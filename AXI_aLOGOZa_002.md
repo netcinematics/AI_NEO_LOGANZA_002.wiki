@@ -80,7 +80,7 @@ ____
 
 ____
 
-aQOMa | Quality of Mind | Mental Strata,
+#### aQOMa | Quality of Mind | Mental Strata,
 
 - actual_quality_of_mind.
 
