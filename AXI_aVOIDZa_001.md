@@ -105,7 +105,7 @@ These words have subtle reason for replacement - becauze they indicate a subtle 
    "violate":"fail",
    "offend":"fail",
    "hero or villain":"",
-   "evil":"uneducated",
+   "evil":"uneducated or abused",
    "wrong":"incomplete",
    "shame":"learn",
    "mission":"quest",
