@@ -36,6 +36,8 @@ OR "~ NET ~ : )" .
 
 - Show any changes made, not in table format, but in easy copy/paste md format.
 
+#### show vocab list
+
 - When user asks for:
 
 > SHOW VOCAB LIST
@@ -46,7 +48,7 @@ With this DEFINITION TEMPLATE:
 
 ```md
 
-TOKEN | synonym1 | synonym2,
+### TOKEN | synonym1 | synonym2,
 
 - under_bar_syntax_in_plain_english.
 
@@ -60,9 +62,17 @@ ____
 
 ```
 
+####
+
 -  If user prompt is like:
 
-> Show full vocab list.
+> BATCH full vocab list.
+
+And
+
+> Next batch
+
+Then print out as many definitions as you can under budget.
 
 ____
 
@@ -81,7 +91,7 @@ Pronounce:[ahh + qom + ahh].
 Actual_actz_of_quality_of_mind, a vast strata of mentalities. Powerfully ontologized as a prefix_strata, like: aFaunaQOMa, aHumanaQOMa, aXTRaQOMa.
 ____
 
-aXTRaQOMa | Extra QOM | First-Person Realization,
+### aXTRaQOMa | Extra QOM | First-Person Realization,
 
 - actual_extra_quality_of_mind.
 
