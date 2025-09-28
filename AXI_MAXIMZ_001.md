@@ -95,3 +95,11 @@ ____
 15. aCONTINUaREFLECTZa:
 
 > All WORDZ require ongoing reflectionz to confirm ongoing accuracy.
+
+____
+
+16. aSOCIOaSHAMEa
+
+> SHAME BLOX the BRAIN.
+
+____
