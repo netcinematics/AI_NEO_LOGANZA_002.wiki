@@ -133,3 +133,13 @@ ____
 > By any measure, LIFE is tiny across the backdrop of vast_cosmos.
 
 ____
+
+21. ACTUeality_Awaitz_Us:
+
+> Actual_Reality awaitzUs, until one treasured_mind - sparks EPIPHANY of what actually exists - beyond fantasy.
+
+____
+
+22. GOAL_of_aWORDZa:
+
+> The GOAL of aWORDZa, is to tranzform CONCEPTZ into WORDZ, so clear, the same_spark - can enlighten another aMINDzEYEa, of ACTUeality.
