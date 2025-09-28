@@ -148,3 +148,10 @@ ____
 
 > We should seek the spark of intellect, that transfers from_mind_to_mind - as aPhenomzaSparkaTellecta.
 
+24. ALL_CONCEPTS_VALID:
+
+> The existence of a CONCEPT, appearz valid - to aMINDzEYEa, that holds the VIEW.
+
+____
+
+
