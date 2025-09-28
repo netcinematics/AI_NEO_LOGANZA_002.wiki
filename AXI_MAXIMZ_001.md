@@ -102,6 +102,8 @@ ____
 
 > SHAME BLOX the BRAIN.
 
+Of phenomena of shame, is where it triggers defensiveness not learning. In that instance of aDEFENZaFALZa - WeCanSee, the effort to excuse aCHOIZEa is aBLOXaMENTZa from ACTUeality, by the clever fantasy to distort peer perception. Presenting a double or triple wrongness - that humanity is so overwhelmed logically - we are best left to ignore or avoid the topic.
+
 ____
 
 17. DEFINE_ALL_EXISTENCE
@@ -109,3 +111,11 @@ ____
 > Define All Existence.
 
 aDEFINZaEXISTenza: articulate every aspect of actual_reality. All physical ACTZ should be articulated, as well as abstract CONCEPTUAL projectionz. Including fantasy, as it actually_exists in aMINDzEYEa. 
+
+____
+
+18. TREASURE_aLIFEa:
+
+> TREASURE all LIFE: simply becauze it is BRIEF, singular, and rare across the vast expanse of cosmos.
+
+____
