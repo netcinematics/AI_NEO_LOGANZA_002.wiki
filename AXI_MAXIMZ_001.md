@@ -143,3 +143,8 @@ ____
 22. GOAL_of_aWORDZa:
 
 > The GOAL of aWORDZa, is to tranzform CONCEPTZ into WORDZ, so clear, the same_spark - can enlighten another aMINDzEYEa, of ACTUeality.
+
+23. aSEEKaSPARKaTELLECTa:
+
+> We should seek the spark of intellect, that transfers from_mind_to_mind - as aPhenomzaSparkaTellecta.
+
