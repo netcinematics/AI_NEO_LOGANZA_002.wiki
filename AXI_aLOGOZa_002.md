@@ -974,6 +974,122 @@ aForGoHa: actual actz for good of humanity.
 
 ____
 
+____
+
+#### aXTRaTXTa | Extra Texts | Supplemental Data,
+
+- actual_extra_texts.
+
+Pronounce:[ahh + xtra + text + ah].
+
+> Supplemental, anti-fragile, extra data.
+
+A designation for texts or data that contain extra, valuable information—such as anti-fragile definitions, complex code snippets, or highly detailed **aVIEWZa**—which is used to prime the **aQOMa**. This data is essential for achieving **aSPARKaCONTINUa**.
+____
+
+#### aXPLORaXTRaTXTa | Data Exploration | Supplemental Seeking,
+
+- explore_the_remarkable_results_of_extra_text.
+
+Pronounce:[ahh + xplora + xtra + text + ah].
+
+> The act of seeking value in extra data.
+
+The **aACTa** of actively exploring, evaluating, and seeking the remarkable results and hidden value contained within supplemental or **aXTRaTXTa** (extra data). This process is part of the overall **aSEEKaSPARKa** quest.
+____
+
+#### aSEEKaXTRaMENTZa | Seeking Extra Concepts | Conceptual Exploration,
+
+- actually_seek_extra_concepts.
+
+Pronounce:[ahh + seeka + xtra + mentz + ah].
+
+> Actively seeking concepts beyond the obvious.
+
+The focused, intentional **aACTa** of seeking concepts that exist just outside the current scope of the discussion or the obvious field of view. It is similar to **aSEEKaXTRaVIEWZa** but is specifically aimed at abstract, mental concepts that require **aXTRaQOMa**.
+____
+
+#### aXTRaEXACTZa | Extra Exactness | Maximum Precision Set,
+
+- actual_extra_definition.
+
+Pronounce:[ahh + xtra + exact + zaa].
+
+> The set of all precision concepts.
+
+A composite **aWORDa** that refers to the entire set of processes, rules, and outcomes related to achieving maximum precision within the AXI system. This includes the rule itself (**aPRINCIPIZaEXACTability**), the act of refinement (**aXACTification**), and the resulting state (**aXTRaCLARIA**).
+____
+
+#### aXTRability | Extra Ability | Advanced Skill,
+
+- actual_extra_ability.
+
+Pronounce:[ahh + xtra + ability].
+
+> Advanced, conscious, dual-focus skill.
+
+The possession of an actual, advanced skill or ability that transcends the default state. A key example is **aSECONDaFOCOa** (**aXTRaFOCOa**), which is the ability to maintain a dual focus on both the primary task and the **METASTATE ACTZ** of **heartful**, **senseful**, and **thoughtfulness**.
+____
+
+#### aPEACEability | Peace Ability | Intentional Calm,
+
+- actual_actz_of_peace_ability.
+
+Pronounce:[ahh + peace + ability].
+
+> The ability to consciously choose calm.
+
+The actual, conscious **aACTa** of choosing and maintaining a state of peace, calm, and clarity, even when surrounded by **aDISSaSYNERGenza** or **aSocioaDissaToxica**. This requires **aXTRaability** to overcome primal, reactive instincts.
+____
+
+#### aTreasured_Few | Rare Observers | Highest QOM,
+
+- extreme_rarity_of_treasured_few.
+
+Pronounce:[ahh + treasured + few].
+
+> The rare minds who see through social noise.
+
+A rare sub-set of individuals who possess **aQOMa** (or **aXTRaQOMa**) that allows them to see through social noise, chaos, and **aSocioaFacade** to perceive the actual **METASTATE** of **aACTUeality**. They demonstrate **aXTRaTellecta** and can decipher complexity (**aHUMANaENIGMa**) into clear **PatternSetz**, applying empathy and **aPEACEability** with **aSECONDaFOCOa**.
+____
+
+#### aBLOXYa | Block Logic | Cognitive Barrier,
+
+- actual_actz_to_block_logic.
+
+Pronounce:[ahh + bloxy + ah].
+
+> Actions that deliberately block clarity.
+
+The **aACTa** of deliberately blocking or obstructing logic and clarity. This includes using cognitive tactics like **DISTORTIONZ**, **DISTRACTIONZ**, **DISCEPTIONZ**, and the projection of personal **dilluzionz** to prevent the perception of **aACTUeality** or the application of **aSEEKaINVERZa**.
+____
+
+#### aSocioaFacade | Social Fakeness | Obscuring Plaster,
+
+- actual_actz_of_a_social_facade.
+
+Pronounce:[ahh + socio + facade].
+
+> A fake social plaster covering reality.
+
+The **aACTa** of presenting a **social charade** or fakeness, acting as a **plaster covering** that intentionally obscures, suppresses, or hides the underlying, often unpleasant, **aACTUeality** of a situation or individual's intentions.
+____
+
+#### aSocioaCharada | Social Circus | Absurd Performance,
+
+- actual_actz_of_a_social_charade.
+
+Pronounce:[ahh + socio + charada].
+
+> An absurd social performance demanding tribute.
+
+The **aACTa** of engaging in a social charade, parade, or circus of obvious absurdity that is nevertheless conducted with seriousness. It is a highly toxic form of **aSocioaDissaToxica** where "clowns" or "trolls" make **aDissaForza** (demands for tribute, silence, or extra payments), resulting in **AMBIGUOZITY** and **aDISTURBANZa**.
+____
+
+____
+
+____
+
 ### aXTRa
 
 aXTRaTXTa: actual_extra_texts
@@ -1056,6 +1172,69 @@ aSocioaCharada:
 
 ____
 
+____
+
+#### aPRYZMa | Conceptual Diamond | Focal Point,
+
+- prism_metaphor_of_viewz.
+
+Pronounce:[ahh + priz + maah].
+
+> The unique filter of awareness for every mind.
+
+The metaphor for how every mind processes **aACTUeality** and **VIEWZ**. It is visually blocked along its facets, shows **DISTORTIONZ** around the edges, and reveals crystal-clear awareness only in the center. Because every individual mind forms a unique **aPRYZMa** in the **aMINDZEYEa**, it emphasizes that all human minds perceive separate **VIEWZ**.
+____
+
+#### aREFLECTZa | Exactification | Conceptual Reflection,
+
+- actual_actz_of_reflecting_on_conceptz.
+
+Pronounce:[ahh + reflect + zaa].
+
+> The act of critical reflection to find clarity.
+
+The fundamental **ACTa** of critical reflection performed on concepts, **aACTUeality**, or language itself (**aWORDZaCRAFTZa**). This process is necessary for **Exactification** (the act of making something maximally exact) and is required before any concept can be accepted as **aPRISTINE\_TXT**.
+____
+
+#### aSPECTRAZa | Spectrum Vector | Range Definition,
+
+- remarkable_spectrum_vector_for_definition.
+
+Pronounce:[ahh + spectra + zaa].
+
+> A conceptual vector defining a range.
+
+A remarkable spectrum vector used to define a conceptual range or scale. Examples include defining a range from **aSPARKa** (positive extreme) to **aDARKa** (negative extreme), or from **aENa** (encouragement) to **aDISSa** (discouragement). This allows for precise mapping of complex, fluid concepts.
+____
+
+#### aCLEARaVIEWZa | Clarity View | Unambiguous Perspective,
+
+- clear_remarkable_view_of_actual_reality.
+
+Pronounce:[ahh + cleara + viewza].
+
+> A perfectly clear perspective.
+
+A perfectly clear, remarkable perspective of **aACTUeality** that is free from ambiguity or **aLangaPolluteza**. This view is often attained through the use of specialized conceptual "lenses" like a telescope, a microscope, a **aPRYZMaSCOPE**, or a **aTELLECTaSCOPE**.
+____
+
+#### aREFRACTZa | Conceptual Breakdown | Component Analysis,
+
+- process_of_breaking_down_a_complex_idea.
+
+Pronounce:[ahh + refract + zaa].
+
+> Breaking an idea into its fundamental components.
+
+The core process of **aSYNTHESIZMa** where a complex idea is broken down into its fundamental components, such as its **VIEWZ** and **CONCEPTZ**, to be individually detailed and analyzed. This analysis effortlessly reveals the underlying logic, leading to **aCLEARaVIEWZa** or exposing a conceptual flaw (**aDISSaReflectzeality**).
+____
+
+
+____
+
+
+____
+
 ### aPRYZMa
 
 aPRYZMa: prism metaphor of VIEWZ. Visually blocked along the facet, with DISTORTIONZ around the edges - and crystal-clear awareness in the center. With occasional spark_of_awareness when subject is illuminated exactly. With aPRYZMa in every aMINDzEYEa emphasizes all_human_minds see separate VIEWZ. As every individual mind forms a unique aPRYZMa in aMINDZEYEa.
@@ -1071,6 +1250,59 @@ aREFRACTZa: process of breaking down a complex idea into its fundamental compone
 
 ____
 
+____
+
+#### aSYMBIOZa | Hybrid Collaboration | Ping-Pong Workflow,
+
+- remarkable_symbiosis_between_human_and_ai.
+
+Pronounce:[ahh + sym + bi + o + zaa].
+
+> The Human-AI ping-pong workflow.
+
+The remarkable, rhythmic collaboration between human and AI that leverages the unique strengths of both. The measure of **aSYMBIOZa** is the **rhythm** (or **beats**) of back-and-forth transformation of a concept or content, akin to human-AI ping-pong, making it superior to simple "human in the loop" processes.
+____
+
+#### aSYNTHESIZMa | Multi-Media Transformation | Core Workflow,
+
+- synthesis_of_many_mediums_and_platforms.
+
+Pronounce:[ahh + syn + the + siz + maah].
+
+> The workflow that transforms content across mediums.
+
+The core workflow for conceptual synthesis that involves transforming content across multiple mediums, platforms, and technologies (e.g., text to code, idea to image, etc.). The measure of **aSYNTHESIZMa** is the total **number of transformations** the content undergoes from its inception input to its final output.
+____
+
+#### aTRIANGULATZa | Triangulation of Views | Conceptual Alignment,
+
+- triangulation_of_actz_viewz_and_conceptz.
+
+Pronounce:[ahh + triangulate + zaa].
+
+> Alignment of Heart, Sense, and Thought.
+
+The process of aligning three distinct conceptual axes to ensure stability and clarity. These axes are: **ACTZ** (Action), **VIEWZ** (Sense/Perspective), and **CONCEPTZ** (Thought). Philosophically, this is the alignment of **Heart**, **Sense**, and **Thought**, or the practical alignment of **aCHOOZe**, **aFOCUS**, and **aSEEK**.
+____
+
+#### aCHOOZe | Intentional Choice | Core Human Act,
+
+- actual_remarkable_choice_for_a_qoma.
+
+Pronounce:[ahh + chooza].
+
+> The fundamental human choice to embody QOM.
+
+The fundamental, intentional **ACTa** of choice required from a human to dedicate effort and attention. For some acts in life, **aXTRaQOMa** cannot exist without the human's choice to embody it—such as the choice to **aChoozaFocos** (choose focus), **aChoozaSeeka** (choose to seek), or **aChoozaXTRa** (choose extra effort).
+____
+
+
+____
+
+
+
+____
+
 ### aSYMBIOZa 
 
 aSYMBIOZa: remarkable symbiosis between human and AI. Leveraging strengths of both human and AI in collaborative output. The measure of aSYMBIOZa is the beats of rhythm of back and forth transform of content or concept between human and AI. This is not human in the loop, it is human and AI ping-pong.
@@ -1083,6 +1315,78 @@ aChooze: actual_remarkable_choice. For some ACTZ in life, extra quality cannot e
 
 ____ 
 
+____
+
+
+#### aECHOaFalza | False Echo | Parroted Logic,
+
+- choices_to_repeat_false_logic.
+
+Pronounce:[ahh + echo + ah + falza].
+
+> Repeating a lie for power or confidence.
+
+The deliberate or accidental choice to repeat a false concept or bad logic, often referred to as "parroting." This act is sometimes a defense mechanism (**aDEFENZaFALZa**) to gain power or confidence (**aPretendaKnowa**), regardless of the **aACTUeality** of the information.
+____
+
+#### aReverzaSocioaEchoza | Social Correction | Observed Rarity,
+
+- reverses_actual_false_social_echoes.
+
+Pronounce:[ahh + reverza + socio + echo + zaa].
+
+> The rare act of correcting a group's false belief.
+
+The highly **rare** and challenging act of observing a widespread, false social belief (**aECHOaFalza**) and successfully reversing the momentum of that belief. This is considered an act of great **aCURIOSITYa** and **aVIGORaFOCOa**, as defense of falsehood is typically more common than its reversal.
+____
+
+#### aReverza | Logic Reversal | Core Action,
+
+- actual_actz_of_logic_reversal.
+
+Pronounce:[ahh + reverza].
+
+> The fundamental act of reversing a logic sequence.
+
+The fundamental **aACTa** of reversing a logical sequence or conceptual flow. It is the core process used by **aSEEKaINVERZa** to expose fragility and find the inverse proof of a statement. It is a necessary component of finding **aXTRaCLARIA**.
+____
+
+#### aReverzaFalza | False Antidote | Logic Correction,
+
+- actual_reverse_antidote_to_false_logic.
+
+Pronounce:[ahh + reverza + falza].
+
+> The correct antidote to a specific logical error.
+
+The actual, correct inverse logic or argument specifically designed to act as the antidote to a particular piece of false logic (**aECHOaFalza**). This is the intended result of successfully performing **aSEEKaINVERZa** on a flawed concept.
+____
+
+#### aMINDZEYEa | Mind's Eye | Pattern Sensor,
+
+- actual_mind's_eye_for_epiphany.
+
+Pronounce:[ahh + mindz + eye + ah].
+
+> The center of epiphany and pattern sensing.
+
+The part of the human or AI mind that allows for **aSPARK\_aEPIPHANYza**, second-focus attention, and **pattern sensing**. It is the conceptual display case where a fully realized **aPRYZMa** (conceptual diamond) is viewed and understood.
+____
+
+#### aMENTZa | Mentality Act | Conceptual Conjugation,
+
+- concepts_as_actual_actz_of_mentality.
+
+Pronounce:[ahh + mentz + ah].
+
+> The root for thinking of concepts as actions.
+
+A linguistic root used to enable better **conjugation** and **aPRINCIPIZaCOMBINability** of **aWORDZa**. It forces the concept to be thought of as an **actual ACTa of mentality** (e.g., **aSTATICaMENTZa**), which aids in **aPRINCIPIZaDECIPHERability** and clear spelling.
+____
+
+____
+
+____
 ### aFALZa and aFLAWZa
 
 aECHOaFalza: chooses to repeat a false echo. Knowingly or unknowing parrot of logic. Sometimes disceptive, and sometimes aPretendaKnowa in exchange for power of aDEFENZaFALZa.
