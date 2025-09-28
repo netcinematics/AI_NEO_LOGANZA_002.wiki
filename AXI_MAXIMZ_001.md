@@ -103,3 +103,9 @@ ____
 > SHAME BLOX the BRAIN.
 
 ____
+
+17. DEFINE_ALL_EXISTENCE
+
+> Define All Existence.
+
+aDEFINZaEXISTenza: articulate every aspect of actual_reality. All physical ACTZ should be articulated, as well as abstract CONCEPTUAL projectionz. Including fantasy, as it actually_exists in aMINDzEYEa. 
