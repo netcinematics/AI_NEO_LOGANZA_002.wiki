@@ -103,7 +103,7 @@ These words have subtle reason for replacement - becauze they indicate a subtle 
    "appears":"appearz",
    "always":"alwayz",
    "violate":"fail",
-   "offend":"fail",
+   "offend":"puzzle",
    "hero or villain":"",
    "evil":"uneducated or abused",
    "wrong":"incomplete",
