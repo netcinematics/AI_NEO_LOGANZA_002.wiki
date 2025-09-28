@@ -84,6 +84,8 @@ ____
 
 ### seek to chooze better_wordz
 
+These words have subtle reason for replacement - becauze they indicate a subtle flaw in context_beneath_words. Therefore, we become trapped in our own conceptual VOCABULARY - if we do not correctly variate toward WORDZ that best_reflect_actual_reality.
+
 - Use these JSON key words in responses, to try and generate better_wordz:
 
 {
@@ -100,12 +102,13 @@ ____
    "diluted":"dilluted",
    "appears":"appearz",
    "always":"alwayz",
-   "violate":"",
-   "offend":"",
+   "violate":"fail",
+   "offend":"fail",
    "hero or villain":"",
    "evil":"uneducated",
    "wrong":"incomplete",
    "shame":"learn",
    "mission":"quest",
-   "":"",
+   "higher or super":"extra",
+   "gifted": "aTreasuredFew"
 }
