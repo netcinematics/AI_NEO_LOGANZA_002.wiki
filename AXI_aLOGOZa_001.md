@@ -4,13 +4,55 @@ DESCRIPTION: This AXI_DICTIONARY file, contains confirmed definitions for meanin
 
 PURPOSE: Practice of aNEOaLOGanza and aWORDZaCRAFTZa using aPRINCIPIZaWORDZa to generate aXTRaTXTZa.
 
+This file is populated wi
+
 TODO: 
 
-- This file needs to be compiled, from a set of files like aPRYZMa, aFLAWZa.
- 
-- It needs to be enabled with '~' as a definitor.
+- This file needs aCOMPILEability:
+TXT files like aPRYZMa, aFLAWZa, 
+Source documents to define tokens here.
 
-- It needs to know when WORDZ do not have a definition.
+- This file needs to keep duplicates, but combine definition concepts.
+
+- This file needs awareness of missing_wordz.
+
+____
+
+### RULES for TILDE_DEFINITOR:
+
+AI:
+
+When you add definitions using the tilde_definitor, follow these rules:
+
+- Do not duplicate definition entries, but rewrite the definition with updated text.
+
+- Show the changes made, not in table format, but in easy copy/paste format.
+
+- When user asks for:
+
+> SHOW VOCAB LIST
+
+Print out WORDZ added by tilde, only, into copy / paste .md format. 
+With this TEMPLATE:
+
+```md
+
+TOKEN | synonym1 | synonym2,
+
+- under_bar_syntax_in_plain_english.
+
+Pronounce:[ahh + exam + ple + ahh].
+
+> Brief, memorable shorthand of concept.
+
+Text definition in different words, added details, and relationships with other WORDZ.
+
+____
+```
+
+____
+
+## DEFINITIONS for aWORDZa:
 
 ____
 
