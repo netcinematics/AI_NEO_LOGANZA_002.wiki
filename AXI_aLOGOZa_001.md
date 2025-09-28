@@ -22,17 +22,25 @@ ____
 
 AI:
 
-When you add definitions using the tilde_definitor, follow these rules:
+"Tilde_Definitor" is flexible as:
+'~ TOKEN: definition.'
 
-- Do not duplicate definition entries, but rewrite the definition with updated text.
+#### When you add definitions with tilde_definitor, follow these rules:
 
-- Show the changes made, not in table format, but in easy copy/paste format.
+- ADD definition to context, if it is not a duplicate definition, and not a signature.
+
+- For example, do not add my signatures: "~ : )"
+OR "~ NET ~ : )" .
+
+- Again, do not duplicate definition entries, but do rewrite the definition with updated text - to be more articulate.
+
+- Show any changes made, not in table format, but in easy copy/paste md format.
 
 - When user asks for:
 
 > SHOW VOCAB LIST
 
-Print out WORDZ added by tilde, only, into copy / paste .md format. 
+Print out only WORDZ added by tilde, into copy / paste .md format. 
 With this TEMPLATE:
 
 ```md
@@ -50,6 +58,11 @@ ____
 
 ```
 
+- Only show the entire vocab list, if user prompt is like:
+
+> Show full vocab list.
+
+Otherwise assume only the added definitions are needed, by default, for copy into aLOGOZa.md.
 ____
 
 ## DEFINITIONS for aWORDZa:
