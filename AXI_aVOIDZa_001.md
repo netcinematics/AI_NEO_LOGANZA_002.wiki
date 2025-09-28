@@ -112,4 +112,6 @@ These words have subtle reason for replacement - becauze they indicate a subtle 
    "higher or super":"extra",
    "gifted": "aTreasuredFew",
    "supreme","apex or prime",
+   "perfect":"pristine",
+   "crafts":"craftz"
 }
