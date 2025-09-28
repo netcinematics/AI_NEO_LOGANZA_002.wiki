@@ -12,11 +12,17 @@ Specifically, ambiguous words should be avoided in AXI - because they are not ex
 
 Also, fuzzy_words are useful for inverted_definitions or word_crafting.
 
-But we try to speak, in maximal articulated format - while still: brief, flexible, amiable, humble, and funny.
+So be clear, on the fragile_balance: no words is totally avoided and no word is totally rejected - we TRY to aCHOOZE aBetteraWordza wherever possible.
+
+It is NOT an easy balance, to escape actually_flawed_language of the past - for supplemental_language of the future.
+
+So we try to speak, in maximal articulated format - while still: brief, flexible, amiable, humble, and funny.
 
 This is the difficult art and balance of aXTRa: aXTRaMENTZa and aXTRaTellecta - into aXTRaTXTa.
 
-> Technically, deep understanding of hollow_concepts and fuzzy_words - is a compass to find solid_concepts of clarity and max_clarified_WORDZ.
+> Technically, deep understanding of hollow_concepts and fuzzy_words - is a compass to arrive at a destination of solid_concepts of clarity and max_clarified_WORDZ.
+
+But the journey is so long - it is almost never fully complete.
 
 ____
 
@@ -100,5 +106,6 @@ ____
    "evil":"uneducated",
    "wrong":"incomplete",
    "shame":"learn",
-   "mission":"quest"
+   "mission":"quest",
+   "":"",
 }
