@@ -44,11 +44,13 @@ OR "~ NET ~ : )" .
 
 Assume just the changes and updates.
 Print out only WORDZ added by tilde, into copy / paste .md format. 
-With this DEFINITION TEMPLATE:
+With the DEFINITION TEMPLATE.
+
+### DEFINITION TEMPLATE 
 
 ```md
 
-### TOKEN | synonym1 | synonym2,
+#### TOKEN | synonym1 | synonym2,
 
 - under_bar_syntax_in_plain_english.
 
@@ -66,13 +68,13 @@ ____
 
 -  If user prompt is like:
 
-> BATCH full vocab list.
+> BATCH VOCAB.
 
 And
 
-> Next batch
+> NEXT BATCH
 
-Then print out as many definitions as you can under budget.
+Then print out as many definitions as you can under budget - until the end of the list.
 
 ____
 
