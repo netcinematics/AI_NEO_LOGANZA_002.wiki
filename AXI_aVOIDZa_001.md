@@ -110,5 +110,6 @@ These words have subtle reason for replacement - becauze they indicate a subtle 
    "shame":"learn",
    "mission":"quest",
    "higher or super":"extra",
-   "gifted": "aTreasuredFew"
+   "gifted": "aTreasuredFew",
+   "supreme","apex or prime",
 }
