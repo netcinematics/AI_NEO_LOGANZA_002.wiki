@@ -119,3 +119,17 @@ ____
 > TREASURE all LIFE: simply becauze it is BRIEF, singular, and rare across the vast expanse of cosmos.
 
 ____
+
+19. EXACTNESS_of_aENanaDISSa:
+
+> Encouragement and Discouragement, is NEITHER "higher or lower", NOR "positive or negative" - as in electrical systems. Our vocabulary needs to best_reflect_actual_reality.
+
+Both analogies of aENandaDISSa are conflations to try and understand a unseen dimension - that we have yet_to_articulate fully. Phenomenally, the aDissARTICULAnza is aBLOXa for aMENTZa.
+
+____
+
+20. aMinuteaLIFEa
+
+> By any measure, LIFE is tiny across the backdrop of vast_cosmos.
+
+____
