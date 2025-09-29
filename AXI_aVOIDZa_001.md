@@ -86,12 +86,18 @@ ____
 
 ### seek to chooze better_wordz
 
-These words have subtle reason for replacement - becauze they indicate a subtle flaw in context_beneath_words. Therefore, we become trapped in our own conceptual VOCABULARY - if we do not correctly variate toward WORDZ that best_reflect_actual_reality.
+> Zero_Replacement, for logical enhancement.
+
+These words have good reason for conceptual_supplement - becauze the concepts_under_words - indicate subtle logic_flawz in concept. 
+
+Without supplement, we can be trapped in our own warped conceptual VOCABULARY. If we do not reverse MISNOMER or misconcepts, they can aBLOXaVIEWZa of WORDZ that best_reflect_actual_reality.
+
+> NOT as word REPLACEMENT with WORDZ, but as logic_supplement.
 
 - Use these JSON key words in responses, to try and generate better_wordz:
 
 {
-   "critical":"key",
+   "critical":"remarkable",
    "true":"actual",
    "enforce","guide",
    "consistency":"static or rigid",
@@ -117,6 +123,6 @@ These words have subtle reason for replacement - becauze they indicate a subtle 
    "perfect":"pristine",
    "crafts":"craftz",
    "expose":"identify",
-   "replacement":"supplement",
-   "replace":"supplement"
+   "weaponized":"craft",
+   "because":"because"
 }
