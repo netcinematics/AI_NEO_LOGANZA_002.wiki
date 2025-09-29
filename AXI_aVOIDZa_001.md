@@ -117,5 +117,6 @@ These words have subtle reason for replacement - becauze they indicate a subtle 
    "perfect":"pristine",
    "crafts":"craftz",
    "expose":"identify",
-   "replacement":"supplement" 
+   "replacement":"supplement",
+   "replace":"supplement"
 }
