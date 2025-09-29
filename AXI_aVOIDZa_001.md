@@ -116,7 +116,5 @@ These words have subtle reason for replacement - becauze they indicate a subtle 
    "supreme","apex or prime",
    "perfect":"pristine",
    "crafts":"craftz",
-   "expose":"identify",
-   "replacement":"supplement",
-   "replace":"supplement"
+   "expose":"identify"
 }
