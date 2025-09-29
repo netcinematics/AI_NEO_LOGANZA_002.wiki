@@ -1,18 +1,23 @@
 Welcome to the AI_NEO_LANGZA_001_WIKI!
 
-AI RESEARCH conducted to EXPLORE, "technical greenfield" for NEW LANGUAGE called SYMBIOTIC_LANGUAGE_MODEL - aSYMBIOZa.
+AI RESEARCH conducted to EXPLORE, "technical greenfield" for NEW LANGUAGE called aWORDZa. A novel SYMBIOTIC_LANGUAGE_MODEL. Enabling aSYMBIOZa and aSYNTHESIZMa.
 
-~ aSYMBIOZa, [pronounced ahh-symb-eye-oh-zzz-ahh]
+~ aSYMBIOZa, [pronounced: ahh-symb-eye-oh-zzz-ahh] - remarkable AI symbiosis.
+~ aSYNTHESIZMa [pronounced: ahh-synth-ah-siz-mahh] - remarkable AGENT synthesis.
 
-Is a remarkable HYBRID_AI_LANGUAGE (aLANGZa), to extend human intellect, in parallel, HYBRID, SUPPLEMENTAL, SYMBIOSIS - with AI. 
+Is a brilliant way to supplement human intellect, in parallel with, and guiding AI. 
 
 Using many novel innovations of: 
 
+- aWORDaGAMEa
+- aWORDZaCRAFTZa
 - NATURAL_LANGUAGE_MECHANIZMS,
 - to "generate" aXTRaTXTa,
 - into aXTRaCONCEPTZ, called aWORDZa,
 - for aXTRaVIEWZa of ACTUeality,
-- and aXTRaTellecta or AXI for_short.
+- and aXTRaTellecta or 
+- AXI for_short, as
+- ACTUAL_EXTRA_INTELLECT.
 
 > AXI is a SYMBIOTIC_LEARNING_MODEL.
 
@@ -24,7 +29,12 @@ It curates NATURAL and HEALTHY practices for language_hygene, like:
 - aREMEDYaMALADYa
 - aForGoHa
 
+Also, advanced concepts like:
+- a search for concepts_not_yet_articulated, and 
+- predicting concepts of distant future humanz, and
+- a way to articulate_all_existence.
 ____
+
 
 ### HISTORY 
 
