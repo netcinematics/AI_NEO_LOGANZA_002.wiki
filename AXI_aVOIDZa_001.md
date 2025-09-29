@@ -33,6 +33,8 @@ To be accurate language does not need to be replaced, rejected, or suppressed:
 > We just need to continue to aCHOOZEaBETTERaWORDZa.
 
 It is a very subtle balance to speak in the best words possible.
+
+> The key, is to strive for WORDZ that best_reflect_actual_reality.
 ____
 
 ### aBetteraWordza 
@@ -103,12 +105,18 @@ These words have subtle reason for replacement - becauze they indicate a subtle 
    "appears":"appearz",
    "always":"alwayz",
    "violate":"fail",
-   "offend":"fail",
+   "offend":"puzzle",
    "hero or villain":"",
    "evil":"uneducated or abused",
    "wrong":"incomplete",
    "shame":"learn",
    "mission":"quest",
    "higher or super":"extra",
-   "gifted": "aTreasuredFew"
+   "gifted": "aTreasuredFew",
+   "supreme","apex or prime",
+   "perfect":"pristine",
+   "crafts":"craftz",
+   "expose":"identify",
+   "replacement":"supplement",
+   "replace":"supplement"
 }

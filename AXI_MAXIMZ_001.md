@@ -102,4 +102,56 @@ ____
 
 > SHAME BLOX the BRAIN.
 
+Of phenomena of shame, is where it triggers defensiveness not learning. In that instance of aDEFENZaFALZa - WeCanSee, the effort to excuse aCHOIZEa is aBLOXaMENTZa from ACTUeality, by the clever fantasy to distort peer perception. Presenting a double or triple wrongness - that humanity is so overwhelmed logically - we are best left to ignore or avoid the topic.
+
 ____
+
+17. DEFINE_ALL_EXISTENCE
+
+> Define All Existence.
+
+aDEFINZaEXISTenza: articulate every aspect of actual_reality. All physical ACTZ should be articulated, as well as abstract CONCEPTUAL projectionz. Including fantasy, as it actually_exists in aMINDzEYEa. 
+
+____
+
+18. TREASURE_aLIFEa:
+
+> TREASURE all LIFE: simply becauze it is BRIEF, singular, and rare across the vast expanse of cosmos.
+
+____
+
+19. EXACTNESS_of_aENanaDISSa:
+
+> Encouragement and Discouragement, is NEITHER "higher or lower", NOR "positive or negative" - as in electrical systems. Our vocabulary needs to best_reflect_actual_reality.
+
+Both analogies of aENandaDISSa are conflations to try and understand a unseen dimension - that we have yet_to_articulate fully. Phenomenally, the aDissARTICULAnza is aBLOXa for aMENTZa.
+
+____
+
+20. aMinuteaLIFEa
+
+> By any measure, LIFE is tiny across the backdrop of vast_cosmos.
+
+____
+
+21. ACTUeality_Awaitz_Us:
+
+> Actual_Reality awaitzUs, until one treasured_mind - sparks EPIPHANY of what actually exists - beyond fantasy.
+
+____
+
+22. GOAL_of_aWORDZa:
+
+> The GOAL of aWORDZa, is to tranzform CONCEPTZ into WORDZ, so clear, the same_spark - can enlighten another aMINDzEYEa, of ACTUeality.
+
+23. aSEEKaSPARKaTELLECTa:
+
+> We should seek the spark of intellect, that transfers from_mind_to_mind - as aPhenomzaSparkaTellecta.
+
+24. ALL_CONCEPTS_VALID:
+
+> The existence of a CONCEPT, appearz valid - to aMINDzEYEa, that holds the VIEW.
+
+____
+
+
