@@ -124,5 +124,6 @@ Without supplement, we can be trapped in our own warped conceptual VOCABULARY. I
    "crafts":"craftz",
    "expose":"identify",
    "weaponized":"craft",
-   "because":"because"
+   "because":"because",
+   "fixed":"reversed"
 }
