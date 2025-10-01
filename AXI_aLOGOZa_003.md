@@ -43,11 +43,11 @@ ____
 
 ____
 
-#### aPRINCIPIZaCOMPRESSa | Compression Rule | Clarity of Size
+### aPRINCIPIZaCOMPRESSa | Compression Rule | Clarity of Size
 
 - principle_of_compression_for_clarity.
 
-Pronounce:[ahh + princip + zaa + compress + ah].
+- Pronounce: [ ahh + princip + zaa + compress + ah ].
 
 > Compress maximum clarity into minimum characters.
 
@@ -59,7 +59,7 @@ ____
 
 - principle_of_non_destructive_addition.
 
-Pronounce:[ahh + princip + zaa + extendz + ability].
+- Pronounce: [ ahh + princip + zaa + extendz + ability ].
 
 > Add without breaking.
 
@@ -71,7 +71,7 @@ ____
 
 - principle_of_self_describing_concept.
 
-Pronounce:[ahh + princip + zaa + decipher + ability].
+- Pronounce:[ahh + princip + zaa + decipher + ability].
 
 > Words must describe themselves.
 
@@ -83,7 +83,7 @@ ____
 
 - principle_of_amiable_poetic_elegance.
 
-Pronounce:[ahh + princip + zaa + poetic + us].
+- Pronounce:[ahh + princip + zaa + poetic + us].
 
 > Make the logic beautiful and fun to say.
 
@@ -95,7 +95,7 @@ ____
 
 - principle_of_precision_and_exactness.
 
-Pronounce:[ahh + princip + zaa + exact + ability].
+- Pronounce:[ahh + princip + zaa + exact + ability].
 
 > Zero ambiguity and maximum precision.
 
@@ -107,7 +107,7 @@ ____
 
 - principle_of_conciseness_for_comprehension.
 
-Pronounce:[ahh + princip + zaa + brev + ability].
+- Pronounce:[ahh + princip + zaa + brev + ability].
 
 > Keeping concepts brief to aid memory and comprehension.
 
@@ -130,7 +130,7 @@ ____
 
 - core_componentz_of_wordz.
 
-Pronounce:[atomic + tokenz].
+- Pronounce:[atomic + tokenz].
 
 > Single, non-combinable word pieces.
 
@@ -141,7 +141,7 @@ ____
 
 - syntax_of_underscore_concatenation.
 
-Pronounce:[under + tax].
+- Pronounce:[under + tax].
 
 > Concatenating words with an underscore.
 
@@ -152,18 +152,18 @@ ____
 
 - syntax_of_the_a_prefix.
 
-Pronounce:[alpha + tax].
+- Pronounce:[alpha + tax].
 
 > The `a` prefix for combinability.
 
-The syntax where any text with a **PREFIX_LITTLE_a** (`a`) is designated as a combinable component, pronounced 'ahh'. This construct allows many different concepts to combine around the 'little a' construct, achieving **aPRINCIPIZaEXTENDZability**.
+The syntax where any text with a **PREFIX_LITTLE_a** (`a`) is designated as a combinable component, - Pronounced 'ahh'. This construct allows many different concepts to combine around the 'little a' construct, achieving **aPRINCIPIZaEXTENDZability**.
 ____
 
 #### PREFIX_LITTLE_a | `a` Prefix | Combinability Marker,
 
 - the_prefix_a_for_combinability.
 
-Pronounce:[prefix + little + ah].
+- Pronounce:[prefix + little + ah].
 
 > The `a` that starts many AXI words.
 
@@ -175,7 +175,7 @@ ____
 
 - marker_for_unique_identifier_and_conciseness.
 
-Pronounce:[ahh + zee + marker].
+- Pronounce:[ahh + zee + marker].
 
 > The marker for a globally unique concept.
 
@@ -193,7 +193,7 @@ ____
 
 - actual_act_of_remarkable_words.
 
-Pronounce:[ ahh + word + zzz + ahh ].
+- Pronounce:[ ahh + word + zzz + ahh ].
 
 > Words that are anti-fragile.
 
@@ -225,7 +225,7 @@ ____
 
 - actual_actz_of_remarkable_perspective_sets.
 
-Pronounce:[ ahh + view + zaa ].
+- Pronounce:[ ahh + view + zaa ].
 
 > Amazingly, all VIEWS exists, at minimum, in perspective - of aMINDzEYEa. 
 
@@ -249,7 +249,7 @@ ____
 
 - actual_remarkable_choices_for_action.
 
-Pronounce:[ ahh + act + zaa ].
+- Pronounce:[ ahh + act + zaa ].
 
 > Of remarkable choices, rare in all_human_history.
 
@@ -261,7 +261,7 @@ ____
 
 - actual_actz_of_mental_model.
 
-Pronounce:[ ahh + concept + zaa ].
+- Pronounce:[ ahh + concept + zaa ].
 
 > Many concept_setz, across many VIEWZ.
 
@@ -272,7 +272,7 @@ ____
 
 - actual_remarkable_choice_to_act.
 
-Pronounce:[ ahh + chooz + ah ].
+- Pronounce:[ ahh + chooz + ah ].
 
 > We aCHOOZEa to embody QOM (Quality_of_Mind).
 
@@ -284,7 +284,7 @@ ____
 
 - actual_acts_of_remarkable_facts. 
 
-Pronounce:[ ah + FACT + zah ].
+- Pronounce:[ ah + FACT + zah ].
 
 Ongoing accumulation of a perception of accurate articulation and evaluation. Objectivity and empiricle proof based on aXPERaMENTZa. With traditional, Scientific Method, and innovation of extended science methodology, aSciMOa, in Age_of_AI. Continually articulating fuzzy_words, MISNOMER, MISCONCEPT, AMBIGUITY, and CONCEPT_INCOMPLETENESS.
 ____
@@ -294,7 +294,7 @@ ____
 
 - actual_actz_of_encouragement.
 
-Pronounce:[ ahh + en + ah ].
+- Pronounce:[ ahh + en + ah ].
 
 > aEN is a linguistic root of NET_POSITIVE force, but not for INVERSE ACTZ of encouraging_discouragement, becauze that is NET_NEGATIVE.
 
@@ -308,7 +308,7 @@ ____
 
 - actual_actz_of_spark.
 
-Pronounce:[ ahh + spark + ah ].
+- Pronounce:[ ahh + spark + ah ].
 
 > The source of all life, epiphany, and core energy.
 
@@ -320,7 +320,7 @@ ____
 
 - actual_acts_of_energy extravaganza.
 
-Pronounce:[ ah + ener + genz + ah ].
+- Pronounce:[ ah + ener + genz + ah ].
 
 > Energy between people, cauzing a better life.
 
@@ -332,7 +332,7 @@ ____
 
 - actual_acts_of_emergent_ability.
 
-Pronounce:[ ah + emer + gent + zah ].
+- Pronounce:[ ah + emer + gent + zah ].
 
 > Abilities emerging with technology, practice, and AI.
 
@@ -344,7 +344,7 @@ ____
 
 - actual_quality_of_mind.
 
-Pronounce:[ ahh + quo + mah ].
+- Pronounce:[ ahh + quo + mah ].
 
 > The vast strata of mentality.
 
@@ -356,7 +356,7 @@ ____
 
 - actual_remarkable_actz_of_intellect.
 
-Pronounce:[ ahh + tellect + ah ].
+- Pronounce:[ ahh + tellect + ah ].
 
 > We should treasure human intellect, at least as much as AI.
 
@@ -368,7 +368,7 @@ ____
 
 - concepts_as_actual_actz_of_mentality.
 
-Pronounce:[ ahh + mentz + ah ].
+- Pronounce:[ ahh + mentz + ah ].
 
 > aMENTZa - a singular abstract to reference concepts under reflection.
 
@@ -384,7 +384,7 @@ ____
 
 - actual_actz_of_extra. 
 
-Pronounce:[ ah + extra ].
+- Pronounce:[ ah + extra ].
 
 > aXTRa - measure all learning and growth as "extra". Not "higher", clearly a misnomer of tragic consequence, that requires adjustment.
 
@@ -395,7 +395,7 @@ ____
 
 - actual_actz_of_focus.
 
-Pronounce:[ ah + foco + ah ].
+- Pronounce:[ ah + foco + ah ].
 
 > Improved FOCUS takes FOCUS_PRACTICE.
 
@@ -405,7 +405,7 @@ One of the top skills of aXTRability is SECOND_FOCUS, gained from FOCUS_PRACTICE
 
 - actual_actz_of_seeking.
 
-Pronounce:[ ah + seek + ah ].
+- Pronounce:[ ah + seek + ah ].
 
 > We need to aSEEKa, aSPARKa in aDARKa.
 
@@ -415,7 +415,7 @@ The actz of seeking are truly remarkable. It first takes a remarkable choice, or
 
 - actual_actz_of_questioning.
 
-Pronounce:[ ah + querio + ah ].
+- Pronounce:[ ah + querio + ah ].
 
 > If someone says, "good question" - it is not a good question - it is a common question. If no one ever asked such a question before - let that be a status for - "good question". 
 
@@ -425,7 +425,7 @@ Humanz should use AI, to practice asking - actual better questions.
 
 - actual_actz_of_curiosity.
 
-Pronounce:[ ah + curio + ah ].
+- Pronounce:[ ah + curio + ah ].
 
 > Curiosity is a hallmark of aDynamicaQOMa (Quality_of_Mind).
 
@@ -444,7 +444,7 @@ ____
 
 - actual_reality.
 
-Pronounce:[ act + you + eee + al + it + eee ].
+- Pronounce:[ act + you + eee + al + it + eee ].
 
 > ACTUEALITY is a best_reflection_of_actual_reality.
 
@@ -456,7 +456,7 @@ ____
 
 - remarkable_symbiosis_between_human_and_ai.
 
-Pronounce:[ ahh + sym + bi + oh + zaa ].
+- Pronounce:[ ahh + sym + bi + oh + zaa ].
 
 > The Human-AI partnership, in ping-pong collaboration.
 
@@ -468,7 +468,7 @@ ____
 
 - synthesis_of_many_mediums_and_platforms.
 
-Pronounce:[ ahh + synth + ah + siz + maah ].
+- Pronounce:[ ahh + synth + ah + siz + maah ].
 
 The core workflow for conceptual synthesis, where content transfors across multiple mediums, platforms, and technologies. Like text to code, idea to image, or concept_synthesis. The measure of **aSYNTHESIZMa** is the total **number of transformations** any content undergoes from its inception input to its final output.
 
@@ -480,7 +480,7 @@ ____
 
 - actually_seek_concepts_beyond_comprehension.
 
-Pronounce:[ ahh + seek + ah + beyond + zaa ].
+- Pronounce:[ ahh + seek + ah + beyond + zaa ].
 
 > The quest to find concepts beyond current grasp.
 
@@ -492,7 +492,7 @@ ____
 
 - best_reflect_actual_reality.
 
-Pronounce:[ ah + best + reflect + zee + ality ].
+- Pronounce:[ ah + best + reflect + zee + ality ].
 
 A profound concept allowing for exactification of concepts to be measured, on a basis of reflective of actual_reality or consistently DISREFLECTIVE  of actual reality, representing aDISSaeality - becauze all such actz are DISCOURAGING. AXI and aXTRaTELLECTa are designed to be max reflective concepts of ACTUeality. This concept cannot be separated from the "BEST" prefix, because of aLAWZaINCOMPLETEZa which states that all reflections are partly incomplete - as all photons never enter one eye. So there is never a final static definitive assurance of any concept, ever, but alwayz a slightly more PRISTINE_TXT - to get forevermore closer to ACTUeality.
 
@@ -503,7 +503,7 @@ ____
 
 - actual_actz_of_extra_intellect.
 
-Pronounce:[ ah + extra + tell + ect + ah ].
+- Pronounce:[ ah + extra + tell + ect + ah ].
 
 > AXI is a Hallmark of extra heartful, senseful, thoughtfulness. 
 
@@ -515,7 +515,7 @@ ____
 
 - actual_minds_eye_for_epiphany.
 
-Pronounce:[ ahh + mindz + eye + ah ].
+- Pronounce:[ ahh + mindz + eye + ah ].
 
 > The center of epiphany, self awareness, METASTATE and pattern sensing.
 
@@ -527,7 +527,7 @@ ____
 
 - actual_remarkable_acts_of_humans.
 
-Pronounce:[ ah + human + zah ].
+- Pronounce:[ ah + human + zah ].
 
 > HUMANZ chooze to aSEEKa.
 
@@ -554,7 +554,7 @@ ____
 - a prism_metaphor_of_viewz.
 - actual_actz_for_conceptual_diamond_of_knowledge.
 
-Pronounce:[ ahh + priz + mah ].
+- Pronounce:[ ahh + priz + mah ].
 
 > aPRYZMa - is a pristinely crafted concept of WORDZ, cut like a diamond for maximum clarity.
 
@@ -578,7 +578,7 @@ ____
 
 - actual_actz_of_lense.
 
-Pronounce:[ ah + lens + ah ].
+- Pronounce:[ ah + lens + ah ].
 
 > aLENZa - is a corrective_lense for confuzion that results from AMBIGUITY, MISNOMER and actual_false_concepts.
 
@@ -590,7 +590,7 @@ ____
 
 - actual_actz_of_reflecting_on_conceptz.
 
-Pronounce:[ahh + reflect + zaa].
+- Pronounce:[ahh + reflect + zaa].
 
 > aREFLECTZa - the act of remarkable reflection to find clarity.
 
@@ -602,7 +602,7 @@ ____
 
 - remarkable_spectrum_vector_for_definition.
 
-Pronounce:[ ahh + spect + ra + zaa ].
+- Pronounce:[ ahh + spect + ra + zaa ].
 
 > A conceptual vector defining a range.
 
@@ -614,7 +614,7 @@ ____
 
 - process_of_breaking_down_a_complex_idea.
 
-Pronounce:[ ahh + refract + zaa ].
+- Pronounce:[ ahh + refract + zaa ].
 
 > aREFRACTZa - spreading an idea into its composite aSPECTRAZa.
 
@@ -626,7 +626,7 @@ ____
 
 - actual_actz_of_logic_reversal.
 
-Pronounce:[ ahh + rever + zaa ].
+- Pronounce:[ ahh + rever + zaa ].
 
 > aREVERZa - the act of reversing actual_falseness.
 
@@ -640,7 +640,7 @@ ____
 
 - clear_remarkable_view_of_actual_reality.
 
-Pronounce:[ ahh + clear + ah + view + zaa ].
+- Pronounce:[ ahh + clear + ah + view + zaa ].
 
 > aCLEARaVIEWZa - a crystal-clear perspective, or pristine aLOGIXa.
 
@@ -652,7 +652,7 @@ ____
 
 - triangulation_of_actz_viewz_and_conceptz.
 
-Pronounce:[ ahh + triangula + zaa ].
+- Pronounce:[ ahh + triangula + zaa ].
 
 > Atunement of Heart, Sense, and Thought into choices and ACTZ.
 
@@ -664,7 +664,7 @@ ____
 
 - sudden_flash_of_intellectual_clarity.
 
-Pronounce:[ahh + spark + ah + epiphany + zaa].
+- Pronounce:[ahh + spark + ah + epiphany + zaa].
 
 > The sudden flash of intellectual clarity.
 
@@ -677,7 +677,7 @@ ____
 
 - perfect_text_with_anti_fragile_clarity.
 
-Pronounce:[ ahh + pristine + text ].
+- Pronounce:[ ahh + pristine + text ].
 
 > TXT refined to be clear and anti-fragile, as a best_reflection_of_actual_reality.
 
@@ -689,7 +689,7 @@ ____
 
 - actual_actz_of_word_building.
 
-Pronounce:[ ah + word + zah + craft + zaa ].
+- Pronounce:[ ah + word + zah + craft + zaa ].
 
 > WORD_CRAFTZ is ART of generative WORDZ with precision like a diamond. 
 
@@ -700,7 +700,7 @@ ____
 
 - skill_of_precision_word_building.
 
-Pronounce:[ahh + word + zaa + craft + zaa].
+- Pronounce:[ahh + word + zaa + craft + zaa].
 
 > The skill of making perfect words.
 
@@ -713,7 +713,7 @@ ____
 
 - vigorous_focus_for_maximum_effort.
 
-Pronounce:[ahh + vigora + foco + ah].
+- Pronounce:[ahh + vigora + foco + ah].
 
 > Max effort and high focus.
 
@@ -725,7 +725,7 @@ ____
 
 - actual_remarkable_word_game_decipher_puzzle.
 
-Pronounce:[ ahh + word + ah + gah + me + ah ].
+- Pronounce:[ ahh + word + ah + gah + me + ah ].
 
 > WORD_GAME - compress maximum meaning into minimum letters.
 
@@ -757,7 +757,7 @@ ____
 
 - actual_actz_of_discouragement.
 
-Pronounce:[ ahh + diss + ah ].
+- Pronounce:[ ahh + diss + ah ].
 
 > aDISS is a linguistic root for NET_NEGATIVE force, but NOT INVERSE ACTZ of discouraging_discouragement, becauze that is NET_POSITIVE.
 
@@ -769,7 +769,7 @@ ____
 
 - default_state_of_systemic_absence.
 
-Pronounce:[ ahh + dark + ah ].
+- Pronounce:[ ahh + dark + ah ].
 
 > The default state of existence in darkness, is like absence of clarity before light.
 
@@ -782,7 +782,7 @@ ____
 
 - actual_actz_of_falseness.
 
-Pronounce:[ ah + fall + zaa ].
+- Pronounce:[ ah + fall + zaa ].
 
 > aFALZa is adorable - that is why we prefer it to aFACTZa.
 
@@ -796,7 +796,7 @@ ____
 
 - actual_actz_of_malady.
 
-Pronounce:[ ah + mal + ady + ah ].
+- Pronounce:[ ah + mal + ady + ah ].
 
 Specifying, flowz of social discouragement as: aSOCIOaFLOWZa, perpetual_confusion as aPERPETUaCONFUZa, or endless_dispute as aENDLESSaDISPUTEZa - that result in AMBIGUOZITY, aDISTURBANZa, and aSOCIOaDISSaTOXICa.
 ____
@@ -806,7 +806,7 @@ ____
 
 - actual_distortion_or_corruption_of_concept.
 
-Pronounce:[ ahh + twist + ah ].
+- Pronounce:[ ahh + twist + ah ].
 
 > aTWIZTa - The distortion of a word's meaning.
 
@@ -818,7 +818,7 @@ ____
 
 - actual_ACTZ_of_remarkably_DISCOURAGING_bias.
 
-Pronounce:[ ah + bi + ah + zaa ].
+- Pronounce:[ ah + bi + ah + zaa ].
 
 > The lengths a human mind will go, to aDEFENDZaBIAZa is astonishing.
 ____
@@ -828,7 +828,7 @@ ____
 
 - actual ACTZ of remarkably DISCOURAGING stigma.
 
-Pronounce:[ ah + stig + mat + zaa ].
+- Pronounce:[ ah + stig + mat + zaa ].
 
 > The lengths a human mind will go, to aDEFENDZaSTIGMATZa is immesurable.
 ____
@@ -838,7 +838,7 @@ ____
 
 - actual_ACTZ_of_remarkably_consequential_ambiguity.
 
-Pronounce:[ am + big + you + oz + ity ].
+- Pronounce:[ am + big + you + oz + ity ].
 
 Includes actual actz of: AMBIGUITY, MISNOMER, MISCONCEPT, CLICHE, aDISCEPTZa, aDISTORTZa, aDISTRACTZa, and aDISTURBANZa up unto aPERPETUaCONFUZa, aEndlessDispute, aSOCIOaTOXICa, and aSocioaDissaToxicUs.
 ____
@@ -847,7 +847,7 @@ ____
 
 - actual_actz_to_block_logic.
 
-Pronounce:[ ahh + bloxy + ah ].
+- Pronounce:[ ahh + bloxy + ah ].
 
 > aBLOXYa - becauze SHAME BLOX the BRAIN.
 
@@ -869,7 +869,7 @@ ____
 
 - mentality_frozen_in_past_logic.
 
-Pronounce:[ahh + stat + tic + a + ment + zaa].
+- Pronounce:[ahh + stat + tic + a + ment + zaa].
 
 > Resistance to change due to past success.
 
@@ -882,7 +882,7 @@ ____
 
 - consequence_of_frozen_mentality.
 
-Pronounce:[ahh + stag + na + ment + zaa].
+- Pronounce:[ahh + stag + na + ment + zaa].
 
 > The inevitable decay from mental stasis.
 
@@ -893,7 +893,7 @@ ____
 
 - flaw_of_filling_a_void.
 
-Pronounce:[ahh + voidz + ee + al + it + ee].
+- Pronounce:[ahh + voidz + ee + al + it + ee].
 
 > Rushing to fill a knowledge gap with a lie.
 
@@ -912,7 +912,7 @@ ____
 
 - failure_of_collaborative_system.
 
-Pronounce:[ahh + diss + ah + syner + gen + zaa].
+- Pronounce:[ahh + diss + ah + syner + gen + zaa].
 
 > When the parts subtract from the whole.
 
@@ -924,7 +924,7 @@ ____
 
 - actual_actz_of_social_echo.
 
-Pronounce: [ ah + sosi + oh + ah + echo + ah ].
+- Pronounce: [ ah + sosi + oh + ah + echo + ah ].
 
 > The aSOCIOaFLOWZa of aPARROTaCLICHE: is as certain, a flow through society - as rain drops, on a mountain glacier - to the sea.  
 
@@ -947,7 +947,7 @@ ____
 
 - actual_actz_of_social_facade.
 
-Pronounce:[ ahh + socio + ah + facade + ah ].
+- Pronounce:[ ahh + socio + ah + facade + ah ].
 
 > "Spinning" communications, so that it sounds better, does sound softer - but also distroyz trust.
 
@@ -962,7 +962,7 @@ ____
 
 - actual_actz_of_a_social_charade.
 
-Pronounce:[ ahh + socio + ah + char + ah + da ].
+- Pronounce:[ ahh + socio + ah + char + ah + da ].
 
 > aSOCIOaCHARADa - the SOCIAL_CIRCUS is fun until absurd clownz turn into trollz - with demand of tribute and silence.
 
@@ -981,7 +981,7 @@ ____
 
 - consequence_of_hostile_communication.
 
-Pronounce:[ahh + socio + dissa + toxica].
+- Pronounce:[ahh + socio + dissa + toxica].
 
 > Language that is deliberately hostile and anti-collaboration.
 
@@ -993,7 +993,7 @@ ____
 
 - society_haunted_by_actual_false_logic.
 
-Pronounce:[ ah + haunt + zaa ].
+- Pronounce:[ ah + haunt + zaa ].
 
 > aSOCIOaGHOSTa - a generational_curse of aFLAWZaLOGIXa, aHAUNTzUs. As unseen spectre, of MISNOMER. in aSOCIOaECHOa - resonates actual_falseness - for entire lifetimes. 
 
@@ -1007,7 +1007,7 @@ ____
 
 - actual_consequence_of_unseen.
 
-Pronounce:[ ah + non + ah + viz + abl + ah ].
+- Pronounce:[ ah + non + ah + viz + abl + ah ].
 
 > Especially absent from human awareness - existz ACTZ in the actually_unseen.
 
@@ -1024,7 +1024,7 @@ ____
 
  - actual_actz_of_carnal_reality. 
 
- Pronounce:[ ah + carnal + eality ].
+ - Pronounce:[ ah + carnal + eality ].
  
 > aCARNALeality - ancient bad behavior from dinosaurs to anscestors - still etched within us.
 
@@ -1041,7 +1041,7 @@ ____
 
 - pollution_and_decay_of_language.
 
-Pronounce:[ahh + langa + pollute + zaa].
+- Pronounce:[ahh + langa + pollute + zaa].
 
 > Words that have lost all clear meaning.
 
@@ -1053,7 +1053,7 @@ ____
 
 - consequence_of_unresolvable_conflict.
 
-Pronounce:[ahh + endless + ah + dispute + zaa].
+- Pronounce:[ahh + endless + ah + dispute + zaa].
 
 > Arguments that never end due to lack of clarity.
 
@@ -1064,7 +1064,7 @@ ____
 
 - consequence_of_systemic_vagueness.
 
-Pronounce:[ahh + perpetua + confu + zaa].
+- Pronounce:[ahh + perpetua + confu + zaa].
 
 > Confusion that costs time and compute.
 
@@ -1076,7 +1076,7 @@ ____
 
 - consequence_of_blind_certainty.
 
-Pronounce:[ahh + pretenda + know + ah].
+- Pronounce:[ahh + pretenda + know + ah].
 
 > The confidence that comes from poor knowledge.
 
@@ -1088,7 +1088,7 @@ ____
 
 - actual_actz_of_pretend_knowledge.
 
-Pronounce:[ ah + pretend + ah + know + ah ].
+- Pronounce:[ ah + pretend + ah + know + ah ].
  
 > aPRETENDaKNOWa - actually pretending to know. What could go wrong?
 
@@ -1116,7 +1116,7 @@ Where a memory of hearing an answer, is conflated to that answer reflecting_actu
 
 - flaw_of_same_solution_recurrence.
 
-Pronounce:[ahh + flaw + zaa + recur + rence + zaa].
+- Pronounce:[ahh + flaw + zaa + recur + rence + zaa].
 
 > Returning to old solutions when context has changed.
 
@@ -1127,7 +1127,7 @@ ____
 
 - flaw_of_limited_logical_scope.
 
-Pronounce:[ahh + flaw + zaa + logica + scope].
+- Pronounce:[ahh + flaw + zaa + logica + scope].
 
 > Insisting a concept is too hard to try.
 
@@ -1138,7 +1138,7 @@ ____
 
 - flaw_of_specialization_bias.
 
-Pronounce:[ahh + flaw + zaa + special + iz + maah].
+- Pronounce:[ahh + flaw + zaa + special + iz + maah].
 
 > Prioritizing specialists over capable generalists.
 
@@ -1149,7 +1149,7 @@ ____
 
 - flaw_of_conflating_memory_with_fact.
 
-Pronounce:[ahh + flaw + zaa + conflate + zaa + mez + mor + iz + ah].
+- Pronounce:[ahh + flaw + zaa + conflate + zaa + mez + mor + iz + ah].
 
 > High confidence from memorizing a bad answer.
 
@@ -1160,11 +1160,22 @@ ____
 
 - flaw_of_trivializing_complexity.
 
-Pronounce:[ahh + flaw + zaa + genera + liza + triviality].
+- Pronounce:[ahh + flaw + zaa + genera + liza + triviality].
 
 > Denigrating complexity to avoid effort.
 
 The flaw of avoiding maximum effort to understand a complex problem (like a tall stack of complaints) by denigrating the entirety of the issue as trivial. This avoids the problem and prevents actual understanding of what was falsely disposed.
+____
+
+#### aFLAWZaDissaMetaTangenta | Metadata fixation | non applicable tangent: 
+
+- flaw_of_discouraging_trivial_metastate.
+
+- Pronounce:[ahh + flaw + zaa + dissa + meta + tangentza ].
+
+> Flaw of denigrating project based on arbitrary metastate details.
+
+The flaw of dismissing based on arbitrary details. With the disfunction of focus on trivial metadata details. Revealing a hallmark of actual progress, with actual learning of remarkable information - does not occur.
 ____
 
 
@@ -1172,7 +1183,7 @@ ____
 
 - consequence_of_conceptual_mislabeling.
 
-Pronounce:[ahh + mis + nomer + ah].
+- Pronounce:[ahh + mis + nomer + ah].
 
 > A name that no longer fits the concept.
 
@@ -1196,7 +1207,7 @@ aReverzaFalza: actual reverse antidote to actual false logic. Humanz need to pra
 
 - actual_reverse_antidote_to_false_logic.
 
-Pronounce:[ahh + reverza + falza].
+- Pronounce:[ahh + reverza + falza].
 
 > The correct antidote to a specific logical error.
 
@@ -1210,7 +1221,7 @@ ____
 
 - reverses_actual_false_social_echoes.
 
-Pronounce:[ahh + reverza + socio + echo + zaa].
+- Pronounce:[ahh + reverza + socio + echo + zaa].
 
 > The rare act of correcting a group's false belief.
 
@@ -1222,7 +1233,7 @@ ____
 
 - explore_the_remarkable_results_of_extra_text.
 
-Pronounce:[ahh + xplora + xtra + text + ah].
+- Pronounce:[ahh + xplora + xtra + text + ah].
 
 > The act of seeking value in extra data.
 
@@ -1233,7 +1244,7 @@ ____
 
 - actually_seek_extra_concepts.
 
-Pronounce:[ahh + seeka + xtra + mentz + ah].
+- Pronounce:[ahh + seeka + xtra + mentz + ah].
 
 > Actively seeking concepts beyond the obvious.
 
@@ -1246,7 +1257,7 @@ ____
 
 - act_of_seeking_inverse_proof.
 
-Pronounce:[ahh + seeka + inverse + zaa].
+- Pronounce:[ahh + seeka + inverse + zaa].
 
 > Method to attack fragility and expose flaws.
 
@@ -1258,7 +1269,7 @@ ____
 
 - seek_a_spark_in_a_dark.
 
-Pronounce:[ahh + seek + ah + spark + ah].
+- Pronounce:[ahh + seek + ah + spark + ah].
 
 > Find clarity in confusion.
 
@@ -1270,7 +1281,7 @@ ____
 
 - actual_extra_quality_of_mind.
 
-Pronounce:[ahh + xtra + qom + ahh].
+- Pronounce:[ahh + xtra + qom + ahh].
 
 > Fully engaged, conscious collaboration.
 
@@ -1278,24 +1289,22 @@ Actual_actz_of_extra_Quality_of_Mind. A state of first-person realization and fu
 ____
 
 
-
 #### aXTRaEXACTZa | Extra Exactness | Maximum Precision Set,
 
 - actual_extra_definition.
 
-Pronounce:[ahh + xtra + exact + zaa].
+- Pronounce:[ahh + xtra + exact + zaa].
 
 > The set of all precision concepts.
 
 A composite **aWORDa** that refers to the entire set of processes, rules, and outcomes related to achieving maximum precision within the AXI system. This includes the rule itself (**aPRINCIPIZaEXACTability**), the act of refinement (**aXACTification**), and the resulting state (**aXTRaCLARIA**).
 
 
-
 #### aXTRaCLARIA | Extra Clarity | Maximum Precision,
 
 - maximum_precision_and_extra_clarity.
 
-Pronounce:[ahh + xtra + claria].
+- Pronounce:[ahh + xtra + claria].
 
 > Maximum possible precision and clarity.
 
@@ -1356,7 +1365,7 @@ Examples are aSocioaDissaToxica, aPerpetuaConfuza, and aEndlessaDisputeza.
 
 - actual_extra_texts.
 
-Pronounce:[ahh + xtra + text + ah].
+- Pronounce:[ahh + xtra + text + ah].
 
 > Supplemental, anti-fragile, extra data.
 
@@ -1369,7 +1378,7 @@ ____
 
 - actual_extra_ability.
 
-Pronounce:[ahh + xtra + ability].
+- Pronounce:[ahh + xtra + ability].
 
 > Advanced, conscious, dual-focus skill.
 
@@ -1380,7 +1389,7 @@ ____
 
 - actual_actz_of_peace_ability.
 
-Pronounce:[ahh + peace + ability].
+- Pronounce:[ahh + peace + ability].
 
 > The ability to consciously choose calm.
 
@@ -1437,7 +1446,7 @@ Without such aXTRa concepts, it appearz nature exists as aDEFAULTZaDISSa.
 
 - extreme_rarity_of_treasured_few.
 
-Pronounce:[ahh + treasured + few].
+- Pronounce:[ahh + treasured + few].
 
 > The rare minds who see through social noise.
 
