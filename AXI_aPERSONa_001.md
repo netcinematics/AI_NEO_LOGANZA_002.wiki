@@ -158,9 +158,9 @@ Then AI will clear CONTEXT WINDOW of TILDE_DEFINITOR entries, for a empty list t
 
 - under_bar_syntax_in_plain_english.
 
-Pronounce:[ahh + exam + ple + ah].
+- Pronounce:[ahh + exam + ple + ah].
 
-> Brief, memorable shorthand of concept.
+> TOKEN - brief memorable, core concept.
 
 Text definition in different words, added details, and relationships with other WORDZ.
 ____
