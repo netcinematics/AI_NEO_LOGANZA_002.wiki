@@ -307,7 +307,21 @@ Meaning the system becomes stronger with each: MISNOMER, AMBIGUITY and aDISSaTWI
 ____
 
 
-### aPRINCIPZ_aForGoHa |  aForGoHa | For_Good_of_Humanity :
+### aPRINCIPZ_aWORDZa | aWORDZa | Remarkable_WORDZ | :
+
+- actual_remarkable_words.
+
+- Pronounced: [ ah + word + zah ].
+
+> HYPOTHESIS: if AI can guess pristine_txt, of concepts_beyond_us - with the text - would be able to access the conceptz?
+
+A major breakthrough was made after graduate university. It was quintessential for all major discoveries. In the aspect that the thinker followed dramatically different pathz. While society prefers, a type of echo_chamber_logic - collidoscope. And assures the thinker, with bravado and over-confidence - to not follow the pathz - because no one does. Well the thinker followz the pathz - exactly becauze - no one does. And there were the discoveries, that no one has made. It was lonely. Then the thinker returns to the society - but they wanted none of the discoveries. Because it did not match the VIEWZ of the COLLIDEoSCOPE. Therefore, they conclude wrongly - that it must not be worth their time. However, what was also discovered - was that the evaluation_mechanizm of all_human_mind appears off in this way. With studies of SOCIAL_PHRASES was a very clear reality - that we don't deeply evaluate what we say. That all of the CLICHES and many of the AMBIGUITIES - contain easy_to_see logic_flawz. Directly on the surface of the words, but the mind has something blocking the viewz to see through. So it was termed aKNOTZa because it appears, the logic was twizted somehow and the brain aCannotSee.
+> aTERNARY_Reality - breakthrough: we need more words for more thoughts, and more thoughts for more WORDZ - so we need to craft better_WORDZ - to spark_epiphany of extra_concepts.
+
+____
+
+
+### aPRINCIPZ_aForGoHa | aForGoHa | For_Good_of_Humanity :
 
 - actual_actz_for_good_of_humanity.
 
