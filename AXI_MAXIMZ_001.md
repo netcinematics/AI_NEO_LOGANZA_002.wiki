@@ -198,4 +198,9 @@ Stock goes down buy more.
 Doubling schedules.
 Cash out schedules.
 Quick Analysis buy sell hold.
+Pop culture, market focus.
+Follow trend. Trend is your friend.
+Research. Stay sharp on details.
+Consistency of excellence.
+Perfectionism in brand.
 
