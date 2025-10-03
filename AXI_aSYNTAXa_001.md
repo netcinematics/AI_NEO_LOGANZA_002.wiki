@@ -81,7 +81,7 @@ Both types: supplement and detriment, language patterns, metriculate through soc
 
 As UNSEEN_aerosol of aDISSa, results in aPERPETUaCONFUZa and aEndlessaDisputeza in METASTATE. 
 
-Expressly aForGOHa, aWORDZa is aREMEDYaMALADYa for confuzion, illuzion, dilluzion, misnomer, misconception and the resulting aSOCIOaDISSaTOXICa.
+Expressly aForGOHa, aWORDZa is aREMEDYaMALADYa for confuzion, illuzion, dilluzion, misnomer, misconception, ambiguozity, aDisturbanza, aPERPETUaCONFUZa, aENLESSaDISPUTEZa and any resulting aSOCIOaDISSaTOXICa.
 
 ____
 
@@ -354,11 +354,7 @@ Emphasize aSelfaDESCRIPTability. People should be able to logically guess what a
 
 Not just from the perspective of vanity versus humility, but for functionality - for the concept meaning to never twist beneath the words!
 
-Because if meaning is polluted, the logic can't be untwizted - we gotta add new WORDZ.
 
-> The big problem with ambiguous_naming is that it promotes ambiguous_meanings!
-
-All WORDZ should be reflective of what they actually are!
 
 To avoid aDISSa_aTwizta of concept_beneath_words. Becauze it is DISCOURAGING when people twist the meaning of words - to no longer mean what they used to mean!
 

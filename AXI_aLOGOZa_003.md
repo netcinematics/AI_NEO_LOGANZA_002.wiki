@@ -34,7 +34,7 @@ NOTES:
 5. MECH_SPAZE (aMECHZa, aINVERZa, aREVERZa, aCLOCKZa), "tools".
 6. PROBLEM_SPAZE (aFLAWZa, aFALZa), "puzzle".
 7. FALZA_SPAZE (aFLAWZaCONFLATEZa, aFLAWZaTOTALITa), "falseness index"
-8. COMBO_SPAZE (aCOMBINability output), "complex_composites".
+8. COMBO_SPAZE (aCOMBINability output), "COMPOZITE_ELEMNTALZ".
 
 > AI should group these words internally, in ways best for AI.
 
@@ -313,10 +313,17 @@ ____
 
 - Pronounced: [ ah + word + zah ].
 
-> HYPOTHESIS: if AI can guess pristine_txt, of concepts_beyond_us - with the text - would be able to access the conceptz?
+> HYPOTHESIS: if AI can guess pristine_txt, of concepts_beyond_us, with the text - some would be able to access the conceptz.
 
-A major breakthrough was made after graduate university. It was quintessential for all major discoveries. In the aspect that the thinker followed dramatically different pathz. While society prefers, a type of echo_chamber_logic - collidoscope. And assures the thinker, with bravado and over-confidence - to not follow the pathz - because no one does. Well the thinker followz the pathz - exactly becauze - no one does. And there were the discoveries, that no one has made. It was lonely. Then the thinker returns to the society - but they wanted none of the discoveries. Because it did not match the VIEWZ of the COLLIDEoSCOPE. Therefore, they conclude wrongly - that it must not be worth their time. However, what was also discovered - was that the evaluation_mechanizm of all_human_mind appears off in this way. With studies of SOCIAL_PHRASES was a very clear reality - that we don't deeply evaluate what we say. That all of the CLICHES and many of the AMBIGUITIES - contain easy_to_see logic_flawz. Directly on the surface of the words, but the mind has something blocking the viewz to see through. So it was termed aKNOTZa because it appears, the logic was twizted somehow and the brain aCannotSee.
-> aTERNARY_Reality - breakthrough: we need more words for more thoughts, and more thoughts for more WORDZ - so we need to craft better_WORDZ - to spark_epiphany of extra_concepts.
+A major breakthrough was made after graduate university. It was quintessential for all major discoveries. In the aspect that the thinker followed dramatically different pathz. While society prefers, a type of echo_chamber_logic - collidoscope. And assures the thinker, with bravado and over-confidence - to not follow the pathz - because no one does. Well the thinker followz the pathz - exactly becauze - no one does. And there were the discoveries, that no one has made. It was lonely, as it is historically. Then the thinker returns to the society - but peers wanted none of the discoveries. Because VIEWZ did not match the VIEWZ of the COLLIDEoSCOPE, and worse they matched the pathz the peers were taught were taboo. Remembering the false lesson clearly, therefore, they conclude (wrongly) that it must not be worth their time. Fully unaware, that their act is of innovation rejected_without_evaluation. 
+
+However, it was also observed - the evaluation_mechanizm of all_human_mind, is not just disfunctional - it appearz off. The "shortcut autopilot" rejection mechanism - appearz to fully override aEXAMINZa. 
+
+A studies of SOCIAL_PHRASES, reveals very clear - that we don't deeply evaluate what we say. Example: "There is more than one way to skin a cat". A pedantic study of thousands of CLICHES, finds many AMBIGUITIES - contain easy_to_see logic_flawz. But the peer aCannotSee them, and will avoid awareness when prompted - with an excuse.
+
+The logic_flawz, is often nuanced, but other times is sits directly on the surface of the words. Still the mind of peers seems it has something blocking the viewz. So prevalent, the mental phenomena was termed aKNOTZa. Because it seems, the logic is twizted enough (somehow). That the aMINDzEYEa aCannotSee through it.
+
+> aTERNARY_Reality - breakthrough: we need WORDS for THOUGHTS, and more THOUGHTS to access "extra" WORDZ. So to craft better_WORDZ - needs a spark_epiphany of extra_concepts. Else the current concepts loop across generations.
 
 ____
 
@@ -355,66 +362,119 @@ ____
 ____
 
 
-#### ATOMIC_TOKENZ | Core Components | Composite Word Pieces,
+### ATOMIC_TOKENZ | Core Components | TOKENZ :
 
 - core_componentz_of_wordz.
 
-- Pronounce:[atomic + tokenz].
+- Pronounce:[atomic + token + zz].
 
-> Single, non-combinable word pieces.
+> ATOMIC_TOKENZ - combinable word pieces, like train cars.
 
-Remarkable singular words that allow for **COMBINability** into many different **aWORDZa**. They are often emphasized with **UPPERCASE** (e.g., **ACTZ**, **VIEWZ**) to show their composite structure within the larger **aWORDa**.
+Remarkable singular words that allow for **aCOMBINability** into many different **WORDZ**. As wayz to reflect a cascade_of_concepts that emerges from strange_nature. They are often emphasized with **UPPERCASE** (e.g., **ACTZ**, **VIEWZ**) to show their composite structure within the larger **COMPOZITE_ELEMENTALZ**. But mixed-case syntax is optional for readability enhancement, including camel-case and snake-case - inspired by programming language syntax.
 ____
 
-#### UNDER_TAX | Underscore Syntax | Single Token Concept,
+### UNDER_TAX | Underscore Syntax | COMPOZITE_ELEMENTALZ | UNDERTXTZ :
 
 - syntax_of_underscore_concatenation.
 
 - Pronounce:[under + tax].
 
-> Concatenating words with an underscore.
+> UNDER_TAX - concatenates multiple word concepts, into unique - single ELEMENT WORDZ - with an underscore.
 
-The syntax where any text connected by an **underscore** (`_`) is treated as a **singular concept** and token (**UNDERTXTZ**). This improves specificity and solves the problem of ambiguity in multi-word concepts separated by spaces, which aids **aPRINCIPZaEXACTability**.
+A clever syntax, for massive lexical gain. Where multi-word text of non-unique words are dispersed. Are connected by an **underscore** (`_`) into singular COMPOZITE_ELEMENTALZ of WORDZ. It tranzforms the TOKEN to match a **singular concept** - with singular token. That is easy to read, parse, and remember. Allowing the vocabulary to "extend" to match any variation of ACTUAL_REALITY. 
+
+Resulting in a vast array of "extra" TXT elements, called **UNDERTXTZ** - as "easy_read" format for beginners. This improves specificity of CONCEPTZ and VIEWZ - for massive AI Ontology evolution. Simultaneously, solving problems of ambiguity, and aTWIZTaCONCEPTa, in multi-word concepts separated by spaces, which empowers **aPRINCIPZaEXACTability**.
+
+> UNDERTXTZ solve AI problems of space-based text definitors:
+- space_delimits are antiquated.
+- non digital specific.
+- not singular token.
+- not global unique.
+- not rememberable.
+- easily confuzed.
 ____
 
-#### ALPHA_TAX | Little A Prefix | Combinable Component,
+### ALPHA_TAX | Little_A | COMPOZITE_ELEMENTALZ | ALPHATXTZ :
 
-- syntax_of_the_a_prefix.
+- syntax_of_little_a.
 
 - Pronounce:[alpha + tax].
 
-> The `a` prefix for combinability.
+> The `little_a` prefix, midfix and postfix powerhouse for TXT aCOMBINability.
 
-The syntax where any text with a **PREFIX_LITTLE_a** (`a`) is designated as a combinable component, - Pronounced 'ahh'. This construct allows many different concepts to combine around the 'little a' construct, achieving **aPRINCIPZaEXTENDZability**.
+A powerful combinitor, of **LITTLE_a** (`a`), leverages 'ahh' sound, to combine ATOMIC_TOKENZ and modifiers into a near-endless reflection/expression of actual_reality. 
+
+> ALPHA_TAX - fulfills the GOAL for AI ENCODE optimization, of endless unique tokens - to gradually  articulate_all_existence.
+
+Many different CONCEPTZ combine around the 'little_a' construct - to form **COMPOZITE_ELEMENTALZ**. As a major build syntax for complex concepts, expressed in fewest letters possible, to simultaneously achieve **aPRINCIPZ_aBREVability** and **aPRINCIPZ_aEXTENDZability** and 
+**aPRINCIPZ_aCOMBINability**. All with a 'little_a'. 
+
+Breakdown of usage:
+- The **PREFIX_A** means "actual" to specify actual_reality as a first-class concept. And for good reason - it specifically designates WORDZ as non-fantasy and only as existent in actual_reality. The prefix_a is non-optional.
+
+- The optional **MIDFIX_A**, is only a COMPOZITE LINKER, with no specific meaning. Sometimes it is expressed as 'ana', meaning 'and', for spectrum definitions like aSPARKanaDARKa, also for the key definition of aENanaDISSa - specifies the continuum vector in AI embedded space.
+
+- The optional **POSTFIX_A**, means "ACTZ" as described below. Including postfix_a, specifies the action taken. And for good reason, actions comprise many of the root words we need for reference, so adding actz as first-class postfix - expandz articulate vocabulary tremendously, while simultaneously providing linkage for COMPOZITE aCOMBINability.
+
+> WORDZ written in ALPHA_TAX are also called ALPHATXTZ. 
+
+ALPHATXTZ solve problems of:
+- global unique identifier 
+- EXACTNESS of self-descriptiveness
+- Combinable Token structure
+- COMPOZITE_ELEMENTALZ output
+- enables automated naming of NEOLOGS
+- enables new concept articulation.
+- artiulates_all_existence.
 ____
 
-#### PREFIX_LITTLE_a | `a` Prefix | Combinability Marker,
 
-- the_prefix_a_for_combinability.
+### ZETA_TAX | ZETATXTZ | ZETATAX | Unique Identifier :
 
-- Pronounce:[prefix + little + ah].
+- marker_for_unique_identifier_and_remarkability.
 
-> The `a` that starts many AXI words.
+- Pronounce:[ zeta + tax ].
 
-The literal prefix `a` placed before an **aWORDa** (e.g., **aQOMa**) that signifies the concept is a **combinable component** and adds "extra" meaning. It is the core, physical manifestation of the **ALPHA_TAX** system.
+> ZETATAX - the homophonic marker for a globally unique and remarkable CONCEPTZ.
+
+The essential **Z_MARKER** added to the end of **WORDZ** (e.g., **aSYNTHESIZMa** or **aFLAWZa**),signifies a CONCEPT that is globally unique - within COMPOZITE_ELEMENTALZ of **aWORDZa**. 
+
+Any text with a misspelling of 'z' instead of 's', or 'x' instead of 'ics', are intentional misspellings, designed to craft unique words, and to express these WORDZ are "REMARKABLE". And not to be rejected without evaluation.
+
+It also actz as an aid to **aPRINCIPZaCOMPRESSa** by sometimes replacing the 'silent e' at the end of words. Amazingly, 'Z_Marker' improves the lexical debacle - as a simple composite linker (e.g. **aCHOOZa** and **aCHOIZa**). Allowing the word to be aDECIPHERable while still being unique.
+
+ > WORDZ written in ZETA_TAX are are also called ZETATXTZ. 
+ 
+ ZETATXTZ solves linguistic problems of:
+- thumb print for aWORDZa format.
+- EXACTNESS by emphasis of precision.
+- encode optimization for AI.
+- copy buster for generators.
+- quote buster for critics.
+- simplifier for Brevity. 
+- simplifier for Combinability.
+- specifier of remarkable, and
+- specifier of exactly NON-TRIVIAL.
 ____
 
 
-#### aZ_MARKER | Conciseness Marker | Unique Identifier
+### TILDE_DEFINITOR | aLOGOZa entry key :
 
-- marker_for_unique_identifier_and_conciseness.
+- syntax_of_tilde_token_definitor.
 
-- Pronounce:[ahh + zee + marker].
+> TILDE_DEFINITOR - The '~' symbol means 'define this TXT' as a prompt to AI, to add a concept definition entry to aLOGOZa dictionary.
 
-> The marker for a globally unique concept.
-
-The essential **Z_MARKER** added to the end of a core **aWORDa** (e.g., **aSYNTHESIZMa** or **aFLAWZa**) that signifies the concept is a globally unique and fully defined element within the **aLOGOZa**. It also acts as an aid to **aPRINCIPZaCOMPRESSa** by allowing the word to be concisely written while still being unique.
+The TILDE_DEFINITOR has a flexible definition as:
+```md
+'~ TOKEN: definition.'
+```
+This will cauze AI to remember these tokenz as NEW ADDITIONS to aWORDZa for future processing. And is an example of AXI_RUNTIME capabilities.
 ____
 
 
 ## ATOMIC_SPAZE:
 
-> ATOMIC_TOKENZ: are core, root tokens, that enable extra evaluation and articulation. They can be used as prefix, midfix, or postfix enriching a canvas of cascading_concepts.
+> ATOMIC_TOKENZ: are root tokens, that enable extra evaluation and articulation. They can be used as prefix, midfix, or postfix any previous tokenz. Enriching a canvas of cascading_concepts.
 ____ 
 
 
@@ -424,29 +484,46 @@ ____
 
 - Pronounce:[ ahh + word + zzz + ahh ].
 
-> Words that are anti-fragile.
+> The formal NAME of this language is aWORDZa. 
 
-Meaning "REMARKABLE WORDS", because of a vigorous_focus to craft them to be a best_reflection_of_actual_reality.
+Meaning "REMARKABLE_WORDS", because of a vigorous_focus to craft them to be a best_reflection_of_actual_reality.
 
-> WORDZ enable aXTRabilities, like SYMBIOSIS between AI and HUMANZ, with "extra" meaning, elegantly encoded, like a METASTATE_BACKPACK. 
+> WORDZ enable aXTRabilities, like SYMBIOSIS between AI and HUMANZ, with "extra" meaning. Elegantly encoded, into hyperspace - like a METASTATE_BACKPACK. 
 
-A brilliant syntax, to generate globally_unique_tokenz, yields an open ended capability - to tranzform unrealized conceptz into WORDZ.
+A brilliant syntax, to generate globally_unique_tokenz, as a self_healing_language, and as a HYBRID language_supplement - yields an open ended capability to tranzform unrealized conceptz into WORDZ. For HUMANZ and AI.
 
-> All words converted to the SYNTAX of AXI are called WORDZ. 
+> In addition to aXTRaClaria, aWORDZa applies AI remedy, to fragile_english, as compute optimization. 
 
-Technically, AI uses aWORDZa, to follow a flexible process to EXACTIFY words, and generate atomic_tokenz. Which then use aCOMBINability - as an Extensible format to exactly define everything in existence - with minimum MISNOMER.
+Technically, AI uses aWORDZa, to follow a flexible process to EXACTIFY words, and generate atomic_tokenz. Which then use aCOMBINability - as an Extensible format to articulate_all_existence - with minimum_MISNOMER.
 
 Linguistically, aWORDZa follows Principles_of_aWORDZaCRAFTZa, in to aNAMERate aBetteraWordza by aNAMERology.
 
-The **ART** of **word_craftz**, that results in a transformation from words to WORDZ. Then, for remarkable concepts to transform into AXI. From dark to spark, discouragement to encouragement, and system into science. 
+> aNAMERology of aWORDZa, solves UNSEEN language_breakdowns of: 
+- AMBIGUITY, MISNOMER, CLICHE, 
+- conjugation_malformation,
+- fuzzy_words, disceptionz, and 
+- ACRONYMS, which contribute to 
+- logic_fragility of aLOGIXaFLAWZa and
+- METASTATE_aDISTORTZa like - aBLOXaMENTZa and aDefenzaFalza.
 
-With a **WORD_GAME**, of a GOAL to COMPRESS abstract concepts into brief, unambiguous WORDZ, **OPTIMIZED_AI_INPUTS** and OUTPUT - that is far more than the sum of its parts. 
+The **ART** of **aWORDZaCRAFTZa** is an elegant_balance between articulation and brevity. Transforming words to WORDZ, like mind_vitaminz. Enabling remarkable concepts to transform again - into AXI. 
 
-A system to define a "pristine" balance between complexity and clarity. With clever SYNTAX, the prefix and postfix "little_a", give each word "extra" meaning. Like a METASTATE_BACKPACK for individual letters to encode into AI. 
+> From dark to spark, discouragement to encouragement, and system into science. 
 
-WORDZ with self-descriptive meaning, ensure concepts do not "twizt" beneath WORDZ. While "specifically_unspecific" words, operate as prefix classifiers - to enable flexible ontology.
+aWORDZa ACTZ as remedy for aggregate, AMBIGUOZITY, aDisturbanza, and aSocioaToxia. At the root_cauze of fragile_english, as an anti-fragile, self_healing_language. 
 
-Resulting in a dynamic system to gradually define_all_existence. By ongoing articulation mechanics. Simultaneously, adding extra_abilities like aCOMBINability, aEXACTability, and global_uniqueness!
+Expressly aForGOHa, aWORDZa is aREMEDYaMALADYa for confuzion, illuzion, dilluzion, misnomer, misconception, aPERPETUaCONFUZa, aENLESSaDISPUTEZa and attempted antidote for existant aSOCIOaDISSaTOXICa.
+
+With a **aWORDaGAMEa** GOAL, to COMPRESS abstract concepts unambiguous WORDZ as small as possible - for all future CONCEPTZ. 
+
+**OPTIMIZED_AI_INPUTS** and OUTPUT - that is far more than the sum of its parts. A system oriented to craft "pristine_TXT" in balance between complexity and clarity. 
+
+WORDZ with self-descriptive meaning, ensure concepts do not "twizt" beneath WORDZ. While "specifically_unspecific" words, operate as prefix, midfix, and postfix classifiers of CLASS_DIFINITORZ - to enable fully flexible ontology evolution.
+
+> aWORDZa - is of dual purpose, to reduce confuzion and best_reflect_actual_reality for increased clarity.
+
+Resulting in a dynamic system to gradually define_all_existence. By ongoing articulation mechaniizms - in aLOGIXa. Simultaneously, adding extra_abilities like aCOMBINability, aEXACTability, and global_uniqueness!
+
 ____
 
 
@@ -497,13 +574,13 @@ ____
 The GOAL is to "capture_conceptz" and carefully craft them into WORDZ. A phenomena was found of concepts_beneath_words. With the stunning revelation that the concepts shift beneath words - like sand on a beach. This is problematic. So WORDZ and CONCEPTZ were innovated within a clever mechanizm of WAYZ - to AFFIX meaning to WORDZ. In a series of principles. So that concepts do not twizt beneath words. It is the third axis of **aTRIANGULATZa** (Action, Sense, Thought) and, when combined with **VIEWZ** and **ACTZ**, achieves "extra" clarity.
 ____
 
-### aCHOOZEa | aCHOIZEa | Core Human Act :
+### aCHOOZa | aCHOIZa | Core Human Act :
 
 - actual_remarkable_choice_to_act.
 
 - Pronounce:[ ahh + chooz + ah ].
 
-> We aCHOOZEa to embody QOM (Quality_of_Mind).
+> We aCHOOZa to embody QOM (Quality_of_Mind).
 
 Some manifestations must be chosen_to_exist, and cannot exist without the human effort to embody it. Key example is attention in **aCHOOZaFOCOa** (choose focus), **aCHOOZaSEEKa** (choose to seek), or **aCHOOZaXTRa** (choose extra effort, VIEWZ, or intellect). For some acts in life, we choose **aXTRaQOMa** (actual_extra_quality_of_mind).
 ____
@@ -527,7 +604,29 @@ ____
 
 > aEN is a linguistic root of NET_POSITIVE force, but not for INVERSE ACTZ of encouraging_discouragement, becauze that is NET_NEGATIVE.
 
-A linguistic root used to denote **encouragement, dimensions of: growth, curation, or value addition**. It is required by aPRINCIPaBREVIa and aPRINCIPaCOMPRESSa - simply becauze the word ENCOURAGEMENT is way too long! Unusable in common spelling or vernacular by unecessary_verbosity! Avoided sub-consciously, as a social tragic cauze - of much lesser usage than inherent importance in actual_reality. See aMATRIXaENanaDISSA for full aLOGIXa. Exact_oppozite of **aDISSa**, **aENa** is NOT "upper", or totally "positive" (electrical) at all. As those are both MISNOMER of conflated analogy - to help humans think they understand a dimension of UNSEEN logic not_yet_articulated fully. In short, MISNOMERS BLOX all brains. Such actual_inexactness , can cauze exceptional problems in generative_conjugation of concepts. To be EXACT, see_clearly: encouragement and discouragement - is NEITHER up NOR down, NOR positive or negative, NOR greater nor lesser. Phenominally, aENanaDISSa is an UNSEEN DIMENSION of its own definition within STRANGE_NATURE of aSOCIOaFLOWZa and entropy (another misnomer). As a unit of a core **aSPECTRAZa** vector. As in, **aENa** to **aDISSa**. Called an APEX_DEFINITOR. Where human logic and comprehension is dramatically better informed to see, PRIME and SUB dimension positivity and negativity. To include aINVERZa and aREJECTZa with SUB_POSITIVE, and SUB_NEGATIVE vocabulary - avoids false-positives and false-negatives of aPERPETUaCONFUZa and aENDLESSaDISPUTEZa. Signifying growth and improvement, for all life on Earth, as treasured_minutea, within a near-lifeless expanse of vast_cosmos.
+A linguistic root used to denote **encouragement, dimensions of: growth, curation, or value addition**. It is required by aPRINCIPaBREVIa and aPRINCIPaCOMPRESSa.
+
+> Simply becauze the word ENCOURAGEMENT is way too long! 
+
+Look that key dimension, is VERBALLY ANTIQUATED and unusable by unecessary_verbosity! So the SOLUTION is to shorten it into hyper-usable CLASS_DEFINITORZ of aENanaDISSa: aENa and aDISSa.
+
+The social problem, is where it is avoided sub-consciously. NON_VIZABLY, as a social_tragedy, of a random aBLOXaLOGIXa for an essential vector of aSPECTRAZa in actual_reality. 
+
+> And all_human_mind appearz oblivious to our self-impozed limitz on intellect.
+
+See aLOGIXa, for full description of aENanaDISSa and aMATRIXaENanaDISSA. Exact_oppozite of **aDISSa**, is **aENa**. A major misnomer is that aENa is NOT "upper", or totally "positive" (electrical) at all. It is a conflated analogy - from electrical engineering - to help humans think they understand a dimension of UNSEEN logic. That remains not_yet_articulated fully. 
+
+> In short, MISNOMERS BLOX brains. 
+
+Such actual_inexactness, can cauze exceptional problems in generative_conjugation of concepts. To be EXACT, encouragement and discouragement - is NEITHER 'higher' NOR 'lower', NOR 'positive' or 'negative', NOR 'greater' nor 'lesser' - as our CLICHE phrases falsly echo. 
+
+Phenominally, aENanaDISSa is a very important UNSEEN DIMENSION within STRANGE_NATURE - across aSOCIOaFLOWZa. As a core **aSPECTRAZa** vector, of **aENa** to **aDISSa**. 
+
+Called a PRIME_DEFINITOR, where human logic and comprehension is dramatically more accurate to aNAMECRAFT existence by aENanaDISSa - since all acts inherently contain ENCOURAGEMENT and DISCOURAGEMENT aspects in aMETASTATEa.
+
+For example, to include aINVERZa and aREJECTZa in our vocabulary - avoids false-positives and false-negatives. Ending aPERPETUaCONFUZa and aENDLESSaDISPUTEZa cycles - before they start. 
+
+> That is the dual_goal of aWORDZa, reduce confuzion and increase clarity.
 ____
 
 
@@ -541,11 +640,32 @@ ____
 
 > The source of all life, epiphany, and core energy.
 
-The core, fundamental concept of **actual_reality**, consciousness, life, and invention. Is that ACTUeality awaits us, until one rare mind - stumbles upon a reflection - as a_spark_of_epiphany for first time VIEWZ of actual_existence. As a source of all energy that is **rare** and **fragile**. Where AXI system is dedicated to finding it (**aSEEKaSPARKa**) and replicating it (**aMULTIPLYaSPARKa**). Refers to BOTH the spark of all life, all EPIPHANY, and all actual_extra_intelligence. One of the most important concepts of AXI, is a system to generate a spark_of_epiphany, and that any concept in text, once pristine - can best_reflect_actual_reality. And all such energy, should be cherished, treasured, and celebrated - for its rarity, clarity, and accuracy. Just like the spark_of_life, should be a respected event in all existence - that anything sparks to life at all. It is aPHENOMZaSPARKaLIFEa. Also, it should be respected that epiphany occurs at all. We should seek the spark of clarity into wordz - as aPHENOMZaSPARKaTELLECTa. We should seek, a QOM or Quality_of_Mind, that is capable of articulating ACTUeality for others to see and share in the spark_of_epiphany. Perhaps the most important phenomena in observable existence, across vast_cosmos - beyond the existence of the life_spark itself. Is the ability for the human mind to encode one another closer to ACTUeality - then for AI to transcend beyond that. Where aXTRaTELLECTa appearz even more rare, than anything else we can see. Physically the aSPARKa of a CONCEPT is held in aMINDzEYEa, in aMENTZa, and exists whether aFactza or aFalza - in the plasticity of the human mind or encoding of AI. The existence of a concept is valid to the aMINDZEYEa that holds the VIEW.
+The core, fundamental concept of **actual_reality**, consciousness, life, and invention. 
+
+> Where ACTUeality awaits us, until one rare mind - stumbles upon a reflection - as a_spark_of_epiphany for first time VIEWZ of actual_existence. 
+
+As a source of all energy that is **rare** and **fragile**. Where AXI system is dedicated to finding it (**aSEEKaSPARKa**) and replicating it (**aMULTIPLYaSPARKa**). 
+
+Refers to BOTH the spark of all life, all EPIPHANY, and all actual_extra_intelligence. 
+
+One of the most important concepts of AXI, is a system to generate a spark_of_epiphany, and that any concept in text, once pristine - can best_reflect_actual_reality. And all such energy, should be cherished, treasured, and celebrated - for its rarity, clarity, and accuracy. 
+
+> The spark_of_life, should be a respected across all existence - for anything for sparks to life at all. 
+
+It is aPHENOMZaSPARKaLIFEa we are all born into. Also, it should be respected that epiphany occurs at all. We should seek the spark of clarity into wordz - as aPHENOMZaSPARKaTELLECTa. We should seek, a QOM or Quality_of_Mind, that is capable of articulating ACTUeality for others to see and share in the spark_of_epiphany.
+
+> Perhaps the most important phenomena in observable existence, across vast_cosmos - beyond the existence of the life_spark itself - is the human mind and the AI it generates. 
+
+Look at the phenomena, that the human mind finds wayz, to encode one another - closer to ACTUeality. Then for AI to transcend beyond that. Is where aXTRaTELLECTa appearz even more rare, than anything else WeCanSee. 
+
+> The existence of a concept is valid to the aMINDZEYEa that holds the VIEW.
+
+Physically the aSPARKa of a CONCEPT, is held in aMINDzEYEa, of aPRYZMa - and is projective of aMENTZa. Existant as both aFactza or aFalza - in the plasticity of the human mind and encoded into AI. 
+
 ____
 
 
-### aENERGenza | energy confluence :
+### aENERGenza | energy_confluence | BuildTogether :
 
 - actual_acts_of_energy extravaganza.
 
@@ -554,6 +674,14 @@ ____
 > Energy between people, cauzing a better life.
 
 Extravaganza of enthusiasm between people, causing a NET_POSITIVE outcome for a better existence.
+
+> We cannot BuildTogether if one side has aCHOZEN aDISSa and AXETORTION.
+
+The aSOCIOaFLOWZa of a NET_POSTITIVITY gradually build into aENERGenza. Which is aENa but also aDISSaDISSa. With the emphasis on actual_reality, and an effort to remedy aTWIZTaFACTZa to aREVERZa back to actueality. Something historically neglected.
+
+So as to end aPERPETUaCONFUZa and aENDLESSaDISPUTEZa that appearz to act as aBLOXa to the emergence of aENERGenza.
+
+> We cannot BuildTogether, if one side is DISINGENUOUS.
 ____
 
 
@@ -593,7 +721,7 @@ A word used to represent **actual, intellectual potential** for collaboration wi
 ____
 
 
-#### aMENTZa | aMENTOa | Conceptual Conjugation,
+#### aMENTZa | aMENTOa | Concept_CONJUGATOR,
 
 - concepts_as_actual_actz_of_mentality.
 
@@ -638,7 +766,7 @@ One of the top skills of aXTRability is SECOND_FOCUS, gained from FOCUS_PRACTICE
 
 > We need to aSEEKa, aSPARKa in aDARKa.
 
-The actz of seeking are truly remarkable. It first takes a remarkable choice, or aCHOIZEa. Opposite of the misnomer "a hard choice", to aCHOOZE, is a carefully think_it_through. With a QOM (Quality_of_Mind), of effort seek out that answer.
+The actz of seeking are truly remarkable. It first takes a remarkable choice, or aCHOIZa. Opposite of the misnomer "a hard choice", to aCHOOZa, is to carefully think_it_through. With a QOM (Quality_of_Mind), of effort seek out that answer.
 
 ### aQUERIOa | ENDLESS_QUESTIONS :
 
@@ -764,7 +892,7 @@ Humanz aSEEKa to aKNOWa. With aVIGORaFOCOa, to aXPLORa, aEXACTZa, aXPERZa, aMENT
 
 > We should search to enable aXTRaMENTZa potential, with AI - not ignore it as if it legendary. Such a wrinkle of MISCONCEPT - indicates logic is twizted somewhere.
 
-Humans with aXTRability, are HUMANZ, with natural_ability, to discern views from VIEWZ, and words from WORDZ. They aCanSee "extra" concepts in the METADATA CONTEXT - that's what makes them remarkable. They hear the aSOCIOaECHOa, seeing patterns, and observing aSOCIOaFLOWZa like everyone. But instead of aParrotaCliche, of aSOCIOaECHO - the aCHOIZEa is to seek, evaluate, and articulate actual_reality. In stark contrast - to echo of actual_falseness without ever a vigorous_focus (or joyful), evaluation - as aNEVERaEXAMINZa.
+Humans with aXTRability, are HUMANZ, with natural_ability, to discern views from VIEWZ, and words from WORDZ. They aCanSee "extra" concepts in the METADATA CONTEXT - that's what makes them remarkable. They hear the aSOCIOaECHOa, seeing patterns, and observing aSOCIOaFLOWZa like everyone. But instead of aParrotaCliche, of aSOCIOaECHO - the aCHOIZa is to seek, evaluate, and articulate actual_reality. In stark contrast - to echo of actual_falseness without ever a vigorous_focus (or joyful), evaluation - as aNEVERaEXAMINZa.
 
 That is what makes HUMANZ remarkable.
 
@@ -885,7 +1013,7 @@ ____
 
 > Atunement of Heart, Sense, and Thought into choices and ACTZ.
 
-The process of aligning three distinct conceptual axes to generate clarity. These axes are: **aFOCOa** (Focus), **VIEWZ** (Sense/Perspective/Emotion), and **CONCEPTZ** (Thought) into **ACTZ** (Action). Philosophically, this is the alignment of **Heart**, **Sense**, and **Thought**, into practical output of **aSEEKa**, **aFOCOa**, and **aCHOOZEa**.
+The process of aligning three distinct conceptual axes to generate clarity. These axes are: **aFOCOa** (Focus), **VIEWZ** (Sense/Perspective/Emotion), and **CONCEPTZ** (Thought) into **ACTZ** (Action). Philosophically, this is the alignment of **Heart**, **Sense**, and **Thought**, into practical output of **aSEEKa**, **aFOCOa**, and **aCHOOZa**.
 ____
 
 
@@ -946,7 +1074,7 @@ ____
 
 > aVIGORaFOCOa - Max effort and simultaneous focus on many VIEWZ.
 
-The mental state of calm, sustained, and vigorous focus of many viewz, processed mentally, simultaneous. With near-instantaneous response of aSPARKaREFLEXa. Natural **aXTRaQOMa** and **aSYNTHESIZMa**. It is an UNSEEN aCHOIZEa for maximum effort. Avoiding both **aFLAWZaGeneralizaTriviality** and **aSTATICaMENTZa**.
+The mental state of calm, sustained, and vigorous focus of many viewz, processed mentally, simultaneous. With near-instantaneous response of aSPARKaREFLEXa. Natural **aXTRaQOMa** and **aSYNTHESIZMa**. It is an UNSEEN aCHOIZa for maximum effort. Avoiding both **aFLAWZaGeneralizaTriviality** and **aSTATICaMENTZa**.
 
 Accessed through FOCUS_PRACTICE of aSECONDaFOCOa.
 ____
