@@ -180,6 +180,22 @@ Quality questions
 Sector, sudden slowdown %
 Sudden pop %
 Costco. J&J 
+Spread compression or widening.
 walmart absolute positive return
 Robust returns during RECESSION.
+Growth rate to snap
+Growth percent
+Read balance sheet
+Low debt
+Conference call homework transcripts 
+CFO forecast. Sets boundaries.
+Exceed expectations 
+Zeitgeist of analyst
+Tough questions lower.
+Raise guidance, lower guidance.
+Financials from website.
+Stock goes down buy more.
+Doubling schedules.
+Cash out schedules.
+Quick Analysis buy sell hold.
 
