@@ -159,3 +159,27 @@ Tcm low signal
 
 Reset codes.
 
+
+AI tools reflexivity
+
+Charts
+Percent after shutdown rate cut
+Mean return
+Probably performance 
+Data mining
+TGT charts
+Market edge
+Highlight dislocations
+Market trends
+Notification of events
+Persona
+Accuracy, best breed data sources
+Transparency of source
+Quality questions
+6 12 month horizon 
+Sector, sudden slowdown %
+Sudden pop %
+Costco. J&J 
+walmart absolute positive return
+Robust returns during RECESSION.
+
