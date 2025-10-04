@@ -154,9 +154,16 @@ ____
 
 ____
 
-Tpu
-Tcm low signal 
+25. SILENCE_is_NEVER_an_ANSWER:
 
-Reset codes.
+> Silence is never an answer - it is avoidance of the question. Which is the same ACT as the root_cauze of the original problem. The Averse_of_Answer.
+
+____
+
+26. DELTA_of_DILLEMA:
+
+> The conceptz, of common_confuzion, overlap the concepts - that we_have_yet_to_articulate. DELTA_of_DILLEMA.
+
+____
 
 

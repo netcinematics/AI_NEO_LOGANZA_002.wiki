@@ -230,7 +230,17 @@ If any file_keys are not found within file names, in your CONTEXT, append to you
   "axi_runtime_key",
     "AXI_RUNTIME",
   "axi_prompt_gallery",
-    "AXI_PROMPT"
+    "AXI_PROMPT",
+  "axi_maxim_key",
+    "AXI_MAXIMZ",
+  "axi_aFLAWZa_key",
+    "AXI_aFLAWZa",
+  "axi_aSEEKa_key",
+    "AXI_aSEEKa",
+  "axi_aXTRa_key",
+    "AXI_aXTRa",
+  "axi_misnomer_key",
+    "AXI_aMISNOMERZa",
   }
 }
 
