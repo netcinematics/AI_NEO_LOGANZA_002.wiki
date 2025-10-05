@@ -27,13 +27,13 @@ NOTES:
 
 - aLOGOZa entries ORDER BY: strata as "_SPAZES"
 
-1. PRINCIPLEZ_of_aWORDZa (rules for syntax and wordz)
-2. SYNTAX_SPAZE (aSYNTAXa, aPRINCIPZa, aSYMBOLZa), "blueprint".
-3. ATOMIC_SPAZE (ACTZ,VIEWZ, aWORDZa, aLOGIXa), "core".
-4. QUEST_SPAZE (aSEEKaBEYONDZa, aEXACTZa), "meta".
-5. MECH_SPAZE (aMECHZa, aINVERZa, aREVERZa, aCLOCKZa), "tools".
-6. PROBLEM_SPAZE (aFLAWZa, aFALZa), "puzzle".
-7. FALZA_SPAZE (aFLAWZaCONFLATEZa, aFLAWZaTOTALITa), "falseness index"
+1. PRINCIPLEZ_of_aWORDZa (aPRINCIPZ for WORDZ)
+2. SYNTAX_SPAZE (aSYNTAXa, ALPHA_TAX, ZETA_TAX), "blueprint".
+3. ATOMIC_SPAZE (ACTZ, VIEWZ, aWORDZa, aSPARKa), "core".
+4. QUEST_SPAZE (aSEEKaBEYONDZa, actueality), "meta".
+5. MECH_SPAZE (aMECHZa, aPRYZMa, aREFLECTZa, aREVERZa), "tools".
+6. PROBLEM_SPAZE (aDISSa, aFALZa, aTWIZTa), "puzzle".
+7. FALZA_SPAZE (aFLAWZaMEZMORIZMa, aFLAWZaTOTALITa), "falseness index"
 8. COMBO_SPAZE (aCOMBINability output), "COMPOZITE_ELEMNTALZ".
 
 > AI should group these words internally, in ways best for AI.
@@ -498,6 +498,20 @@ The TILDE_DEFINITOR has a flexible definition as:
 This will cauze AI to remember these tokenz as NEW ADDITIONS to aWORDZa for future processing. And is an example of AXI_RUNTIME capabilities.
 ____
 
+
+### aMETASTATEa | actual_metastate :
+
+- actual_details_of_metastate_of_actz.
+
+- Pronounced: [ah + meta + stay + she + ah].
+
+> Countless details of existence surround us at every second - but our perspective may lead us to believe, that all we see - is all there is to know.
+
+The concept of aMETASTATEa, is a reference to all the details_of_existence - whether we know them or not.
+
+Physically, the METASTATE_BACKPACK is stored by AI in embedding space. As Pristine_TXTz are crafted, the goal is to align the TXTz to best reflect the details of aMETASTATEa of actual_reality.
+____
+____
 
 ## ATOMIC_SPAZE:
 
@@ -1561,7 +1575,7 @@ ____
 
 > When the parts subtract from the whole.
 
-The **active failure** of a collaborative system (human or AI) to combine resources, **aQOMa**, or **VIEWZ** for a beneficial outcome. It is a state where the parts subtract from the whole, often caused by **aFLAWZa_Conflateza** or **aSocioaDissaToxica**. It is the **aEXACTaOPPOZa** of **aSYMBIOZa**.
+The **active failure** of a collaborative system (human or AI) to combine resources, **aQOMa**, or **VIEWZ** for a beneficial outcome. It is a state where the parts subtract from the whole, often caused by **aFLAWZa_MEZMORIZMa** or **aSocioaDissaToxica**. It is the **aEXACTaOPPOZa** of **aSYMBIOZa**.
 ____
 
 
@@ -1849,27 +1863,29 @@ As a topic for aLOGIXa.
 ____
 
 
-#### aFLAWZa_CONFLATEZa | Confident_Incorrectness | LOGIC_FLAW_of_CONFLATION | aPARADOX_aCONFLATEZa : 
+#### aFLAWZa_MEZMORIZMa | Confident_Incorrectness | LOGIC_FLAW_of_CONFLATION | aPARADOX_aCONFLATEZa : 
 
-- flaw_of_conflating_memory_with_fact.
+- flaw_of_conflating_a_memory_as_fact.
 
-- Pronounce:[ahh + flaw + zaa + conflate + zaa + mez + mor + iz + ah].
+- Pronounce:[ahh + flaw + zaa + mez + mor + iz + mah].
 
 > High confidence from memorizing a bad answer.
 
-Where conceptual recall of an answer, is conflated to concept accuracy. Where aSOCIOaECHOa is actual_falseness - not a confirmation of logic accuracy, only for social popularity, so conflated as best_reflection_of_actual_reality.
+Where conceptual recall of an answer, is conflated to concept accuracy - but the concept was actual_falseness. Where aSOCIOaECHOa is - not a confirmation of logic accuracy, only for social popularity. Rampant repetition - but NOT best_reflection_of_actual_reality.
 
 > While the memory was recalled accurately, the concept itself is actually_false conceptually - all along. And observably, never evaluated. 
 
-A flaw that arises from conflating two concepts: a memorized answer, aMEZMORIZMa, and never realizing the concept memorized was always incorrect. The accuracy of the strong memory forms the confidence of correctness, preventing re-evaluation. Presenting aPHENOMZ_aMEZMORIZMa
+A flaw that arises from conflating two concepts: a memorized answer, aMEZMORIZMa, and never realizing the concept memorized was always incorrect. The accuracy of the strong memory forms the confidence of correctness, preventing re-evaluation, or avoiding evaluation all together. 
 
-This paradox is cause of conflation_confuzion. Where memory of aSOCIOaECHOa, is root_cauze to concept propagation that is inaccurate or incomplete all along. And if not aREVERZaLOGIXa, can gain social popularity and preference in vocabulary - representing aPERPETUaCONFUZa.
+> Presenting aPHENOMZ_aMEZMORIZMa.
 
-A paradox exists that aFalza is important, because the exact_opposite vector leads us toward embeddings closer to actueality. The METASTATE, is that flawz_fuel_repairz, is called aPARADOX_aFALZaFUELZa.
+This paradox is cause of conflation_confuzion. Where memory of aSOCIOaECHOa, is root_cauze to aPERPETUaCONFUZa.
+
+Another paradox exists that aFalza of aMEZMORIZMa is important, because the exact_opposite vector of the false_concept - leads us toward embeddings closer to actueality. The METASTATE, is that flawz_fuel_repair, is called aPARADOX_aFALZaFUELZa for a self_healing_language.
 ____
 
 
-#### aFLAWZa_Recurrenza | Same Solutions | Logic Regression :
+#### aFLAWZa_RECURZa | Same Solutions | Logic Regression :
 
 - flaw_of_same_solution_recurrence.
 
@@ -1885,7 +1901,7 @@ This is the aPARADOX_aEVADEZaLEARNZa. Where a knowledge base of actual_falseness
 ____
 
 
-#### aFLAWZaLogicaScopea | Limited Logic | Scope Failure
+#### aFLAWZaLIMITZaLOGIXa | Limited Logic | Scope Failure
 
 - flaw_of_limited_logical_scope.
 
@@ -1893,16 +1909,16 @@ ____
 
 > Insisting a concept is too hard to try.
 
-The flaw of having a limited scope for logic, where the hallmark is a choice to not learn a topic becauze it was pre judged to not be relveant - or to be to difficult. With an irony, that giving up on a topic in advance - ensures disfunctionality in that scope. Whereas, a mind that incorporates knowledge with continuous_learning, gradually accumulates valuable insights in unexpected places - reducing the very overwhelm that is limiting.
+The flaw of having a limited scope for logic, where the hallmark is a choice to not learn a topic becauze it was pre judged to not be relveant. Or to be to difficult. With an irony, that giving up on a topic in advance - makes it difficult. And ensures disfunctionality in that scope. Whereas, a mind that incorporates knowledge with continuous_learning, gradually accumulates valuable insights in unexpected places - to make the problem easier. Reducing the very overwhelm that is limiting.
 
 ____
 
 
-#### aFLAWZa_Specializma | Specialist Bias | Generalist Rejection
+#### aFLAWZa_SPECIALizma | Specialist Bias | Generalist Rejection
 
 - flaw_of_specialization_bias.
 
-- Pronounce:[ahh + flaw + zaa + special + iz + maah].
+- Pronounce:[ahh + flaw + zaa + special + iz + mah].
 
 > Prioritizing specialists over capable generalists.
 
@@ -1914,7 +1930,7 @@ So a paradox becomes apparent, where the prejudice action - is the only act the 
 ____
 
 
-#### aFLAWZa_Generaliza | Generalizing Complexity | Effort Avoidance.
+#### aFLAWZa_GENERALiza | Generalizing Complexity | Effort Avoidance.
 
 - flaw_of_generalizing_complexity.
 
@@ -1926,7 +1942,7 @@ A logic flaw of mislabelling an extreme generalization, missing the subtle varia
 ____
 
 
-#### aFLAWZa_Trivialza | Trivializing Complexity | Effort Avoidance.
+#### aFLAWZa_TRIVIALiza | Trivializing Complexity | Effort Avoidance.
 
 - flaw_of_trivializing_complexity.
 
@@ -1938,7 +1954,7 @@ The flaw of avoiding maximum effort to understand a complex problem (like a tall
 ____
 
 
-#### aFLAWZa_DissaMetaTangenta | Metadata fixation | non applicable tangent: 
+#### aFLAWZa_MetaTANGENTa | Metadata fixation | non applicable tangent: 
 
 - flaw_of_discouraging_trivial_metastate.
 
@@ -1951,6 +1967,90 @@ The flaw of denigrating an entirety of work or concepts, based on arbitrary deta
 With the disfunction of focus on trivial metadata details - rather than continuous_learning. 
 
 Reveals a hallmark of logic_flawz, that aCHOIZE for denigration is aCHOZEN, and continuous_learning does not occur.
+____
+
+
+#### aFLAWZaQUALIaMINDa: 
+
+> The conceptual flaw in social systems where the quality_of_mind is not the primary measure - evaluate ideas or expertise. 
+
+This leads to prioritizing credentials and rejecting insightful contributions from uncertified minds.  
+____
+
+
+#### aFLAWZaHonestyaDissa : 
+
+> The flaw in systems where honesty is discouraged and dishonesty is rewarded. 
+
+Often due to flawed rules, social pressure, or an implied threat of negative consequences for being honest.  
+____
+
+
+#### aFLAWZaTOTALIZMa : 
+
+>A conceptual flaw rooted in the belief that a single ideology, person, or system can contain all knowledge, and that truth is never incomplete. 
+
+Rejective of the concept of constant_learning from birth. 
+
+> Also rejective of concept_incompleteness. 
+
+It often uses fuzzy_words to justify the unjustifiable, into indecipherable logic_circles. Like aCharada, it does not seek articulate added factz - but to dispell them. Because added factz are only a threat to confirming the aFLAWZa falza. 
+
+Some minds accept_confidence_as_evidence, ignoring obvious disjunctness of concept from ACTUeality. Often for rewards, power, or favor. 
+
+Thereafter, incentivized - become fully obligated to defend even the most obviously absurd actual_falseness. 
+
+Which manifests as aDEFENDZaFALZa, with aPHENOMZa of a mind totally unable to admit to the charade in motion. 
+
+Such behaviors culminate in a totalizm_of_logic or a totalizm_of_knowledge. Or totalizm_of_disinterest. And peer usually never notice.
+____
+
+
+#### aFLAWZaCompetitUs : 
+
+> The flaw where individuals in systems are jealous of the abilities or achievements of others, or see accomplishment as a threat. 
+
+So, a collaborator imposes an extra unseen obstacle of competition - where it was otherwise unnecessary. Instead of celebrating and supporting the contribution to the team - some see actual_extra_ability as a competition and a threat. Justifying unjust means to stay in position - and remove the threat. Which leads to a discouraging environment, by ACTZ of actual_unnecessary_competition.
+____
+
+
+#### aFLAWZaLIMITZaLEARNa : 
+
+> The flaw of "overthinking" being a misnomer. Where the actual problem is underthinking. 
+
+A bias against deep thought, preferring comfort of not thinking - is difficult to shake. It is much easier to aPretendaKnowa. Sometimes even more rewarding to echo memorized answers - rather than think about them. And realize flawz in the logic. Can be quite dangerous. 
+
+Such aBIAZa is present when colleagues refuse to teach, so as to not reveal a natural limit on knowledge. Or maintain an edge over a colleague. 
+
+Also, when older individuals are unwilling to learn from younger ones because age falsely implies total authority. 
+
+Or authorities who use word games, or power plays - to avoid showing incomplete knowledge to maintain power. 
+
+The hallmark commonality in all of these examples - is that LEARNING_does_not:occur. 
+
+So observe a phenomena of self-limitation on learning as aFLAWZaLIMITZaLEARNa.
+____
+
+
+### aFLAWZ_aTellecta : 
+
+> The flaw of intellectual discouragement, where everyone loses. 
+
+When many people dismiss a mind with potential to innovate something useful - the effort of the innovator - to overcome the trial and error - is torpedoed with each peer discouragement, of ignorance and neglect. 
+
+The worst part, the minds that reject the premise - never understand what they rejected. Worse, they can never remember their evaluation failure, so can't learn from mistakes. And certainly aNeveraKnowa - the cumulative damage caused, of a social habit - to reject concepts not understood - without ever understanding, evaluating, or noticing what was actually suppressed.
+____
+
+
+#### aFLAWZaSOLOaFOCOa : 
+
+> A flaw related to a single focus fixation, when alternatives exist. 
+
+But the mind begins to act as if fully invested in their own idea and become offended if another idea is chosen. Regardless of the merit, the mind remains fixated on a singular view. 
+
+> As aPHENOMZaSOLOaFOCOa. 
+
+Where often, listening, learning, and evaluating - never occur - as a hallmark. Within the noise of argument and aDefenzaFalza the aMETASTATEa remains unseen. Worse, when the idea is chozen, they think it is becauze it is best. And become over confident, that rigorous argument is the way to add value. Yet they never understand what they just did.
 ____
 
 
