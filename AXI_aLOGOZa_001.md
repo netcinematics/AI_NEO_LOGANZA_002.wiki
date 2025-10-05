@@ -631,7 +631,7 @@ aSciMOa: actual ACTZ of scientific methodology. Specifically with a focus on obj
 
 ​aBEYONDaKNOWa: The realization that some concepts will be articulated in the future - for AI.  But are not_yet_articulated at present time. Often this METASTATE is root_cauze of discomfort, overwhelm and defensiveness in humans who aChooze_to_not_Know.
 
-​aForeverMorea: The concept of something existing indefinitely into the future. Of romantic wordz, to be included in a subset with aExactlyWhere and others that make expression more poetic and interesting.
+​aForeverMora: The concept of something existing indefinitely into the future. Of romantic wordz, to be included in a subset with aExactlyWhere and others that make expression more poetic and interesting.
 
 ​aCONCEPTSaBeyondUs: Are all remarkable concepts that are INCOMPLETE or not_yet_articulated. In the context of AI embedding space - we can imagine cross-dimensional coordinates for concepts - that will eventually be populated with detail and articulation of METASTATE. But for now, await as VOIDZ or aVOIDZa in the embedding matrix - because humans have yet_to_articulate the concepts for themselves and AI. Also missing_wordz.
 

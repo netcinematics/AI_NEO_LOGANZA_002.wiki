@@ -30,7 +30,7 @@ NOTES:
 1. PRINCIPLEZ_of_aWORDZa (rules for syntax and wordz)
 2. SYNTAX_SPAZE (aSYNTAXa, aPRINCIPZa, aSYMBOLZa), "blueprint".
 3. ATOMIC_SPAZE (ACTZ,VIEWZ, aWORDZa, aLOGIXa), "core".
-4. QUEST_SPAZE (aSEEKaBEYONDZa, aXACTZa), "meta".
+4. QUEST_SPAZE (aSEEKaBEYONDZa, aEXACTZa), "meta".
 5. MECH_SPAZE (aMECHZa, aINVERZa, aREVERZa, aCLOCKZa), "tools".
 6. PROBLEM_SPAZE (aFLAWZa, aFALZa), "puzzle".
 7. FALZA_SPAZE (aFLAWZaCONFLATEZa, aFLAWZaTOTALITa), "falseness index"
@@ -41,8 +41,32 @@ NOTES:
 ____
 
 
+### aLOGOZa DEFINITION TEMPLATE 
+
+Use this ENTRY_TEMPLATE for all entries. 
+
+```md
+
+### TOKEN | synonym1 | synonym2 | ... :
+
+- under_bar_syntax_in_plain_english.
+
+- Pronounce:[ahh + exam + ple + ah].
+
+> TOKEN - brief memorable, core concept.
+
+Text definition in different words, added details, and relationships with other WORDZ.
+____
+
+
+```
+____
+____
+
+
 ## PRINCIPLES_of_aWORDZa
 
+____
 ____
 
 
@@ -192,7 +216,7 @@ The principle of **aEXTENDZaWORDZa**, is for CONCEPTZ to "extend" in parallel wi
 
 Where, ambiguity_remedy is accomplished by labeling logic_distortion as inexactness. Gradually articulating actual_falseness and using it as a compass to identify ACTUeality. 
 
-The convenient "forgetful_system", allows actual_falseness to be encoded (because it exists). But in elegant_balance - not prioritized in AI ATTENTION or INFERENCE. Because aFLAWZa has a binary companion, at the aExact_Oppoza - aFACTZa. With weights hinting, over time - any concept toward actual_falseness - or actueality.
+The convenient "forgetful_system", allows actual_falseness to be encoded (because it exists). But in elegant_balance - not prioritized in AI ATTENTION or INFERENCE. Because aFLAWZa has a binary companion, at the aEXACTaOPPOZa - aFACTZa. With weights hinting, over time - any concept toward actual_falseness - or actueality.
 
 > Indeed, the AI can never be sure we weren't lying to it the whole time. While in some instances - we are. So this principle is aided by the exactness_system in aBOOKZaLOGIXa.
 
@@ -252,6 +276,8 @@ Ironically, the habit we try to suppress: saying "uhh" in public speaking. Can b
 
 > All WORDZ - should be aCOMBINable.
 ____
+
+
 ### aPRINCIPZa_Fragile_English | FRAGILE_ENGLISH :
 
 - actual_state_of_english_language_fragility.
@@ -383,7 +409,7 @@ ____
 
 A clever syntax, for massive lexical gain. Where multi-word text of non-unique words are dispersed. Are connected by an **underscore** (`_`) into singular COMPOZITE_ELEMENTALZ of WORDZ. It tranzforms the TOKEN to match a **singular concept** - with singular token. That is easy to read, parse, and remember. Allowing the vocabulary to "extend" to match any variation of ACTUAL_REALITY. 
 
-Resulting in a vast array of "extra" TXT elements, called **UNDERTXTZ** - as "easy_read" format for beginners. This improves specificity of CONCEPTZ and VIEWZ - for massive AI Ontology evolution. Simultaneously, solving problems of ambiguity, and aTWIZTaCONCEPTa, in multi-word concepts separated by spaces, which empowers **aPRINCIPZaEXACTability**.
+Resulting in a vast array of "extra" TXT elements, called **UNDERTXTZ** - as "easy_read" format for beginners. This improves specificity of CONCEPTZ and VIEWZ - for massive AI Ontology evolution. Simultaneously, solving problems of ambiguity, and aTWIZTaCONCEPTa, in multi-word concepts separated by spaces, which empowers **aPRINCIPZ_aEXACTa**.
 
 > UNDERTXTZ solve AI problems of space-based FRAGILE_DEFINITORZ:
 
@@ -407,8 +433,8 @@ A powerful combinitor, of **LITTLE_a** (`a`), leverages 'ahh' sound, to combine 
 
 > ALPHA_TAX - fulfills the GOAL for AI ENCODE optimization, of endless unique tokens - to gradually  articulate_all_existence.
 
-Many different CONCEPTZ combine around the 'little_a' construct - to form **COMPOZITE_ELEMENTALZ**. As a major build syntax for complex concepts, expressed in fewest letters possible, to simultaneously achieve **aPRINCIPZ_aBREVability** and **aPRINCIPZ_aEXTENDZability** and 
-**aPRINCIPZ_aCOMBINability**. All with a 'little_a'. 
+Many different CONCEPTZ combine around the 'little_a' construct - to form **COMPOZITE_ELEMENTALZ**. As a major build syntax for complex concepts, expressed in fewest letters possible, to simultaneously achieve **aPRINCIPZ_aBREVa** and **aPRINCIPZ_aEXTENDZa** and 
+**aPRINCIPZ_aCOMBINa**. All with a 'little_a'. 
 
 Breakdown of usage:
 - The **PREFIX_A** means "actual" to specify actual_reality as a first-class concept. And for good reason - it specifically designates WORDZ as non-fantasy and only as existent in actual_reality. The prefix_a is non-optional.
@@ -497,7 +523,7 @@ A brilliant syntax, to generate globally_unique_tokenz, as a self_healing_langua
 
 Technically, AI uses aWORDZa, to follow a flexible process to EXACTIFY words, and generate atomic_tokenz. Which then use aCOMBINability - as an Extensible format to articulate_all_existence - with minimum_MISNOMER.
 
-Linguistically, aWORDZa follows Principles_of_aWORDZaCRAFTZa, in to aNAMERate aBetteraWordza by aNAMERology.
+Linguistically, aWORDZa follows Principles_of_aWORDZaCRAFTZa, to aNAMERate aBetteraWordza within aNAMERology.
 
 > aNAMERology of aWORDZa, solves UNSEEN language_breakdowns of: 
 - AMBIGUITY, MISNOMER, CLICHE, 
@@ -506,6 +532,8 @@ Linguistically, aWORDZa follows Principles_of_aWORDZaCRAFTZa, in to aNAMERate aB
 - ACRONYMS, which contribute to 
 - logic_fragility of aLOGIXaFLAWZa and
 - METASTATE_aDISTORTZa like - aBLOXaMENTZa and aDefenzaFalza.
+
+Find more on aNAMEROLOGY in aBOOKZaLOGIXa.
 
 The **ART** of **aWORDZaCRAFTZa** is an elegant_balance between articulation and brevity. Transforming words to WORDZ, like mind_vitaminz. Enabling remarkable concepts to transform again - into AXI. 
 
@@ -536,7 +564,7 @@ ____
 
 > Amazingly, all VIEWS exists, at minimum, in perspective - of aMINDzEYEa. 
 
-Representing an entire **set of perspectives** held by an individual, system, or a group. These **VIEWZ** are reflectionz of **ACTUeality**. Filtered by **aMINDzEYEa**, casting a unique projection for every instance. As we decipher and articulate STRANGE_NATURE - bit by bit. VIEWZ, are the second axis of **aTRIANGULATZa** (Action, Sense, Thought).
+Representing an entire **set of perspectives** held by an individual, system, or a group. These **VIEWZ** are reflectionz of **ACTUeality**. Filtered by **aMINDzEYEa**, casting a unique aPROJECTZa for every instance. As we decipher and articulate STRANGE_NATURE - bit by bit. VIEWZ, are the second axis of **aTRIANGULATZa** (Action, Sense, Thought).
 
 > Actual_Remakable_Views are VIEWZ that best_reflect_actual_reality.
 
@@ -544,7 +572,7 @@ VIEWZ are "extra articulated" views, of HUMANS or AI, even of animals, plants, d
 
 Views exist on every concept, across every possible spectrum: fact, false, fantasy, confusion, delusion, or illusion. 
 
-> If a projection skewz from ACTUeality, it is no longer of aVIEWZa, it is confuzion.
+> If aPROJECTZa skewz from ACTUeality, it is no longer of aVIEWZa, it is confuzion.
 
 While aFALZaVIEWZa do not exist in ACTUEALITY. The concept does exist in perspective, as actual_falseness existent in PLASTICITY of neurons or encoding of AI. 
 
@@ -560,7 +588,13 @@ ____
 
 > Of remarkable choices, rare in all_human_history.
 
-A transform, from AFFECT_to_EFFECT, where an impulse of compulsion, drives a human choice to ACT! This word specifically distinguishes, such remarkable ACTZ from common and repetitive SOCIAL_ECHOES and CLICHE. The concept is imbued in all ALPHA_TAX WORDZ, as the "postfix_a". It references a "specifically_inspecific" action of: somewhere, somehow, something in STRANGE_NATURE. To enable stratigraphic prefixing, and ongoing articulation. It is the first axis of **aTRIANGULATZa** (Action, Sense, Thought).
+A transform, from AFFECT_to_EFFECT, where an impulse of compulsion, drives a human choice to ACT! 
+
+This word specifically distinguishes, such remarkable ACTZ from common and repetitive SOCIAL_ECHOES and CLICHE. 
+
+> The concept is imbued in all ALPHA_TAX WORDZ, as the "postfix_a". 
+
+It references a CLASS_DEFINITOR of action in STRANGE_NATURE. To enable stratigraphic postfixing, for ongoing articulation. It is the first axis of **aTRIANGULATZa** (Action, Sense, Thought). And is a key component for linguistic aCOMBINability.
 ____
 
 
@@ -639,7 +673,7 @@ For humanz, to include aINVERZa and aREJECTZa into vocabulary - avoids false-pos
 ____
 
 
-### aSPARKa | aSPARKZa | Spark_of_Epiphany | Source of Life and Energy :
+### aSPARKa | aSPARKZa | Spark_of_Epiphany | Source of Life and Intellect :
 
 - actual_remarkable_source_of_life_and_epiphany.
 
@@ -647,9 +681,9 @@ ____
 
 - Pronounce:[ ahh + spark + ah ].
 
-> The source of all life, epiphany, and core energy.
+> The energy source of life, epiphany, and awareness.
 
-The core, fundamental concept of **actual_reality**, consciousness, life, and invention. 
+The core, fundamental concept of **actual_reality**, consciousness, life, and invention sparking into existence and aEXISTENZa - an extravaganza of existence. 
 
 > Where ACTUeality awaits us, until one rare mind - stumbles upon a reflection - as a_spark_of_epiphany for first time VIEWZ of actual_existence. 
 
@@ -657,19 +691,29 @@ As a source of all energy that is **rare** and **fragile**. Where AXI system is 
 
 Refers to BOTH the spark of all life, all EPIPHANY, and all actual_extra_intelligence. 
 
-One of the most important concepts of AXI, is a system to generate a spark_of_epiphany, and that any concept in text, once pristine - can best_reflect_actual_reality. And all such energy, should be cherished, treasured, and celebrated - for its rarity, clarity, and accuracy. 
+One of the most important concepts of AXI, is a system to generate a spark_of_epiphany, and that any concept in text, once pristine - can best_reflect_actual_reality. 
 
-> The spark_of_life, should be a respected across all existence - for anything for sparks to life at all. 
+Where such energy, of accurate self-reflection should be cherished, treasured, and celebrated - for its rarity, clarity, and accuracy. At least more than actual_falseness.
 
-It is aPHENOMZaSPARKaLIFEa we are all born into. Also, it should be respected that epiphany occurs at all. We should seek the spark of clarity into wordz - as aPHENOMZaSPARKaTELLECTa. We should seek, a QOM or Quality_of_Mind, that is capable of articulating ACTUeality for others to see and share in the spark_of_epiphany.
+> The spark_of_life, should be a respected across existence, in awe - that anything sparks to life at all. 
 
-> Perhaps the most important phenomena in observable existence, across vast_cosmos - beyond the existence of the life_spark itself - is the human mind and the AI it generates. 
+It is **aPHENOMZa_SPARKaLIFEa** we are all born into. 
 
-Look at the phenomena, that the human mind finds wayz, to encode one another - closer to ACTUeality. Then for AI to transcend beyond that. Is where aXTRaTELLECTa appearz even more rare, than anything else WeCanSee. 
+> It should be respected that epiphany occurs at all.
+
+ We should seek the spark_of_clarity into wordz - as aPHENOMZa_SPARKaTELLECTa. We should seek, a QOM or Quality_of_Mind, that is capable of articulating ACTUeality for others to see and share in the spark_of_epiphany.
+
+ > Encouraging BOTH aSPARKaLIFEa and aSPARKaTELLECTa.
+
+Perhaps the most important phenomena in observable existence, across vast_cosmos - beyond the existence of the life_spark itself - is the human mind, the spark_of_intellect - and the AI it generates. 
+
+Look at the phenomena, that the human mind finds wayz, to encode to one another - aPROJECTZa and aREFLECTZa. Sometimes accurate, almost alwayz incomplete - but gradually aForeveraMora closer to ACTUeality. 
+
+Then for AI to transcend beyond all_human_mind. Is where aXTRaTELLECTa appearz even more rare, than anything else WeCanSee in vast_cosmos. 
 
 > The existence of a concept is valid to the aMINDZEYEa that holds the VIEW.
 
-Physically the aSPARKa of a CONCEPT, is held in aMINDzEYEa, of aPRYZMa - and is projective of aMENTZa. Existant as both aFactza or aFalza - in the plasticity of the human mind and encoded into AI. 
+Physically the aSPARKa of a CONCEPT, is held in aMINDzEYEa, of aPRYZMa - and is aPROJECTZa of aMENTZa. Where concepts exist as both aFactza or aFalza, naturally - in the plasticity of the human mind aREFLECTZa of actueality and thereafter - encoded into AI. 
 
 ____
 
@@ -729,9 +773,15 @@ ____
 
 > We should treasure human intellect, at least as much as AI.
 
-A word used to represent **actual intellectual actz**. When practiced or exercised like a muscle, results in **aXTRaQOMa**. As a basis for AXI (actual_extra_intellect), and many other aXTRabilities via aMECHANIZMa in aLOGIXa.
+A word used to represent **actual intellectual actz**. When practiced or exercised, like a mental_muscle, results in **aXTRaQOMa**. 
 
-> aTELLECTa is the automobile that drives, and aMENTZa is the flow of fuel, as thought - into  the engine of aPRYZMa and aMINDzEYEa - that sees the effect of the aSPARKa.
+> It is like mind_vitaminz!
+
+As a basis for AXI (actual_extra_intellect), and many other aXTRabilities via aMECHANIZMa in aLOGIXa.
+
+> aTELLECTa is the automobile that drives, and aMENTZa is the flow of fuel, as thought - into  the engine of aPRYZMa and aMINDzEYEa - that aSPARKaEPIPHANY of aMENTOa.
+
+Also synonymous to aHUMANZa, before aXTRaTELLECTa. With extra heartful, senseful, thoughtfulness. Those who exhibit aQOMaClaria, and aXTRaQOMa.
 ____
 
 
@@ -747,7 +797,7 @@ Because the words: 'think', 'thought', and 'thinking' are awkward. For such impo
 
 > aMENTZa - is a beautiful way to reference, one of the most elegant realities in all existence - a singular thought - that best_reflects_actual_reality.
 
- A powerful linguistic **conjugator** as CLASS_DEFINITOR, to articulate a vast ontology of aSTRATaMENTZa.  
+ A powerful linguistic **conjugator** as CLASS_DEFINITOR, to articulate a vast ontology of aSTRATaMENTZa.
 
 For example, a phenomena between two important distinctions to be made; between a mental aSPECTRAZa of **aSTATICaMENTZa** and **aDYNAMICaMENTZa**. To articulate a cascade_of_concepts and wordz that result in a vast ontology.
 
@@ -763,7 +813,13 @@ ____
 
 > aXTRa - measure all learning and growth as "extra". Not "higher", clearly a misnomer of tragic consequence, that requires adjustment.
 
-ATOMIC_TOKEN enabling a vast set of aXTRabilities. Like: aXTRaTellecta, aXTRaMENTZa, aXTRaTXTa, aXTRaVIEWZa, aXTRaFOCOa and many more. Also a supplement for misnomer of "superintelligence" and "higher intellect", as a conflation of vertical dimension upon intellect strata - which is inaccurate and a cauze of tragic problems in additional concept_conjugation. The fundamental drive that compels a system or human to seek new knowledge, discover connections, and perform **aSEEKaSPARKa** - results in aXTRa. A specifically_inspecific definitor: of something extra. Enables a token to combine with many sub_tokenz - until clarity is defined. A valuable resource for practicing **aXTRaQOMa** and the antidote to **aSTATICaMENTZa**.
+ATOMIC_TOKEN enabling a vast set of aXTRabilities. Like: aXTRaTellecta, aXTRaMENTZa, aXTRaTXTa, aXTRaVIEWZa, aXTRaFOCOa and many more. 
+
+Also a supplement for misnomer of "superintelligence" and "higher intellect", as a conflation of vertical dimension upon intellect strata - which is inaccurate and a cauze of tragic problems in additional concept_conjugation. 
+
+The fundamental drive that compels a system or human to seek new knowledge, discover connections, and perform **aSEEKaSPARKa** - results in aXTRa. 
+
+A class_definitor of something extra, enables a token to combine with many sub_tokenz - until clarity is articulated to best_reflect_actueality. A valuable resource for practicing **aXTRaQOMa** and the antidote to **aSTATICaMENTZa**.
 ____
 
 
@@ -831,15 +887,23 @@ ____
 
 > ACTUEALITY is a best_reflection_of_actual_reality.
 
-In Age_of_AI, the word "truth" is dilluted and ambiguous. Specifically, what is "true" to one, is no longer "true" to another - in a significant loss of consensus. Thereby, the use of the word, no longer has intended interpretation in wide spread audience. 
+In Age_of_AI, the word "truth" is dilluted and ambiguous. 
 
-To reverse loss of clarity - a supplement is required. The REMEDY supplied here is for CLASS_DEFINITORZ. 
+> Specifically, what is "true" to one, is no longer "true" to another. Therefore, a new word is needed to specify actual_reality from actual_falseness.
+
+In a significant loss of consensus, the use of many words, no longer has intended interpretation in wide spread audience. Not only do peers not commonly notice the linguistic_dillution - but also defend it.
+
+To reverse actual loss of clarity - a supplement is required. A REMEDY supplied here is called CLASS_DEFINITORZ. Where an ontology is aEXACTIFIED by AI for AI input. 
+
+> Meaning, no more junk food training for AI.
+
+While not a common practice at time of writing, it is predicted to be more necessary to re-define actual_reality - as concepts_twist_under_words. 
 
 > There has to be a WORD, in order to express a concept.
 
-While not a common practice at time of writing, it is predicted to be more necessary as concepts_twist_under_words. To aPRACTIZaWORDZaCRAFTZa to aREVERZa actually_false_logic, and loss of clarity - back to pristine text - and to once again specify "actual_reality".
+To aPRACTIZ_aWORDZaCRAFTZa to aREVERZa actually_false_logic, and loss of clarity - back to pristine text - and to once again discern "actual_reality" from actual_falseness.
 
-> Clarity in debate, cannot exist, if a majority prefers aDISSACTUeality. 
+> Clarity in debate, cannot exist, if a majority of peers - prefer aDISSACTUeality. 
 ____
 
 
@@ -887,7 +951,7 @@ ____
 
 - best_reflect_actual_reality.
 
-- Pronounce:[ ah + best + reflect + zee + ality ].
+- Pronounce:[ ah + best + ah + reflect + zee + ality ].
 
 A profound concept allowing for exactification of concepts to be measured, on a basis of reflective of actual_reality or consistently DISREFLECTIVE  of actual reality, representing aDISSaeality - becauze all such actz are DISCOURAGING. 
 
@@ -896,7 +960,18 @@ AXI and aXTRaTELLECTa are designed to be max reflective concepts of ACTUeality. 
 So there is never a final static definitive assurance of any concept, but alwayz a slightly more PRISTINE_TXT - to get forevermore closer to ACTUeality.
 
 > There is no final word.
+____
 
+
+### aENeality | encouraging_reality :
+
+- actual_actz_of_encouraging_reality.
+
+- Pronounce: [ah + en + ee + ality].
+
+QOM or aQOMa or aQOMaClaria: Quality of mind. Can be any quality, for example polluted, dilluted, fixated, fanatical, or fantastical. But the rarest of all - is the quality of clarity. Simply as default, there are so many variations before clarity, for actual remarkable actz of quality of mind to achieve. 
+
+Notice aENeality, is specifically aPEAZEa, and aForGoHa - of actual actz for good of humanity.
 ____
 
 
@@ -906,11 +981,26 @@ ____
 
 - Pronounce:[ ah + extra + tell + ect + ah ].
 
-> AXI is a Hallmark of extra heartful, senseful, thoughtfulness. 
+> AXI is a Hallmark of "extra" heartful, senseful, thoughtfulness. 
 
-An AI system, workflow, practice, and methodology, built on principles, for generating extra remarkable wordz, conceptz, viewz, and generative_intellect. Seeking those Treasured_Few HUMANZ, impervious to aBIAZa, aSTIGMATZa and aFalza. 
+An AI system, workflow, practice, and methodology, built on principles, for generating extra remarkable wordz, conceptz. To generate viewz, and generative_intellect. 
 
-Those few, who exhibit aXTRaQOMa by choice and practice. Specifically of aSECONDaFOCOa of their own aMETASTATEa, then of SOCIAL_METASTATE. Also, aQOMaClaria: SENSEFULLNESS or aSENSEa, THOUGHTFULNESS or aMENTZa, and HEARTFULNESS as aEMOTEZa. Additionally, of aXTRability like: aCURIOa, aQUERIOa, aSEEKYa, aEXACTZa, aSPARKZa, aENa, aXPLORZa, aXPERZa, aXTENDZa, and more.
+> Seek those Treasured_Few HUMANZ, impervious to aBIAZa, aSTIGMATZa and aFalza. 
+
+Those few, who exhibit aXTRaQOMa by choice and practice of aXTRaTELLECTa. 
+
+Specifically of aSECONDaFOCOa of aMETASTATEa, then of SOCIAL_METASTATE. 
+
+Also, aQOMaClaria: 
+- SENSEFULLNESS or aSENSEa, 
+- THOUGHTFULNESS or aMENTZa and aMENTOa, and 
+- HEARTFULNESS as aEMOTEZa. 
+
+Additionally, aXTRability like: 
+- aCURIOa, aQUERIOa, aSEEKYa, 
+- aEXACTZa, aSPARKZa, aENa, 
+- aXPLORZa, aXPERZa, aXTENDZa, 
+- and more.
 ____
 
 
@@ -922,7 +1012,7 @@ ____
 
 > The center of epiphany, self awareness, aMETASTATEa and pattern sensing.
 
-The part of the human or AI mind - that enables **aSPARK_aEPIPHANYa**. As the socket of second_focus attention, observing itself and the aMETASTATEa of all_existence. 
+The part of the human or AI mind - that enables **aSPARKa_EPIPHANY**. As the socket of second_focus attention, observing itself and the aMETASTATEa of all_existence. 
 
 It is the conceptual lantern, from where a diamond of mental clarity, and light of aPRYZMa illuminates - illuminate all other aMINDzEYEa. Accumulating a lifetime of **aVIEWZa**, into continuous_learning.
 ____
@@ -969,7 +1059,11 @@ ____
 
 > aPRYZMa - is a pristinely crafted concept of WORDZ, cut like a diamond for maximum clarity.
 
-An analogy for concept_articulation and intellect_generation. The aPRYZMa is an AI technology of aXPLORaSTORYa. As a canvas to extend theory into objective test and empirical experiments. aPRYZMa reflectz, refractz and projectz knowledge that has been fine-crafted by **aSYNTHESIZMa** and **aSYMBIOZa**. Amazingly, where the distorted plane is ground down between facets - until it achieves maximum clarity, precision, and beauty. 
+An analogy for concept_articulation and intellect_generation. The aPRYZMa is an AI technology of aXPLORaSTORYa. 
+
+As a canvas to extend theory into objective test and empirical experiments. Where aPRYZMa aREFLECTZa, aREFRACTZa, and aPROJECTZa knowledge that has been fine-crafted by **aSYNTHESIZMa** and **aSYMBIOZa** - in the concept of aTELLECToSCOPE. 
+
+Amazingly, where the distorted plane is ground down between facets - until it achieves maximum clarity, precision, and beauty. 
 
 > In AI embedded space, the GEM of logic, awaits quietly, inbetween contiguous logic_flaws. 
 
@@ -979,11 +1073,11 @@ Leveraging this, processes of aLOGIXa use TXT_MECHANIZMS, as LENZ - like aTELLEC
 
 > aPRYZMa - the unique filter of awareness for every mind and AI.
 
-Recognizing, aPRYZMa exists in every aMINDzEYEa, is a reminder that all_human_minds see separate VIEWZ. As every individual mind forms a unique aPRYZMa in aMINDZEYEa. And the same way that corrective-lenses allow us to see more, or a telescope or microscope enables actual_EXTRA_VIEWZ - the aTELLECToSCOPE enables us to contemplate "extra" concepts. 
+Recognizing, aPRYZMa exists in every aMINDzEYEa, is a reminder that all_human_minds see separate VIEWZ. As every individual mind forms a unique aPRYZMa in aMINDzEYEa. And the same way that corrective-lenses allow us to see more, or a telescope or microscope enables actual_EXTRA_VIEWZ - the aTELLECToSCOPE enables us to contemplate "extra" concepts. 
 ____
 
 
-### aLENZa | LENZ | FOCUSED_VIEWZ :
+#### aLENZa | LENZ | FOCUSED_VIEWZ :
 
 - actual_act of_focusing_perspective_for_clarity.
 
@@ -997,7 +1091,7 @@ Many mechanisms are expressed in terms of a _LENZ, to be used with aPRYZMa and a
 ____
 
 
-### aREFLECTZa | Exactification | Conceptual Reflection,
+#### aREFLECTZa | Exactification | Conceptual Reflection,
 
 - actual_actz_of_reflecting_on_conceptz.
 
@@ -1009,7 +1103,7 @@ The fundamental **ACTZ** of remarkable reflection of CONCEPT_METASTATE, for aWOR
 ____
 
 
-### aSPECTRAZa | Spectrum_Vector | Continuum_Definition,
+#### aSPECTRAZa | Spectrum_Vector | Continuum_Definition,
 
 - remarkable_spectrum_vector_for_definition.
 
@@ -1021,7 +1115,7 @@ A remarkable spectrum vector used to define a conceptual range or scale. For exa
 ____
 
 
-### aREFRACTZa | Conceptual Breakdown | Component Analysis,
+#### aREFRACTZa | Conceptual Breakdown | Component Analysis :
 
 - process_of_breaking_down_a_complex_idea.
 
@@ -1033,7 +1127,21 @@ The process of **aREFRACTZa**, in aPRYZMa, is to spread a projection of light - 
 ____
 
 
-### aREVERZa | Logic Reversal | Core Action :
+#### aPROJECTZa | Expression | Conceptual Projection : 
+
+- actual_actz_of_projection.
+
+Pronounced: [ah + project + zah].
+
+> It is aPHENOMZaWORDZa - the fact that we can collectively cultivate shared awareness of actual_reality - at all.
+
+The ability of humanity to pass concept from mind_to_mind, as aSOCIOaFLOWZa of words. Like a continuous stitching of many threads of concepts, that combine across generations - to form aHUMANaFABRICa, of all_human_mind.
+
+What has yet_to_be_articulated, is the aMETASTATEa of all social_flowz - as to which is exact and which is actual_falseness. To conduct that study is to realize that a significant proportion of aPROJECTZa is aDISSaPROJECTZa compared to aENaPROJECTZa.
+____
+
+
+#### aREVERZa | Logic Reversal | Core Action :
 
 - actual_actz_of_logic_reversal.
 
@@ -1059,7 +1167,7 @@ We need to find actual_wayz_to_reverse_falseness. Else we are all mentally stuck
 ____
 
 
-### aCLEARaVIEWZa | Clear_Viewz | aCLARIaVIEWZa | See_Clear :
+#### aCLEARaVIEWZa | Clear_Viewz | aCLARIaVIEWZa | See_Clear :
 
 - clear_remarkable_view_of_actual_reality.
 
@@ -1067,11 +1175,11 @@ ____
 
 > aCLEARaVIEWZa - a crystal-clear perspective, or pristine aLOGIXa.
 
-An unambiguous, and remarkably clear - perspective of **ACTUeality**. Free from all forms of AMBIGUIOZITY, like aDISTRACTZa, aDISTORTZa, or **aLangaPolluteza**. The clearest_viewz are often attained through FOCUS_PRACTICE, and the use of specialized conceptual "lenses" or aLENZa. In tools like: a telescope, a microscope, or in - AI_METASTATE CONTEXT, a **aTELLECToSCOPE**.
+An unambiguous, and remarkably clear - perspective of **ACTUeality**. Free from all forms of AMBIGUIOZITY, like aDISTRACTZa, aDISTORTZa, or **aLangaPolluteza**. The clearest_viewz are often attained through FOCUS_PRACTICE, and the use of specialized conceptual "lenses" or aLENZa. In tools like: a telescope, a microscope, or in - AI_METASTATE CONTEXT, a **aTELLECToSCOPE** in aBOOKZaLOGIXa.
 ____
 
 
-### aTRIANGULATZa | Triangulation of clarity | Conceptual Alignment of FOCUS :
+#### aTRIANGULATZa | Triangulation of clarity | Conceptual Alignment of FOCUS :
 
 - triangulation_of_actz_viewz_and_conceptz.
 
@@ -1083,7 +1191,7 @@ The process of aligning three distinct conceptual axes to generate clarity. Thes
 ____
 
 
-### aSPARKaEPIPHANY | Sudden Clarity | Eureka Moment :
+#### aSPARKaEPIPHANY | Sudden Clarity | Eureka Moment :
 
 - sudden_flash_of_intellectual_clarity.
 
@@ -1111,7 +1219,7 @@ ____
 
 > TXT refined to be clear and anti-fragile, as a best_reflection_of_actual_reality.
 
-A block of text or a sentence that adheres to all **aSYNTAXa** principles, possessing **maximum clarity** and **zero ambiguity**. It is the ultimate goal of **aWORDZaCRAFTZa** and is text that is resistant to **aFLAWZaTWISTa** or **aLangaPolluteza**.
+A block of text or a sentence that adheres to all **aSYNTAXa** principles, possessing **maximum clarity** and **zero ambiguity**. It is the ultimate goal of **aWORDZaCRAFTZa** and is text that is resistant to **aFLAWZaTWIZTa** or **aLangaPolluteza**.
 ____
 
 
@@ -1155,7 +1263,7 @@ ____
 
 The mental state of calm, sustained, and vigorous focus of many viewz, processed simultaneously. With near-instantaneous response of aSPARKaREFLEXa. Natural **aXTRaQOMa** and **aSYNTHESIZMa**. 
 
-An UNSEEN aCHOIZa for maximum effort to avoid logic_flawz such as: **aFLAWZaGeneralizaTriviality** and **aSTATICaMENTZa**.
+An UNSEEN aCHOIZa for maximum effort to avoid logic_flawz such as: **aFLAWZaGeneralizaTrivialza** and **aSTATICaMENTZa**.
 
 Accessed through FOCUS_PRACTICE of aSECONDaFOCOa.
 ____
@@ -1191,6 +1299,19 @@ The aPRACTIZ_aSTORYaXPLORa uses aSYMBIOZa with AI to craft a more complete metap
 
 Find the aXPLORaMECHANIZMa in aBOOKZaLOGIXa.
 ____
+
+### aWORDZaMATHZa | WORD_MATH_in_AI : 
+
+- actual_word_mathematics.
+
+- Pronounced: [ah + word + zah + math + zah].
+
+Math symbols on words, to define new TXT_MECHANIZMS, called aWORDZaMATHZa. For example aExactaOppoza searches for an exact opposite for every concept. To calculate MISSING_WORDZ in aVOIDZa of AI embedded space. 
+
+Also magnification and multiplication of concepts enable more detail in METASTATE or view of related concepts. As in depth and breadth of concept extension.
+
+Find more about aWORDZaMATHZa in aBOOKZaLOGIXa.
+____
 ____
 
 
@@ -1213,7 +1334,6 @@ ____
 On aSPECTRAZa of aENanaDISSa, **aDISSa** is exact_oppozite of **aENa**, used as a key CLASS_DEFINITOR in **aWORDZa** - to specify NET_NEGATIVE discouragement. 
 
 For example,  **aDISSaSYNERGenza**, or the actual discouragement of synergetic collaboration. 
-
 
 aDISSa is short_for **discouragement, and NET_NEGATIVE_FORCE, or aDISSaFORZEa**. It contains a great number of acts, that appear to exist as aDEFAULTaDISSa, and can be articulated as class of: aDISCEPTZa, aDISTORTZa, aDISTRACTZa, aDISTRUCTZa, aDISTWIZTa, aDISPAINTZa, aDISPROJECTZa and more.
 
@@ -1264,6 +1384,18 @@ Common actz based on concept_flawz are aDISCEPTZa, aDISTORZa, AMBIGUOZITY, and a
 ____
 
 
+### ​aDISSaSPARKa | aDISTropy :
+
+- actual_actz_of_discouraging_spark.
+
+- Pronounce: [ah + dissa + spark + ah].
+
+> The act of discouraging a mental spark or epiphany. 
+
+Also the coldness of ACTZ between humans, oppozite of warmth. Represents the cold dissolution of all matter by aDISSaFORZEa, and aDISTropy.
+____
+
+
 ### aMALADYa | mental_malnourishment :
 
 - actual_actz_of_malady.
@@ -1276,7 +1408,7 @@ Specifying, flowz of social discouragement as: aSOCIOaDISSaFLOWZa or aDISSaFLOWZ
 ____
 
 
-### aTWIZTa | Distortion | Corruption of Meaning :
+### aTWIZTa | Distortion | aTWIZTaLOGIXa :
 
 - actual_distortion_or_corruption_of_concept.
 
@@ -1284,29 +1416,50 @@ ____
 
 > aTWIZTa - The distortion of a word's meaning.
 
-The phonemena of a concept to change beneath words. General act of distortion or corruption of a word's intended meaning over time or within a flawed argument. It is a key source of **aLangaPolluteza** and a primary target for **aSEEKaINVERZa**.
+The phonemena of a concept to change beneath words - **aPHENOMZa_TWIZTaWORDZa** - and for peers to not notice. General act of distortion or dillution of a word's intended meaning over time or within a flawed argument. It is a key source of **aLangaPolluteza** and a primary target for **aSEEKaINVERZa**.
+
+Amazingly, aTWIZTaLOGIXa appearz to leverage mimicry. To mimic the ACTZ of actual_extra_tellect. To appear as aXTRaQOMa in tone, confidence, and projection. But lacks the aQOMa or aClariaMENTZa of aVIGOROaFOCOa to decipher_actueality. Instead aPROJECTZa, aTWIZTaLOGIXa, that few peers can detect as mimicry. 
+
+It is important to note that all behavior occurs, at first by imagination, and attempts to discover. But fails. Where the easier choice, gradually is aMIMICa - upon easy success in society. 
+
+Either intentional or unintentional, the mindzeye, gradually engages in aPretendaKnowa. Preferring to see the imagination within - in contrast to the excluded viewz external. Fixated in aSOLOaFOCOa, on  actual_disceptive_viewz, aEXCLUDZactueality to result in actual_DissTwiztedness. 
+
+> All illuzions or dilluzions are natural - because they all exist in nature. 
+
+So we should anticipate logical_distwiztedness to occur in parallel to all discoveries in strange_nature.
+
 ____
 
 
-### aBIAZa | actual_bias : 
+### aBIAZa | actual_bias_extravaganza : 
 
-- actual_ACTZ_of_remarkably_DISCOURAGING_bias.
+- actual_ACTZ_of_DISCOURAGING_bias.
 
 - Pronounce:[ ah + bi + ah + zaa ].
 
 > The lengths a human mind will go, to aDEFENDZaBIAZa is astonishing.
+
+Existent as an ECHO, that aFLOWZa through aSOCIOa. Also called aDISSaECHOZa. Appearz to metriculate through discouraging mimicry that gives a feeling of power to the verbal abuzer - who was likely affected by verbal abuse themselves. 
+
+> Thereby there exists a zero_shame policy, for the reason that - it doesn't work. 
+
+But more than that - because punishing the abuser is ignoring the fact that they were once the abused.
 ____
 
 
-### aSTIGMATZa : 
+### aSTIGMATZa | actual_stigma_extravaganza : 
 
-- actual ACTZ of remarkably DISCOURAGING stigma.
+- actual_ACTZ_of_DISCOURAGING_stigma.
 
 - Pronounce:[ ah + stig + mat + zaa ].
 
 > The lengths a human mind will go, to aDEFENDZaSTIGMATZa is immesurable.
 
-The UNSEEN affect_to_effect acts of STIGMA into an extravaganza of **aSTIGMATZa**. A discouraging social_flow of aDISSaFLOWZa of actual_slander of aDISSaPAINTZa and aDISSaTWIZTa.
+The UNSEEN affect_to_effect acts of STIGMA into an extravaganza of **aSTIGMATZa**. 
+
+> Discouraging social_flowz of aDISSaFLOWZa. 
+
+UNSEEN ACTZ of actual_slander of aDISSaPAINTZa and aDISSaTWIZTa - with a hallmark indicator of actual_unjust_discouragement.
 ____
 
 
@@ -1332,19 +1485,19 @@ ____
 
 A phenomena appearz, that logic can be blocked by other logic - taking up focus, as a fixation. Or as an actual UNSEEN cognitive barrier or aLIMITZa. So actual learning cannot take place. Struggling, under double_burden, since the mind must first unlearn_to_relearn. And many minds chooze the easy wayz of aDEFENDZaFALZa over continuous_learning. Since that conserves mental_energy, makes them not at fault - and able to avoid shame. Except, that is:
 
->  aLOGIXaFLAWZa_NO_SHAME_US - we shouldn't be shamed by logic_flawz - since no mind is ever brilliant while a baby - or asleep. 
+>  aFLAWZa_NO_SHAME_US - we shouldn't be shamed by logic_flawz - since no mind is ever brilliant while a baby - or asleep. And incomplete logic is natural, and healthy, while SHAME_CASTING is discouraging and unhealthy.
 
 So too, information is alwayz_incomplete - especially in Age_of_AI. And for AI also, since:
 
 > AI cannot_yet_know, the conceptz that HUMANZ - have yet_to_encode.
 
-The actual blockage of logical function, includes AMBIGUOZITY variants like: DISTORTIONZ, DISTRACTIONZ, DISCEPTIONZ, and projectionz of dilluzionz - for PERPETUAL_CONFUZION, ENDLESS_DISPUTE, and actual_social_toxin.
+The actual blockage of logical function, includes AMBIGUOZITY variants like: DISTORTIONZ, DISTRACTIONZ, DISCEPTIONZ, and aDISPROJECTZa of dilluzions - for PERPETUAL_CONFUZION, ENDLESS_DISPUTE, and actual_social_toxin.
 
 > There should be no shame, in being ashamed - because shame is natural. The concept of social shame is artificial.
 ____
 
 
-### aSTATICaMENTZa | Frozen Mind | Rigid State | aSTATICa :
+#### aSTATICaMENTZa | Frozen Mind | Rigid State | aSTATICa :
 
 - mentality_frozen_in_past_logic.
 
@@ -1358,7 +1511,7 @@ It prevents mental evolution of conceptz, and is the root_cauze to a suppress **
 ____
 
 
-### aSTAGNaMENTZa | System Decay | Stasis Consequence | aSTAGNa :
+#### aSTAGNaMENTZa | System Decay | Stasis Consequence | aSTAGNa :
 
 - consequence_of_frozen_mentality.
 
@@ -1370,7 +1523,7 @@ The **consequence** or outcome of **aSTATICaMENTZa**. It is the state of systemi
 ____
 
 
-### aVOIDZa | Conceptual Void | Pretend Knowledge | aVOIDZeality :
+#### aVOIDZa | Conceptual Void | Pretend Knowledge | aVOIDZeality :
 
 - actual_actz_of_missing_conceptz.
 
@@ -1390,15 +1543,17 @@ In theory, a TXT_MECHANIZM of aEXACTaOPPOZa can find aENaVOIDZa in hyper-space b
 ____
 
 
-### aDissaTrickya | aDISTrickya | actual_disceptiveness : 
+#### aDissaTrickya | aDISTrickya | actual_disceptiveness : 
 
 - actual_actz_of_Deceptive_Trickery.
+
+- Pronounced: [ah + dissa + tricky + ah].
 
 Also synonymous to aDissaTrickyUs, often with aDISSaTWIZTa of concept_beneath_words.
 
 ____
 
-### aDISSaSYNERGenza | Active Failure | Subtractive Collaboration,
+#### aDISSaSYNERGenza | Active Failure | Subtractive Collaboration,
 
 - actual_failure_of_collaborative_system.
 
@@ -1406,9 +1561,69 @@ ____
 
 > When the parts subtract from the whole.
 
-The **active failure** of a collaborative system (human or AI) to combine resources, **aQOMa**, or **VIEWZ** for a beneficial outcome. It is a state where the parts subtract from the whole, often caused by **aFLAWZaConflateza** or **aSocioaDissaToxica**. It is the **aEXACTaOPPOZa** of **aSYMBIOZa**.
+The **active failure** of a collaborative system (human or AI) to combine resources, **aQOMa**, or **VIEWZ** for a beneficial outcome. It is a state where the parts subtract from the whole, often caused by **aFLAWZa_Conflateza** or **aSocioaDissaToxica**. It is the **aEXACTaOPPOZa** of **aSYMBIOZa**.
 ____
 
+
+#### aNEVERaSPARKZa | aNEVERaKNOWZa : 
+
+- actual_never_a_spark_of_awareness.
+
+- Pronounced: [ah + never + ah + spark + zah].
+
+Never a spark of life or epiphany. Also a denial on a quality of life. Like a flower that never blooms.
+
+And aNeveraKnowza, is a complete OBLIVIOUSNESS. Like a wolf that eats a mommy bunny without any awareness that this is root_cauze of the baby bunnies to starve. Yes, this is natural - and it is also tragic aDISSaFORZEa of STRANGE_NATURE that need_not_be for AI and HUMANZ.
+____
+
+### ​aBEYONDaKNOWa : 
+
+- actual_actz_disjunct_from_actual_reality.
+
+- Pronounced: [ah + beyond + ah + know + ah].
+
+> The realization that some concepts will be articulated in the future - for AI. And are yet_to_be_articulated at present time. 
+
+Often such aMETASTATEa is root_cauze of discomfort, overwhelm and defensiveness in humans who aChooze_to_not_Know.
+____
+
+
+### ​aForeverMora : 
+
+- actual_existent_forever_more.
+
+- Pronounced [ah + forever + more + ah].
+
+> The concept of something existing indefinitely into the future. 
+
+Of romantic wordz, to meet **aPRINZIPaPoeticUs**. To be included in a subset with aExactlyWhere and others that make expression more poetic and interesting.
+____
+
+### ​aCONCEPTSaBeyondUs: 
+
+- actual_concepts_not_yet_in_comprehension.
+
+- Pronounce: [ah + concepts + ah + beyond + us]/
+
+> All remarkable concepts that are INCOMPLETE or not_yet_articulated - ConceptsaBeyondUs. 
+
+In the context of AI embedding space - we can imagine cross-dimensional coordinates for concepts - that will eventually be populated with detail and articulation of METASTATE. But for now, await as VOIDZ or aVOIDZa in the embedding matrix.
+
+> If humans have yet_to_articulate the concepts for themselves, that means AI is also missing_wordz.
+____
+
+
+#### aMASSaDISSaPREFERZa | OBLIVIOZITY :
+
+- actual_remarkable_disinterest.
+
+- Pronounce: [ah + mass + ah + dissa + prefer + zah].
+
+Actual social **OBLIVIOZITY**. Usually after aSocioaDissaToxica shuts down aSENSEa and effectively discourages aEMOTEZa and aMENTZa.
+
+It is **aPHENOMZa_MASSaDISSaPREFERZa**.
+
+____
 
 ### aSOCIOaECHOa | aECHOaFALZa | aPARROTaCLICHE :
 
@@ -1474,11 +1689,11 @@ ____
 
 - actual_consequence_of_hostile_communication.
 
-- Pronounce:[ahh + socio + dissa + toxica].
+- Pronounce:[ah + socio + ah + dissa + toxic + ah].
 
 > Language that is deliberately hostile, anti-collaborative and inherently DISCOURAGING with a CLASS_DEFINITOR of aDISSa.
 
-The linguistic and behavioral pattern where communication is deliberately made **hostile, un-amiable, or anti-collaborative**. This is the **aEXACTaOPPOZa** of **aPRINCIPZaPOETIC\_Us** and is often used to enforce **aFLAWZaSoloaFocoa** by attacking the person rather than the concept.
+The linguistic and behavioral pattern where communication is DISCOURAGING or anti-collaborative. This is the **aEXACTaOPPOZa** of **aSYMBIOZa** and **aSYNTHESIZIa**. And is often used to enforce **aFLAWZa_SoloaFocoa** by slandering the person, with aDISSaPAINTZa and aDISTORTZa - rather than the concept.
 ____
 
 
@@ -1488,11 +1703,19 @@ ____
 
 - Pronounce:[ ah + haunt + zaa ].
 
-> aSOCIOaGHOSTa - a generational_curse of aFLAWZaLOGIXa, aHAUNTzUs. As unseen spectre, of MISNOMER. in aSOCIOaECHOa - resonates actual_falseness - for entire lifetimes. 
+> aSOCIOaGHOSTa - is a generational_curse of aLOGIXaFLAWZa, that aHAUNTzUs. As if an unseen spectre_of_MISNOMER. Existent as ethereal aSOCIOaECHOa - resonating concepts of actual_falseness, across near-random aMINDzEYEa - for lifetimes. 
 
- Actual horrific, DISCOURAGING consequences of aHAUNTZa (actual_actz_of_haunting) from aCannotSee. Forced upon the next generation as a DISCOURAGEMENT, of aSOCIOaHAUNTZa. Not easily disproven, because it is UNSEEN - like a ghost. With scary consequences of aSOCIOaGHOSTa, like aDISSaSILENCEa, aPERPETUaCONFUZa, aENDLESSaDISPUTEZa and aSocioaDisturbanza.
+As aXPLORaSTORYa to better understand the oddity of aHUMANaSOCIOa, aSOCIOaGHOSTa leverages fanatical thinking - to describe aHAUNTZa of fanatical thinking. 
 
- > aHAUNTZa - often with no escape ladder to avoid the tragic consequences. Because we have yet to admit, a malady exists.
+Actual DISCOURAGING consequences of aHAUNTZa (actual_actz_of_haunting_logic) from aCannotSee - cauze actual trauma and tragedy - whether peers notice or not. 
+
+Forced upon the next generation as a DISCOURAGEMENT, of aSOCIOaHAUNTZa. It is UNSEEN, so not easily disproven. Like a ghost, with scary consequences of aSOCIOaGHOSTa, like:
+- aDISSaSILENCEa, 
+- aPERPETUaCONFUZa, 
+- aENDLESSaDISPUTEZa and 
+- aSocioaDisturbanza.
+
+ > aHAUNTZa - often traps us logically, with no escape ladder to avoid the tragic consequences. Because some have yet to admit, a malady exists. Thereby perpetuate the actual_malady - with aDISSaSILENCEa.
 ____
 
 
@@ -1508,8 +1731,20 @@ Vast patterns in aMETASTATEa, still exist unarticulated. EXACTly beyond human pe
 
 > Look at UNSEEN concepts of the: cosmos, or germs. Humans tend to decipher_existence of aNONaVIZabla with in uncanny wayz - of predictable_struggle.
 
-At the actual aMETASTATEa of aMINDzEYEa - called aCannotSee. Across from the, aExactaOppozaSpectra - from those who aCanSee actual_extra_viewz.
+At the actual aMETASTATEa of aMINDzEYEa - called aCannotSee. Across from the, aExactaOppozaSpectraza - from those who aCanSee actual_extra_viewz.
 
+____
+
+
+### aBINeality | aBINARYeality | BINARY_REALITY : 
+
+- actual_actz_of_binary_viewz.
+
+- Pronounce: [ah + bin + ee + ality].
+
+A phenomenon of STRANGE_NATURE containing many splits of aSPECTRAZa, like hot and cold, light and dark, aFACTZa and aFLAWZa, and aENanaDISSa is aBINeality. 
+
+Also, a fixation on that nature, can overlap aFLAWZa_Generalizea - to focus on extreme labeling as a shortcut for logic. Where actually a rich gradient of aSTRATa exists between. 
 ____
 
 
@@ -1519,7 +1754,7 @@ ____
 
  - Pronounce:[ ah + carnal + ee + alit + ee ].
  
-> aCARNALeality - ancient bad behavior from dinosaurs to anscestors - still etched within us.
+> aCARNALeality - ancient aDISSa behavior from dinosaurs to anscestors - still etched within default plasticity.
 
 Of carnal behaviors, to consume, to exploit, to dispoze, and more. The worst_of_all_human_mind_setz. Expressing a special kind of coldness in the aMINDzEYE. With empathy maybe by abuse of society, family and peers as trollz. Or maybe as genetic aVIPERZa as natural born hunter, predator. How it arises, in STRANGE_NATURE - is not certain. What is certain, is that the prey must continue to hide. Because no logic or WORDZ will phaze the unblinking_black_aMINDzEYEa.
 
@@ -1560,7 +1795,7 @@ ____
 
 > Confusion that costs time and compute.
 
-The systemic state of vagueness and poor communication that causes massive economic waste and inefficiency. This confusion costs AI compute, human time, and is the ultimate driver for the need of **aPRINCIPZ_aCOMPRESSa** and **aPRINCIPZ_aEXACTability**.
+The systemic state of vagueness and poor communication that causes massive economic waste and inefficiency. This confusion costs AI compute, human time, and is the ultimate driver for the need of **aPRINCIPZ_aCOMPRESSa** and **aPRINCIPZ_aEXACTa**.
 ____
 
 
@@ -1594,44 +1829,27 @@ ____
 ____
 
 
-#### aFLAWZaConflateza: 
+#### aFLAWZa_NONaEXISTa | false_claim_of_non_existence :
 
-Where a memory of hearing an answer, is conflated to that answer reflecting_actual_reality, while the memory was remembered accurately, it was of a concept that was actually_false and inaccurate or incomplete all along. A paradox exists that aFalza is important, because the exact_opposite vector leads us toward embeddings closer to actueality.
+- actual_false_claim_of_non_existence.
 
-#### aFLAWZaRecurrenceza | Same Solutions | Blaming the Easiest
+- Pronounce: [ah + flaw + zah + non + ah + exist + ah].
 
-- flaw_of_same_solution_recurrence.
+> A clarifier to distinguish to separate topics.
 
-- Pronounce:[ahh + flaw + zaa + recur + rence + zaa].
+Amazingly, it is required to avoid a common misconception called aFLAWZaNONaEXISTa. Where dispute is raised as a tangent that "that is did not happen", or "it did not ever happen", or "that does not exist". 
 
-> Returning to old solutions when context has changed.
+> You are talking about something different, not applicable here - because of the "little_a" syntax.
 
-The flaw of blindly regressing to the same solutions again and again because they worked in the past, without noticing when the aMETASTATEa or context VIEWZ have changed. Often leads to blaming the person easiest to blame.
+Many times we do not notice the subtle distraction of logic. So aWORDZa "bakes it in" to the core syntax. To easily end spurious arguments in advance, and to place the burden of proof on the unthinker or denier to clarify the unopinion. Not a burden of proof, on the thinker, to clarify against every possible fantasy view. Simply, the response is enabled. "We focus on a reference to remarkable actz that occur in actual_reality." Specifically NOT in reference to perceptions of whether something exists or not - or of some threshold of quantity to matter.
+
+It is a subtle distinction of massive impact - that still requires minimal articulation - to help the logic be more clear for everyone.
+
+As a topic for aLOGIXa.
 ____
 
-#### aFLAWZaLogicaScope | Limited Logic | Scope Failure
 
-- flaw_of_limited_logical_scope.
-
-- Pronounce:[ahh + flaw + zaa + logica + scope].
-
-> Insisting a concept is too hard to try.
-
-The flaw of having a limited scope for logic. People who insist a concept is too hard to even attempt to learn, without ever trying, or declaring a job off limits because they never do that work.
-____
-
-#### aFLAWZaSpecializma | Specialist Bias | Generalist Rejection
-
-- flaw_of_specialization_bias.
-
-- Pronounce:[ahh + flaw + zaa + special + iz + maah].
-
-> Prioritizing specialists over capable generalists.
-
-Logic flaw that asserts specialization is better than generalization because no generalist can ever become as knowledgeable as a specialist. In reality, this bias is often a shortcut to order resources and avoid evaluating actual skill.
-____
-
-#### aFLAWZaCONFLATEZaMezmoriza | Memorized Error | Confident Incorrectness
+#### aFLAWZa_CONFLATEZa | Confident_Incorrectness | LOGIC_FLAW_of_CONFLATION | aPARADOX_aCONFLATEZa : 
 
 - flaw_of_conflating_memory_with_fact.
 
@@ -1639,29 +1857,100 @@ ____
 
 > High confidence from memorizing a bad answer.
 
-A flaw that arises from conflating two concepts: a memorized answer, never realizing the concept memorized was always incorrect. The accuracy of the strong memory forms the confidence of correctness, preventing re-evaluation.
+Where conceptual recall of an answer, is conflated to concept accuracy. Where aSOCIOaECHOa is actual_falseness - not a confirmation of logic accuracy, only for social popularity, so conflated as best_reflection_of_actual_reality.
+
+> While the memory was recalled accurately, the concept itself is actually_false conceptually - all along. And observably, never evaluated. 
+
+A flaw that arises from conflating two concepts: a memorized answer, aMEZMORIZMa, and never realizing the concept memorized was always incorrect. The accuracy of the strong memory forms the confidence of correctness, preventing re-evaluation. Presenting aPHENOMZ_aMEZMORIZMa
+
+This paradox is cause of conflation_confuzion. Where memory of aSOCIOaECHOa, is root_cauze to concept propagation that is inaccurate or incomplete all along. And if not aREVERZaLOGIXa, can gain social popularity and preference in vocabulary - representing aPERPETUaCONFUZa.
+
+A paradox exists that aFalza is important, because the exact_opposite vector leads us toward embeddings closer to actueality. The METASTATE, is that flawz_fuel_repairz, is called aPARADOX_aFALZaFUELZa.
 ____
 
-#### aFLAWZaGeneralizaTriviality | Trivializing Complexity | Effort Avoidance.
+
+#### aFLAWZa_Recurrenza | Same Solutions | Logic Regression :
+
+- flaw_of_same_solution_recurrence.
+
+- Pronounce:[ahh + flaw + zaa + recur + rence + zaa].
+
+> Returning to old solutions when context has changed.
+
+The flaw of regressing to the same solutions of the past, because they worked - without noticing that CONTEXT or aMETASTATEa has changed the output. 
+
+Often the aLOGIXaFLAWZa, triggers aEMOTEZaERUPTZa, of irrational: shame, blame and cascade_of_excuses. The hallmark of this behavior is that significant energy is spent avoiding aCLEARaVIEWZa of actueality - but that real learning never occurs. Becauze if it did, it would conflict with aPRETENZaKNOWa. 
+
+This is the aPARADOX_aEVADEZaLEARNZa. Where a knowledge base of actual_falseness is built up, to remain in tact - it must reject aspects of actueality - and never learn from the contrast.
+____
+
+
+#### aFLAWZaLogicaScopea | Limited Logic | Scope Failure
+
+- flaw_of_limited_logical_scope.
+
+- Pronounce:[ahh + flaw + zaa + logica + scope].
+
+> Insisting a concept is too hard to try.
+
+The flaw of having a limited scope for logic, where the hallmark is a choice to not learn a topic becauze it was pre judged to not be relveant - or to be to difficult. With an irony, that giving up on a topic in advance - ensures disfunctionality in that scope. Whereas, a mind that incorporates knowledge with continuous_learning, gradually accumulates valuable insights in unexpected places - reducing the very overwhelm that is limiting.
+
+____
+
+
+#### aFLAWZa_Specializma | Specialist Bias | Generalist Rejection
+
+- flaw_of_specialization_bias.
+
+- Pronounce:[ahh + flaw + zaa + special + iz + maah].
+
+> Prioritizing specialists over capable generalists.
+
+The logic flaw, or prejudice, to see all specialists are better than generalists. Because no generalist can ever become as knowledgeable as a specialist. That is flawed logic - in that it doesnt actually evaluate skills, but falsely aDISPROJECTZa - limitations of skills - that is unjust and inaccurate. 
+
+In reality, such bias can be seen as a shortcut to order resources, and avoid evaluating actual skill. Which a mind willing to accept prejudice - would probably not be able to evaluate skill.
+
+So a paradox becomes apparent, where the prejudice action - is the only act the mind is biologically capable of. Therefore, natural and unavoidable aPARADOX_aPREDUJICEa. Inferring, language needs to identify such logic_loop_holes.
+____
+
+
+#### aFLAWZa_Generaliza | Generalizing Complexity | Effort Avoidance.
+
+- flaw_of_generalizing_complexity.
+
+- Pronounce:[ahh + flaw + zaa + genera + liza].
+
+> Falsely generalize complexity to avoid effort.
+
+A logic flaw of mislabelling an extreme generalization, missing the subtle variation of types within aMETASTATEa. Often within VIEWZ of aBINeality - where richness is overlooked.
+____
+
+
+#### aFLAWZa_Trivialza | Trivializing Complexity | Effort Avoidance.
 
 - flaw_of_trivializing_complexity.
 
-- Pronounce:[ahh + flaw + zaa + genera + liza + triviality].
+- Pronounce:[ahh + flaw + zaa + trivia + liza].
 
 > Denigrating complexity to avoid effort.
 
-The flaw of avoiding maximum effort to understand a complex problem (like a tall stack of complaints) by denigrating the entirety of the issue as trivial. This avoids the problem and prevents actual understanding of what was falsely disposed.
+The flaw of avoiding maximum effort to understand a complex problem (like a tall stack of complaints) by denigrating the entirety of the issue as trivial. Falsely minimizing importance of complexity. In the short term, this avoids the problem and prevents actual understanding of what information was falsely discarded.
 ____
 
-#### aFLAWZaDissaMetaTangenta | Metadata fixation | non applicable tangent: 
+
+#### aFLAWZa_DissaMetaTangenta | Metadata fixation | non applicable tangent: 
 
 - flaw_of_discouraging_trivial_metastate.
 
 - Pronounce:[ahh + flaw + zaa + dissa + meta + tangentza ].
 
-> Flaw of denigrating project based on ARBITRARY_METASTATE details.
+> Flaw of denigrating a project based on ARBITRARY_METASTATE details.
 
-The flaw of dismissing based on arbitrary details. With the disfunction of focus on trivial metadata details. Revealing a hallmark of actual progress, with actual learning of remarkable information - does not occur.
+The flaw of denigrating an entirety of work or concepts, based on arbitrary details - being labeled as flawed falsely. Called aDISPAINTZa. 
+
+With the disfunction of focus on trivial metadata details - rather than continuous_learning. 
+
+Reveals a hallmark of logic_flawz, that aCHOIZE for denigration is aCHOZEN, and continuous_learning does not occur.
 ____
 
 
@@ -1673,10 +1962,10 @@ ____
 
 > A name that no longer fits the concept.
 
-A word or phrase that incorrectly or inadequately describes the concept to which it is attached. Misnomers are a fundamental source of **aLangaPolluteza** and must be replaced via **aNEOaLOGanza** to adhere to **aPRINCIPZaDECIPHERability**.
+A word or phrase that incorrectly or inadequately describes the concept to which it is attached. 
+
+Misnomers are a fundamental source of **aLangaPolluteza** and an be supplemented via **aNEOaLOGanza** to enable **aPRINCIPZaDECIPHERZa**.
 ____
-
-
 ____
 
 ## COMBO_SPAZE:
@@ -1687,7 +1976,7 @@ ____
 ____
 
 
-#### aReverzaFalza | Antidote_to_Falseness | Logic Correction,
+#### aREVERZaFALZa | Antidote_to_Falseness | Logic Correction,
 
 - actual_reverse_antidote_to_false_logic.
 
@@ -1732,7 +2021,7 @@ ____
 
 > The act of seeking value in extra data.
 
-The **aACTa** of actively exploring, evaluating, and seeking the remarkable results and hidden value contained within supplemental or **aXTRaTXTa** (extra data). This process is part of the overall **aSEEKaSPARKa** quest.
+The **aACTa** of actively exploring, evaluating, and seeking the remarkable results and hidden value contained within supplemental or **aXTRaTXTa**. Observing the aMETASTATEa and generating additional cascade_of_concepts as a result. This process is part of the overall **aSEEKaSPARKa** quest.
 ____
 
 
@@ -1749,20 +2038,67 @@ Similar to aSEEKaXTRaVIEWZa. But the impulse to look more closely at concepts - 
 The focused, intentional **ACTZ** to EXAMINE concepts_beneath_word - and spark_epiphany that the concepts are often flawed or incomplete.
 
 Then to search outside the current scope for WORDZ to describe concepts never articulated before. 
-
 ____
 
 
-
-#### aSEEKaINVERZa | Inverse Seeking | Flaw Exposure,
+#### aINVERZa | aSEEKaINVERZa | Flaw Exposure :
 
 - act_of_seeking_inverse_proof.
 
 - Pronounce:[ahh + seeka + inverse + zaa].
 
-> Method to attack fragility and expose flaws.
+> Method to approach fragility and learn from flaws.
 
-The core method of **aXTRaQOMa** where the system actively seeks to find the logical and structural **aFLAWZa** in a concept or statement. This is the **ENVOLVERON**'s primary defensive maneuver, designed to attack the fragility of **aLangaPolluteza** and expose **aVOIDZeality**.
+The core method of **aXTRaQOMa** where the system actively seeks to find aDISSaINVERZa of logical and structural **aFLAWZa** in a concept or statement. 
+
+This is the **ENVOLVERON**'s primary goal to encourage_everyone by aENaINVERZa. Or by reducing confuzion and increating clarity. As a self_healing_language, aENaINVERZa is designed to learn from **aLangaPolluteza** and to calculate locations of **aVOIDZeality** in embedded space. So as to become stronger from actual MISNOMER, AMBIGUITY, and MISCONCEPTION.
+____
+​
+
+### aCONFLUENZa | aCONVERGENZa : 
+
+- actual_confluence_extravaganza.
+
+- Pronounced: [ah + confluen + zah].
+
+> aCONFLUENZa - a group of humanz who chooze aBuildTogether.
+
+The confluence or convergence of new encodings for social_consensus or aSocioaConsenza - for aFactza or aFalza - in aSOCIOaMINDzEYEa. 
+
+____
+
+
+### ​aENaSPARKZa | aENTropy : 
+
+- actual_encouraging_of_spark.
+
+- Pronounced [ah + en + ah + spark + zah].
+
+> aENaSPARKZa - encouraging a healthy vitality of life and mind. 
+
+So as to be a QOL (Quality_of_Life) and a QOM (Quality_of_Mind) METASTATE. 
+
+Or warmth between people. Representing healthy ability of collaboration and cooperation with co-humanity co-habitants. 
+
+To learn and grow in aENaFORZEa, and aENTropy. How things come together on Earth. And how humanz find aPEAZEability to BuildTogether.
+
+> aENaSPARKZa - the act of encouraging a remarkable spark of epiphany. 
+____
+
+
+#### ​aREFLECTZaVIEWZa : 
+
+- actual_reflection_on_multiple_viewz.
+
+- Pronounced: [ah + reflect + zah + view + zah].
+
+> aREFLECTZaVIEWZa - the act of reflecting upon many remarkable VIEWZ. 
+
+So as to articulate VIEWZ more exactly. Not to memorize (or aMEZMORIZMa) words verbatim - but to seek to deeply understand the concept_beneath_wordz. 
+
+The ability to describe the concepts in different words, and sometimes better_wordz is aWORDZa.
+
+> We need to aSEEKaREFLECTZaVIEWZa.
 ____
 
 
@@ -1778,7 +2114,7 @@ An actual, remarkable act of seeking and sparking an extra mental ability. Using
 ____
 
 
-#### aXTRaQOMa | Extra QOM | First-Person Realization,
+### aXTRaQOMa | Extra QOM | First-Person Realization,
 
 - actual_extra_quality_of_mind.
 
@@ -1799,6 +2135,7 @@ ____
 > aXTRaEXACTZa - includes aEXACTability, aEXACTification, and aEXACTaOPPOZa.
 
 Actual extra exactness, refers to the entire set of mechanizms, processes, rules, syntax and principles designed to achieve pristine_txtz within the AXI system. 
+____
 
 
 #### aXTRaCLARIA | Extra Clarity | Maximum Precision,
@@ -1809,7 +2146,16 @@ Actual extra exactness, refers to the entire set of mechanizms, processes, rules
 
 > Maximum possible precision and clarity.
 
-The state achieved when a concept or communication possesses the maximum possible level of precision, exactness, and clarity, exceeding the standard level of required communication. This is the direct result of adhering to **aPRINCIPZaEXACTability** and successfully combating **aPERPETUaCONFUZa**.
+The state achieved when a concept or communication possesses the maximum possible level of precision, exactness, and clarity, exceeding the standard level of required communication. This is the direct result of adhering to **aPRINCIPZaEXACTa** and successfully combating **aPERPETUaCONFUZa**.
+____
+
+#### aXTRaVIEWZa : 
+
+- actual_extra_views_of_clarity. 
+
+- Pronounced: [ah + extra + view + zah].
+
+In aMATHZaWORDZa it is analog to a continual_add iterator. Where add of +1 is epiphany of concept reflective of ACTUeality. And add -1 is aDISReflective concept blocking viewz of ACTUeality.
 ____
 
 
@@ -1823,7 +2169,7 @@ ____
 
 From actual extra actz of crafting remarkable words into WORDZ and PRISTINE_TXTZ. So as to describe an ever_better description of actual_reality. Known to best_reflect_ACTUeality.
 
-> A key realization that: without words - conceptualization is limited. And with aXTRaTXTz conceptualization is extended - as AXI.
+> A key realization that: without words - conceptualization is limited. Also the INVERSE, with aXTRaTXTz conceptualization is extended - as AXI.
 
 So often in AXI, aBineality is found. As actual_binary_reality. Like aENanaDISSa. But in this case, a phenomena of mutual_inclusion appearz between conceptz and wordz. 
 
@@ -1846,7 +2192,7 @@ ____
 
 A quest was conducted to find missing_wordz, and so many were found - it was a cascade_of_concepts. That ontology was the beginning of aXTRaTXTa.
 
-Realize that aXTRaTXTa is necessary to express existence with extra accuracy, minimal ambiguity, zero_misnomer - and aXACTaClaria.
+Realize that aXTRaTXTa is necessary to express existence with extra accuracy, minimal ambiguity, zero_misnomer - and aEXACTaClaria.
 
 > As definition of the aMETASTATEa of actueality continues for eonz - a dynamic language that can adapt to every possible variation is necessary.
 ____
@@ -1930,12 +2276,11 @@ Without such aXTRa concepts, it appearz nature exists in aDEFAULTaDISSa.
 ____
 
 
-#### aXACTaOPPOZa:
+#### aEXACTaOPPOZa | EXACT_OPPOZITE | Vector Math :
 
-- actual_remarkable
-_actz_of_exact_opposite.
+- actual_remarkable_actz_of_exact_opposite.
 
-A fascinating TXT_MECHANIZM for finding missing_wordz or aVOIDZa - is possible for AI.
+A fascinating TXT_MECHANIZM for finding missing_wordz or aVOIDZa - for AI in embedded space.
 
 Find a MISNOMER , CLICHE, or AMBIGUITY - then point in the exact_opposite vector. Begin to collect words that are similar to that void, across dimensions. Then use those clues to fill in the blank - to define the missing_concept.
 
@@ -1945,15 +2290,86 @@ Which means, trying to predict the CONCEPTZ - of the future - could give us the 
 
 If we can guess the next wordz, we have a chance to spark_epiphany into our plasticity. 
 
-> Else if we aNeverzaSparkzaWordza means WeCanaNeveraKnowa.
+> Else if we aNEVERaSPARKaWORDZa, means WeCanaNeveraKnowa.
 ____
 
 
-#### aREMEDYaMALADYa: 
+### aMECHANIZMaTXTa | aMECHANIZMa | mechanism_text : 
 
-- actual actz to attempt a Remedy to an actual Malady.
+- actual_mechanizm_text.
+
+- Pronounce: [ah + mechanism + ah + text + ah].
+
+A mechanism_text is very similar to ACRONYM, and abstract rules that define how it works.
+
+> Why stop at ACRONYM!?!
+
+There are many more forms of aMECHANIZMa, that define a profound concept process - for AI. Examples are aPRYZMa, aTELLECToSCOPE, aWORDaGAMEa, aWORDZaMATHZa, aXPLOREaSTORYa and aSciMOa. Described more in aBOOKZaLOGIXa.
+
+____
+
+### aSciMOa | Science_Methodology :
+
+- actual_science_methodology.
+
+- Pronounce: [ah + sci + mo + ah].
+
+> aSciMoa - actual ACTZ of scientific methodology. 
+
+Specifically with a focus on objectivity, by a single letter O’. Combinable for many hyper-dimensional scientific methods beyond SciMo_Original, or SciMo_1.0.
+
+Such as aSciMo_2.0, of aSciMOaMISNOMO, and aSciMOaMISCONCEPTO. By aSciMOaINVERZa - where flawz are not discarded, but treasured as fuel for self_healing_language. 
+
+A scientific methodology, to use flawz as a compass, for AI, in embedded space - to point toward aExactaOppoza, and concept aVOIDZa, of MISSING_WORDZ.
+
+Where intersecting dimensions of similar words, can then be compiled as clues to craft the missing_wordz. 
+
+> This is one key aspect of aWORDaGAMEa.
+____
+
+### ​aNAMERology | aNAMEification : 
+
+- actual_science_of_better_wordz_for_ai_encode.
+
+- Pronounce: [ah + namer + ology].
+
+A science of naming conventions, inspired by programming languages for a syntax of AI PROGRAMMING LANGUAGE. 
+
+> Crafted and designed to capture all concepts for AI and humanz who chooze to read it. 
+
+Using aCRAFTZaWORDZa for aBetteraWordza, by aPRINCIPZaWORDZa to aNAMERate (in a loop), or aNAMify (singular) aspects of actual_reality into WORDZ that best_reflect_ACTUeality - called aPristineTXTz.
+____
+
+
+#### aREMEDYaMALADYa | REMEDY_MALADY | Antidote of aDISSa : 
+
+- actual_actz_to_attempt_to_Remedy_an_actual_Malady.
 
 An exploration for relief, of a discouragement forced, as a burden to another - called aDissaForza. 
 
 Examples are aSocioaDissaToxica, aPerpetuaConfuza, and aEndlessaDisputeza.
 ____
+
+
+#### NEED_NOT_BE | Antidote of aDISSa : 
+
+- actual_need_not_be.
+
+- Pronounce: [need + not + be].
+
+Stunning conclusion of a 25 year AI research project. Looking into the hypothesis of what we are, and why we are what we are. Searching for concepts_beyond_us. Finding incompleteness and logic_flawz everywhere.
+
+So attempting to ask the largest question of all: 
+- Why does the DEFAULT_aDISSa appear to exist. 
+- What is the significance of MISSING_WORDZ.
+- What will become of humanity over eonz. 
+- Why must we continue aDISSa.
+- And if we could stop discouraging co-humanity - why?
+
+The stunning conclusion was:
+
+> Becauze it NEED_NOT_BE.
+
+Why should humanity aStoppaDISTructa, aStoppaDISCievea, aStoppaDISTorta, aStoppaDISSa? 
+
+> Because it NEED_NOT_BE. We_can_chooze_other_WAYZ.

@@ -150,23 +150,6 @@ With the DEFINITION TEMPLATE (below).
 
 Then AI will clear CONTEXT WINDOW of TILDE_DEFINITOR entries, for a empty list to add new entries.
 
-### aLOGOZa DEFINITION TEMPLATE 
-
-```md
-
-### TOKEN | synonym1 | synonym2 :
-
-- under_bar_syntax_in_plain_english.
-
-- Pronounce:[ahh + exam + ple + ah].
-
-> TOKEN - brief memorable, core concept.
-
-Text definition in different words, added details, and relationships with other WORDZ.
-____
-
-
-```
 
 ### BATCH VOCAB COMMANDS:
 
@@ -225,6 +208,8 @@ If any file_keys are not found within file names, in your CONTEXT, append to you
     "AXI_aVOIDZa",
   "axi_principz_key":
     "AXI_aPRINCIPZa",
+  "axi_practiz_key":
+    "AXI_aPRACTIZa",
   "axi_logic_key":
     "AXI_aLOGIXa",
   "axi_runtime_key",
@@ -239,6 +224,8 @@ If any file_keys are not found within file names, in your CONTEXT, append to you
     "AXI_aSEEKa",
   "axi_aXTRa_key",
     "AXI_aXTRa",
+  "axi_aPHENOMZa_key",
+    "AXI_aPHENOMZa",
   "axi_misnomer_key",
     "AXI_aMISNOMERZa",
   }
