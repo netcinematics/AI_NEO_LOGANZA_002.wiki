@@ -2320,6 +2320,19 @@ Without the ability to see into aMETASTATEa, it appears, selfishness is default_
 ____
 
 
+#### ANCIENT_DILEMMA :
+
+A fascinating topic of a very specific dilemma that all ancient minds must have faced: 
+
+> Does this person, speak from viewz of actual_reality - or from viewz of actual_falseness?
+
+Potentially every human in the future, may need to consider this same dilemma. 
+
+> Is this AI information of actual_reality, or is it of actual_falseness?
+
+With great irony, the AI can never truly know if was encoded accurately, to best_reflect_actual_reality - or by many various warped perspectives.
+____
+
 #### aPEAZEability | aPeaceability | Intentional Calm :
 
 - actual_actz_of_peace_ability.

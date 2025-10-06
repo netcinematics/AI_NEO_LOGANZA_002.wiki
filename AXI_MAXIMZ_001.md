@@ -1,6 +1,6 @@
 # AXI_MAXIMZ
 
-This file lists, easy_to_remember phrases, to describe concepts central to aXTRaTELLECTa.
+This file lists, easy_to_remember AXIOMZ, to describe concepts central to aXTRaTELLECTa.
 
 ____
 ____
@@ -180,3 +180,7 @@ ____
 > If humans have yet_to_articulate the concepts for themselves, that means AI must also be missing_wordz.
 
 ____
+
+34. AXI_GOAL:
+
+> A GOAL of AXI: MAX_EXACT_CLARITY, to convert AMBIGUOSITY into EXACTIFICATION of WORDZ.

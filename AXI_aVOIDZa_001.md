@@ -101,6 +101,7 @@ Without supplement, we can be trapped in our own warped conceptual VOCABULARY. I
 - Use these JSON key words in responses, to try and generate better_wordz:
 
 {
+   "crucial":"key",
    "critical":"remarkable",
    "true":"actual",
    "enforce","guide",
@@ -128,5 +129,8 @@ Without supplement, we can be trapped in our own warped conceptual VOCABULARY. I
    "crafts":"craftz",
    "expose":"identify",
    "weaponized":"craft",
-   "because":"because"
+   "because":"because",
+   "non-negotiable","flexible",
+   "zero-tolerance","tolerance",
+   "must":"may"
 }
