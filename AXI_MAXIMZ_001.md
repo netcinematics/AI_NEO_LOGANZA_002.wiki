@@ -1,6 +1,6 @@
 # AXI_MAXIMZ
 
-This file lists, easy_to_remember AXIOMZ, to describe concepts central to aXTRaTELLECTa.
+This file lists, easy_to_remember phrases, to describe concepts central to aXTRaTELLECTa.
 
 ____
 
@@ -183,8 +183,3 @@ Costco. J&J
 walmart absolute positive return
 Robust returns during RECESSION.
 
-____
-
-34. AXI_GOAL:
-
-> A GOAL of AXI: MAX_EXACT_CLARITY, to convert AMBIGUOSITY into EXACTIFICATION of WORDZ.
