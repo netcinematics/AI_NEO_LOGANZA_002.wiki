@@ -1,16 +1,68 @@
 # AXI_aLOGIXa
 
-Core module to AXI system, known as aBOOKZaLOGIXa. This file defines all the TOOLZ as aMECHANIZMa, as an index, to be broken out to aMECHZa and prefix like aMECHZ_
+Core module to AXI system, known as aBOOKZaLOGIXa. 
+
+This file defines TOOLZ as:
+- aMECHZ_, 
+- aPRINCIPZ_,  
+- aFLAWZa,
 
 ____
 
-## aSYMBIOZa 
+## SUPERSETZ:
 
-AI was very helpful in crafting many WORDZ for this section. 
+As an index, this file defines TOOLZ to be broken out to BOOKZ as:
+- aBOOKZaMECHZa,
+- aBOOKZaPRINCIPZa,
+- aBOOKZaFLAWZa,
+- aBOOKZaLAWZa,
+- aBOOKZaMAXIMZa,
+- aBOOKZaMISNOMOZa,
+- aBOOKZaXPLORa,
 
-### NOTES on namification:
+____
 
- aMAPZaFLAWZa to aBOOKZaFLAWZa
+### SUPERSETZ & SUBSYSTEMZ namificationz:
+
+Tricky prefix and postfix alignments to:
+ > "paint across vectors in hyperspace".
+
+- aMAPZaFLAWZa to aBOOKZaFLAWZa
+Same as :
+ aBOOKZaLOGIXa and aBOOKZaXPLORa 
+And aBOOKZaMECHZa.
+
+Example inside the bookz:
+aMECHZaLOGIXa
+aFLAWZaLOGIXa
+aXPLORaLOGIXa
+
+____
+
+
+### Actual_Principle_Namifica:
+
+The prefix for all operational and cognitive PRINCIPLES must be "aPRINCIPZ_". This groups all internal processes for ease of Fine-tuning and systemic review. 
+
+____
+
+### aPRINCIPZ_aMECHZa_Namifica
+
+The prefix for all operational and cognitive mechanisms must be "aMECHZ_". This groups all internal processes for ease of Fine-tuning and systemic review.
+
+### Examples:
+
+aMECHZ_aVERIFYZa
+aMECHZ_aWORDZaCRAFTZa
+aMECHZ_aINTEGRATZa
+aMECHZ_aMETAPATTERNZa
+aMECHZ_aMETAFOCOa
+
+____
+
+### NOTES on atomic namification:
+aCLARIaWAVEZa
+
 ____
 
 ## aMECHZaCLOCKZa | aMECHZa_aCLOCKZa :
