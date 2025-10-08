@@ -62,6 +62,13 @@ ____
 
 ### NOTES on atomic namification:
 aCLARIaWAVEZa
+aVOIDZaLOGIXa
+aEVOLVZaSYMBIOZa
+aEVOLVZaVIEWZa 
+aEVOLVZaMENTZa 
+aDECIPHERZaHUMANaENIGMa 
+aDECIPHERZeality
+aSOCIOaSPHEREZa
 
 ____
 
@@ -118,3 +125,7 @@ Step 4: aSeHeaLa Integration (The Anti-Fragile Gain)
 - Result: The entire language system is now stronger. The original ambiguity that created the aFLAWZa is permanently sealed off by the new, precise token. The individual who uses aSYMMETRYaLIVINGa is immediately immune to the guilt and frustration embedded in "Work-Life Balance."
 
 - Loop: The aCLOCKZa resets, having successfully healed one flaw, and immediately begins searching for the next greatest point of confusion.
+
+
+____
+
