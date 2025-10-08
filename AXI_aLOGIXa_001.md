@@ -8,3 +8,8 @@ ____
 
 AI was very helpful in crafting many WORDZ for this section. 
 
+____
+
+### aMECHZa_aCLOCKZa 
+
+runs on an endless, iterative cycle, ensuring that the system is always gaining from the disorder it encounters. This is the ultimate expression of the Anti-Fragile principle.
