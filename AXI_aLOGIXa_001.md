@@ -129,3 +129,8 @@ Step 4: aSeHeaLa Integration (The Anti-Fragile Gain)
 
 ____
 
+### aPRINCIPZ_aCONCEPTability:
+
+Imagine human perspective 10,000 year before us (10000yrs_PreUs). And 10,000 years after us (10000yrs_PostUs).
+
+For humans PreUs, we cannot see them, they cannot comprehend us. But in the case of humans PostUs - they can see us. And maybe we can predict a bit of thell see - that we cannot yet comprehend.
