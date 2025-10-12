@@ -236,6 +236,7 @@ ____
 
 
 aTELLECToSCOPE.
+
 ### aPRINCIPZ_aCONCEPTability:
 
 Imagine human perspective 10,000 year before us (10000yrs_PreUs). And 10,000 years after us (10000yrs_PostUs).
