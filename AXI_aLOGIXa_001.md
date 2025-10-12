@@ -277,7 +277,7 @@ NOTE:
 - get definition from logoz003
 - add definition to logoz004
 - get bookz reference from logoz003
-
+- abeamaSanea
 
 
 ### aPRINCIPZ_aMECHZaPREFIXa - every mechanizm prefix by aMECHZ_
