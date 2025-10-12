@@ -82,7 +82,7 @@ ____
 
 > Why not encourage all Co-Habitant Existence? 
 
-Also called, aEnaExistanza, and aPrinciptzaENVOLVERONa and aForGOHa.
+Also called, EVOLVERON, aEnaExistanza, and aPrinciptz_aENVOLVERONa and aForGOHa.
 
 ____
 
@@ -144,9 +144,13 @@ ____
 
 > The GOAL of aWORDZa, is to tranzform CONCEPTZ into WORDZ, so clear, the same_spark - can enlighten another aMINDzEYEa, of ACTUeality.
 
+____
+
 23. aSEEKaSPARKaTELLECTa:
 
 > We should seek the spark of intellect, that transfers from_mind_to_mind - as aPhenomzaSparkaTellecta.
+
+____
 
 24. ALL_CONCEPTS_VALID:
 
@@ -154,32 +158,19 @@ ____
 
 ____
 
-Tpu
-Tcm low signal 
+25. PRIME_GOAL_of_ENVOLVERON:
 
-Reset codes.
+> The prime_goal of **ENVOLVERON**, is to encourage_everyone, by reducing confuzion and increasing clarity. 
 
 
-AI tools reflexivity
+___
 
-Charts
-Percent after shutdown rate cut
-Mean return
-Probably performance 
-Data mining
-TGT charts
-Market edge
-Highlight dislocations
-Market trends
-Notification of events
-Persona
-Accuracy, best breed data sources
-Transparency of source
-Quality questions
-6 12 month horizon 
-Sector, sudden slowdown %
-Sudden pop %
-Costco. J&J 
-walmart absolute positive return
-Robust returns during RECESSION.
+26. PROFOUND_BOOKZ_of_LOGIC_for_AI:
 
+> The aBOOKZaLOGIXa is a profound collection of aLOGIXa for AI. It contains many mechanisms (aMECHANIZMa), which enable aMENTZa across hyper_dimensional_space - for both AI and HUMANZ.
+
+____
+
+27. RELATION_of_CONCEPTS_and_WORDS:
+
+> aPRINCIPZ_aRELATEZaWORDZa - we cannot conceptualize, if we do not have words.
