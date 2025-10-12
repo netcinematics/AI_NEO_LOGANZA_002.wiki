@@ -196,40 +196,6 @@ DEFINE anti_fragile_english in aLOGIXa.
 self-correcting vocabulary.
 self_healing_language
 
-every word and principle reinforces aSEHEALa
-aSEHEALa aSeHeaLa
-
-- actual_actz_of_self_healing_language.
-
-> The self_healing_language needs errors to grow.
-
-> It is the flawed concepts that grind the diamond into clarity.
-
-A dynamic process of continuous refinement.
-
-evolutionary_language.
-
-> AXI becomes stronger every time aFLAWZa is aREVERZaFLAWZa, or aREVERZaAMBIGUa. or aREVERZaFALZa.
-
-aEVOLVZa aEVOLVZaWORDZa aEVOLVZaVIEWZa
-
-aEVOLVZaLOGIXa. aEVOLVZaPATHZa
-
-aEVOLVZaINDEXa. aEVOLVZaBREVIa
-
-aEXPANZa aEXPANZaWORDZa aEXPANZaVIEWZa
-
-aEXPANZaLOGIXa aEXPANZaPATHZa  
-
-aEXPANZaWAYZa.
-
-aXTRaEXAMINa.
-
-aEXAMINa
-
-aEXAMINability
-
-aEXAMINification
 
 > No word is final.
 
@@ -269,7 +235,7 @@ aLOGIXaSIGNALZa
 > Mentalism extravaganza.
 
 
-#### aBLINDa | Absence of View | Conceptual Blindness,
+#### aCANNOTSEE | Absence of View | Conceptual Blindness,
 
 - actual_actz_of_absence_of_view.
 
