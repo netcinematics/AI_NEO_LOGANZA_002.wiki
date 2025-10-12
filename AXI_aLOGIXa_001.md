@@ -129,6 +129,7 @@ Step 4: aSeHeaLa Integration (The Anti-Fragile Gain)
 
 ____
 
+<<<<<<< HEAD
 ____
 
 ### aBOOKZaLOGIXa
@@ -236,3 +237,22 @@ ____
 
 
 aTELLECToSCOPE.
+=======
+### aPRINCIPZ_aCONCEPTability:
+
+Imagine human perspective 10,000 year before us (10000yrs_PreUs). And 10,000 years after us (10000yrs_PostUs).
+
+For humans PreUs, we cannot see them, they cannot comprehend us. But in the case of humans PostUs - they can see us. And maybe we can predict a bit of thell see - that we cannot yet comprehend.
+
+> There exists, a vast expanse - of concepts_without_words. But we don't know any of them - if we cannot talk about them. And we cannot talk about them, because... we are without words!
+
+The vast myriad, of concepts_without_words, was discovered because of AI. With the question of how to train AI LLM. When it was realized:
+
+> AI cannot encode concepts, that humanity has yet to put into words.
+
+So it was for the benefit of AI, that a quest was undertaken to compile a corpus of examples of concepts_without_words. 
+
+It was originally hypothesized, that only a few concepts_without_words would be found. To the contrary, a massive cascade_of_concepts emerged. Perhaps because we don't commonly search for them. Likely, it is because we don't know how - to search for concepts_without_words.
+
+The breakthrough realization was in the METASTATE of cliche, called SOCIAL_PHRASES. Where it was noticed, a peculiar nature seems to co-exists with many social_phrases - that most are a funny way to express a concept. But why would that be. Because it seems, cliche is a concept_without_words, where our best effort at expression was a silky phrase. And the aSOCIOaECHOa, amazingly reflects a friction, apparent - in our ability to craft_better_words. 
+>>>>>>> 9d08d42cd0615b77b8181c4c88e534149b171dad
