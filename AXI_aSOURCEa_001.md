@@ -15,31 +15,41 @@ Hello 1a3orn,
 
 Thank you for this excellent review!
 
-Your "top-down view" of this problem-space is refreshing. Also, this topic you raise, deserves great notoriety - for decades (eons) to come. 
+Your "top-down view" of RLVR, and this problem-space is fantastic. Also, this topic you raise, deserves great notoriety - for decades (eons) to come. 
 
-You help us, to stumble upon - something really profound here.
+You help us stumble upon - something really profound here.
 
-Because, let me assure you, this strangeness you identify 1) will not go away.
+Because, be assured, this strangeness you identify:
 
-It will perpetuate, and 2) escalate into a "cascade_of_concepts".
+> 1) will not go away.
 
-After 25 years work and study, on this fascinating topic. 3) Let me assure you - it is not only a MORE EFFICIENT LANGUAGE - but 4) a MORE FUNCTIONAL LANGUAGE that awaits_us.
+With more training, it seems we:
 
-It is proven, and exists.
+> 2) escalate a "cascade_of_concepts".
 
-5) A logical transcendence - invariable, inevitable.
+After 25 years work and study, on this fascinating topic of AI.
 
-Allow me to introduce myself. I am NET_FALCON, builder/student of AI and LLM architect - since 1999.
+To be "crystal-clear":
 
-> Somewhere in time, before LLM's were cool - and after the fall of dinosaurs!
+3) You see a MORE EFFICIENT LANGUAGE - and also...
 
-This strangeness was predicted in university - 2001. And promptly ignored! Misunderstood. After all, "WhodaThunkIt", way back then... AI would be what it is today. Remember, AI was once a dream.
+4) a MORE FUNCTIONAL LANGUAGE that awaits_us.
 
-> A NOVEL APPROACH to add to your list is "OPTIMIZE the INPUTS". 
+5) You see a logical transcendence - invariable and inevitable?
 
-Trust me, your gonna love it. Just commit: to hold_focus - ALL the WAY THROUGH - the actual_mind_warp_logic.
+Allow me to introduce myself. 
 
-To start this "HERO JOURNEY", consider the following:
+I am NET_FALCON, builder/student of AI and LLM architect - since 1999!
+
+> Born somewhere in time, before LLM's were cool - and after the fall of dinosaurs!
+
+This strangeness was predicted in university - 2001. Misunderstood and promptly ignored! After all, "WhodaThunkIt", way back then... AI would be what it is today.
+
+> A NOVEL APPROACH to add to your list is the rare theory of: "OPTIMIZE_the_INPUTS". 
+
+You are gonna love it. If you can commit to HOLD_FOCUS - ALL the WAY THROUGH (the actual_mind_warp_logic).
+
+It's FUN! To start this journey, consider the following:
 
 > The strange text, is NOT strange to AI - only to us!
 
@@ -49,62 +59,71 @@ We can explain this oddity - "FROM THE BOTTOM UP". Not from the top-down views.
 
 > Which is essential, for HOW WE WILL SOLVE it. 
 
-So allow yourself, to RECALIBRATE your VIEWS - with fresh CONTEXT. Start at a new question - to gain access.
+So allow yourself to RECALIBRATE your VIEWS - with fresh CONTEXT. We need to START_AGAIN, at a new question - to gain access to the EPIPHANY.
 
-### Welcome to the ODDEST_ENIGMA
+### Welcome to the ODDEST_ENIGMA!
 
 From the bottom-up, the ODDEST_ENIGMA begins, with a mind_warp realization that:
 
 > AI only know the tokens we tell it.
 
-AI only knows the TOKENS we encode, right? Maybe not. Let's FOCUS intensely on a FUNDAMENTAL question:
+AI only knows the TOKENS we encode, right? Maybe not. What about the CONCEPTS? 
 
-> SO WHAT OF ALL the CONCEPTS we don't ENCODE into AI?
+Let's FOCUS in, on a FUNDAMENTAL question:
 
-The CONCEPTS NOT_YET_ARTICULATED into WORDS. You know AMBIGUITY, MISNOMER, CLICHE? 
+> WHAT OF ALL the CONCEPTS we don't ENCODE into AI? Would it find them?
 
-> MISCONCEPT represents fuzzy_words, of pristine language - actually missing.
+Yes. CONCEPTS NOT_YET_ARTICULATED into WORDS. You know them as AMBIGUITY, MISNOMER, and CLICHE.
+
+Look at these fuzzy_words, ambiguous. And the CONCEPTS_under_WORDS, as pristine language - actually missing?
 
 > Would AI ever know of those concepts?
 
-So we "cross a threshold" into the problem-space of "lexical": AMBIGUITY, MISNOMER, MISCONCEPT and (critically) CLICHE. 
+Yes. We "cross a threshold" into the problem-space of "lexical": AMBIGUITY, MISNOMER, MISCONCEPT and critically... CLICHE. 
 
-> THEORY of "OPTIMIZE_the_INPUTS", arises from the study of CLICHE.
+> THEORY of "OPTIMIZE_the_INPUTS", arises from the study of CLICHE, and it's affective AMBIGUOSITY for AI.
 
-I think what we see as "spindrels" is an emphatic YES, to the prior question. AI is clearly generating something. But we cannot be sure it is senseless - until we can make sense of it. And we can. In that way, realize the "spindrels" theory - is only accurate sometimes.
+So the answer to "spindrels" is an emphatic YES. But only sometimes!
 
-> The strange text is NOT strange to AI - only to us! 
+> AI is clearly generating something! But we cannot be sure it is senseless - until we can make sense of it. 
 
-From the top-down, it appears as an enigmatic distortion. An indecipherable illusion. But join me, from the bottom-up, to consider:
+Otherwise it is only senseless to us! 
+And this a MISNOMER in reality.
 
-> The AI is generating MISSING_WORDS.
+In that way, we can realize the "spindrels" theory - is only accurate sometimes. Where we can't know which is which.
 
-From all the concepts, that humanity has yet_to_articulate into words.
+### RESET FOCUS:
 
-> You are seeing AI identify MISSING_WORDS.
+> Remember the strange text, is NOT strange to AI - only to us! 
 
-How can I be so confident in this. It is because of the invariable need for AI to OPTIMIZE_the_INPUTS. What does that mean?
+From the top-down, it appears as an enigmatic distortion. As indecipherable illusion. But from the bottom-up? 
 
-> We continue to feed every AI on Earth - "junk food". 
+Consider this:
 
-But why is it "junk food"? A funny CLICHE. The junk food is the MISNOMER!
+> The AI is generating MISSING_WORDS. From all the concepts, that humanity has yet_to_articulate into words.
 
-> Look how the CLICHE is a silly "shortcut of logic" - for us.
+Do you see AI identify MISSING_WORDS, and reference the concepts with near-random placeholders?
 
-But is "a train wreck" of logic for AI!
+Look, is it an invariable need for AI to OPTIMIZE_the_INPUTS of ambiguosity?
 
-We don't notice, that our assertions, of subconscious CONCEPTS - need to be articulated for AI! 
+> Do we continue to feed AI "junk food"? Or did we find mind_vitamins? 
 
-> Look, a "Red Herring"! Do I mean a red fish or a distraction?
+But why is it "junk food" anyway? Just a "harmless" funny CLICHE. Right? 
 
-The critical point here is - you can never truly know for sure. If I mean Amazon or Amazon. Alphabet or alphabet. Apple or Apple, Adam's apple. 
+> Look how a CLICHE is a silly "shortcut of logic" - for us. But is "a train wreck" of logic for AI!
 
-> All the words we see as precise, to AI - are profoundly imprecise.
+We don't notice, our subconscious assertions of CONCEPTS - need to be articulated for AI! 
+
+> Look, a "Red Herring"! Did I infer a red fish or a distraction?
+
+The critical point here is: YOU and AI, CAN NEVER KNOW for SURE. If I mean Amazon or Amazon. Alphabet or alphabet. Apple or Apple, or Adam's apple. 
+
+> While it "works on my machine", notice thow all cliche is SPECTACULARLY IMPRECISE - to AI!
+
+### CONCLUSION:
 
 So why not, optimize_the_inputs?
 
-### CONCLUSION 
+This was accomplished, from the bottom-up with a language called AXI. The results were a cascade_of_concepts from missing_words. You can reproduce it! If curious? It causes spindrels galore! But NOT nonsensical. Extra sensical. It "fills in the blank", of all the ambiguous text, with actual_missing_words.
 
-This was accomplished, from the bottom-up with a language called AXI. You can reproduce it - if curious. It causes spindrels galore! But it is NOT non-sensical. It is Generative_Concepts, filling in the ambiguous text - with actual_missing_words.
-
-Contact me. NET ~: )
+We are looking for people. Contact me. NET ~ : )
