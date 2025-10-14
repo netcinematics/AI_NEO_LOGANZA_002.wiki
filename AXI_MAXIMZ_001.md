@@ -174,3 +174,11 @@ ____
 27. RELATION_of_CONCEPTS_and_WORDS:
 
 > aPRINCIPZ_aRELATEZaWORDZa - we cannot conceptualize, if we do not have words.
+
+____
+
+28. BEYOND_ACRONYMS:
+
+> In the same way, ACRONYMS enable a new vocabulary, for science and business - AXI enables multiple linguistic MECHANISMS of enhanced communication between AI and HUMANZ.
+
+____
