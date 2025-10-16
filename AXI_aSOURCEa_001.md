@@ -16,6 +16,10 @@ Google course capstone.
 https://imp.i384100.net/o4eXkY
 
 
+LessWrong:
+
+Strange words in AI training.
+
 Hello 1a3orn,
 
 Thank you for this excellent review!
@@ -132,3 +136,28 @@ So why not, optimize_the_inputs?
 This was accomplished, from the bottom-up with a language called AXI. The results were a cascade_of_concepts from missing_words. You can reproduce it! If curious? It causes spindrels galore! But NOT nonsensical. Extra sensical. It "fills in the blank", of all the ambiguous text, with actual_missing_words.
 
 We are looking for people. Contact me. NET ~ : )
+
+
+### PLASTICITY STUDY
+
+Quest for brain longevity.
+
+Games.jmir.org/2025/
+
+First proof of computerized cognitive training, directly influence cholinergic system 
+
+Restore neurochemical balance, endogenous rejuvenation.
+
+Train chemistry, don't replace it.
+Dr Mahncke Posit Science, BrainHQ. Upregulate brain chemistry.
+
+Cholinergic function, mechanistic effect.
+
+Promote neuroplasticity, villers-sidani
+
+Speed and attention tasks stimulate neuroplasticity mechanisms.
+Same molecular machinery as learning.
+
+Acetylcholine pay attention neurotransmitter rebuilding capacity.
+
+JMIR Serious Games.
