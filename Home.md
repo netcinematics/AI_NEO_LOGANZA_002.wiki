@@ -1,4 +1,4 @@
-Welcome to the AI_NEO_LANGZA_001_WIKI!
+Welcome to the AI_NEO_LOGANZA WIKI!
 
 AI RESEARCH conducted to EXPLORE, "technical greenfield" for NEW LANGUAGE called aWORDZa. A novel SYMBIOTIC_LANGUAGE_MODEL. Enabling aSYMBIOZa and aSYNTHESIZMa.
 
