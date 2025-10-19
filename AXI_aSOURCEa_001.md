@@ -23,6 +23,11 @@ https://www.linkedin.com/redir/redirect/?url=https%3A%2F%2Fwww%2Eagidefinition%2
 
 https://www.linkedin.com/redir/redirect/?url=https%3A%2F%2Farxiv%2Eorg%2Fabs%2F2510%2E14972&urlhash=Hz5K&isSdui=true
 
+### persuasion
+
+https://www.linkedin.com/redir/redirect/?url=https%3A%2F%2Farxiv%2Eorg%2Fabs%2F2509%2E21054&urlhash=MEd6&isSdui=true
+
+
 ### LessWrong:
 
 Strange words in AI training.
