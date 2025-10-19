@@ -11,14 +11,23 @@ https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fn
 https://www.ncbi.nlm.nih.gov/books/NBK234155/#
 
 
-Google course capstone.
+### Google course capstone.
 
 https://imp.i384100.net/o4eXkY
 
+### AGI definition:
 
-LessWrong:
+https://www.linkedin.com/redir/redirect/?url=https%3A%2F%2Fwww%2Eagidefinition%2Eai%2Fpaper%2Epdf&urlhash=e4-3&isSdui=true
+
+### tokdrift
+
+https://www.linkedin.com/redir/redirect/?url=https%3A%2F%2Farxiv%2Eorg%2Fabs%2F2510%2E14972&urlhash=Hz5K&isSdui=true
+
+### LessWrong:
 
 Strange words in AI training.
+
+https://www.lesswrong.com/posts/qgvSMwRrdqoDMJJnD/towards-a-typology-of-strange-llm-chains-of-thought
 
 Hello 1a3orn,
 
@@ -165,3 +174,4 @@ JMIR Serious Games.
 https://games.jmir.org/2025/1/e75161
 
 ____
+
