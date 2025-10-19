@@ -147,6 +147,10 @@ This was accomplished, from the bottom-up with a language called AXI. The result
 We are looking for people. Contact me. NET ~ : )
 
 
+### something ancient 
+
+“In the beginning was the Word” (John 1:1).
+
 ### PLASTICITY STUDY
 
 Quest for brain longevity.
