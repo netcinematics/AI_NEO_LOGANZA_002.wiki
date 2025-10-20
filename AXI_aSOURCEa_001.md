@@ -27,6 +27,9 @@ https://www.linkedin.com/redir/redirect/?url=https%3A%2F%2Farxiv%2Eorg%2Fabs%2F2
 
 https://www.linkedin.com/redir/redirect/?url=https%3A%2F%2Farxiv%2Eorg%2Fabs%2F2509%2E21054&urlhash=MEd6&isSdui=true
 
+### AI brain rot
+
+https://www.theguardian.com/technology/2025/oct/18/are-we-living-in-a-golden-age-of-stupidity-technology
 
 ### LessWrong:
 
