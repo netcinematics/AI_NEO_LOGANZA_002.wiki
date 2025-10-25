@@ -18,6 +18,15 @@ It is a node.js server that can churn on cron jobs.
 
 ____
 
-> New CONCEPTS require new vocabulary.
+### key premise
+
+> 1. New CONCEPTS require new vocabulary.
+
+> 2. Exact vocabulary reveals new CONCEPTS.
+
+> 3. AI is a major catalyst for new human intellect ability - exactly_where, we use AI to innovate vocabulary.
+
+Recently, I taught Gemini a new LANGUAGE. "GEM" learned it immediately and fantastically!
+
 
 
