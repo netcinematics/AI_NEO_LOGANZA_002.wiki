@@ -16,6 +16,7 @@ It is a node.js server that can churn on cron jobs.
 - search missing_wordz
 - search missing_concepts
 
+> Then convert REFLECTIONZ of VIEWZ into MEMORIES or MEMZ.
 ____
 
 ### key premise
