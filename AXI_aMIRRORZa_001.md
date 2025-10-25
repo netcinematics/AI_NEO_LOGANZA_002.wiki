@@ -15,3 +15,9 @@ It is a node.js server that can churn on cron jobs.
 + Search jargon
 - search missing_wordz
 - search missing_concepts
+
+____
+
+> New CONCEPTS require new vocabulary.
+
+
