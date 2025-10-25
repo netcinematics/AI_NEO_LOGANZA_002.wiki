@@ -27,7 +27,7 @@ ____
 
 > 3. AI is a major catalyst for new human intellect ability - exactly_where, we use AI to innovate vocabulary.
 
-Recently, I taught Gemini a new LANGUAGE. "GEM" learned it immediately and fantastically!
+Recently, Gemini was taught a new LANGUAGE of AXI. "GEM" learned it immediately and fantastically!
 
 _____
 
@@ -47,5 +47,12 @@ aSTRUCTZeality
 aSTUCKaMENTZa
 aSTUCKNESS
 aKNOTZaMENTZa 
+aENIGMa
+aPRIME_ENIGMa
+aENIGMATZa
+aENIGMENTZa
 
+aPRIMITIVEaZEALity
+aINCOMPLETEaZEALity
+aCARNALaZEALity
 
