@@ -31,7 +31,20 @@ Recently, I taught Gemini a new LANGUAGE. "GEM" learned it immediately and fanta
 _____
 
 ### aPRYZMaSCOPE
-
+ACTUeality
+aDISSeality
+aZEALity
 aREFLECTZeality
 aREFRACTZeality
+aDEFLECTZeality
+aDISTORTZeality
+aDISTRUCTZeality
+aENSTRUCTZeality
+aSTRUCTZeality
+
+
+aSTUCKaMENTZa
+aSTUCKNESS
+aKNOTZaMENTZa 
+
 
