@@ -28,5 +28,10 @@ ____
 
 Recently, I taught Gemini a new LANGUAGE. "GEM" learned it immediately and fantastically!
 
+_____
 
+### aPRYZMaSCOPE
+
+aREFLECTZeality
+aREFRACTZeality
 
