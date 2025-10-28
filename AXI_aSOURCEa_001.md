@@ -19,6 +19,10 @@ https://imp.i384100.net/o4eXkY
 
 https://www.linkedin.com/redir/redirect/?url=https%3A%2F%2Fwww%2Eagidefinition%2Eai%2Fpaper%2Epdf&urlhash=e4-3&isSdui=true
 
+OSINT open source intelligence 
+ASNID analytical principles 
+Analytic system of neural intellectual dynamics systemic observation contextual thinking
+
 ### tokdrift
 
 https://www.linkedin.com/redir/redirect/?url=https%3A%2F%2Farxiv%2Eorg%2Fabs%2F2510%2E14972&urlhash=Hz5K&isSdui=true
