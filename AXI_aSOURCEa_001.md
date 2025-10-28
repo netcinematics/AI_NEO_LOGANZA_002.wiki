@@ -31,11 +31,18 @@ https://www.linkedin.com/redir/redirect/?url=https%3A%2F%2Farxiv%2Eorg%2Fabs%2F2
 
 https://www.theguardian.com/technology/2025/oct/18/are-we-living-in-a-golden-age-of-stupidity-technology
 
+
+Gartner and Joe Glick’s study Agentic AI – Roadmap to High Agency post: https://www.linkedin.com/posts/joe-glick-11a412_road-to-high-agency-activity-7385935148044718081-Hkl_
+
+ solution is biomimetic modeling behavior after living ecosystems.
+
+
 ### LessWrong:
 
 Strange words in AI training.
 
 https://www.lesswrong.com/posts/qgvSMwRrdqoDMJJnD/towards-a-typology-of-strange-llm-chains-of-thought
+
 
 Hello 1a3orn,
 
