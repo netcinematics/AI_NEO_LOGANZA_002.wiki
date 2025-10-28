@@ -19,9 +19,12 @@ https://imp.i384100.net/o4eXkY
 
 https://www.linkedin.com/redir/redirect/?url=https%3A%2F%2Fwww%2Eagidefinition%2Eai%2Fpaper%2Epdf&urlhash=e4-3&isSdui=true
 
-OSINT open source intelligence 
+OSINT neural dynamics
+open source intelligence 
 ASNID analytical principles 
-Analytic system of neural intellectual dynamics systemic observation contextual thinking
+Analytic system of neural intellectual dynamics cognitive mapping, 
+
+Cognitive science systemic observation contextual thinking
 
 ### tokdrift
 
