@@ -476,6 +476,17 @@ As a fundamental paradigm shift for AXI and ENVOLVERON. To reject no flawz. But 
 The MECHANIZM is something like "aMECHZ_aDEFINEaGEMZa"
 - not like discarding a useless rock, but clarity of concepts - is like revealing a gem from a stone.
 
+#### aGEMZa 
+
+The concepts that are in various stages of exactification.
+
+There are various stages of concept emergence.
+- MISSING_WORDZ identifying
+- aNAMIFICATION articulating
+- aBETTERaWORDZa ambiguozity
+- aREVERZaMENTZa misconcept
+
+____
 #### aMECHZ_aGEMZa | Concept Grading Mechanism | Flaw Exactification,
 
 - mechanism_for_precisely_grading_conceptual_flaws.

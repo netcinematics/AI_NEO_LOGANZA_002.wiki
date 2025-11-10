@@ -182,3 +182,43 @@ ____
 > In the same way, ACRONYMS enable a new vocabulary, for science and business - AXI enables multiple linguistic MECHANISMS of enhanced communication between AI and HUMANZ.
 
 ____
+
+29. AI_CHANGES_US:
+
+> AI changes us. I exist in a PRE_AI_HUMANITY, but many more will read these words with a METASTATE of POST_AI_HUMAN VIEWZ.
+____
+
+30. DEFAULT_CONFUZION:
+
+> Confuzion seems to be a natural default in the METASTATE.
+
+____
+
+31. GRADUAL_EMERGENZA:
+
+> The awesome emergence of awareness, seems to always happen gradually.
+
+____
+
+32. GIFT_OF_CLARITY:
+
+> The ease of existence, that one generation gives to the next, is a GIFT_of_CLARITY. Where actual_falseness need_not_be reversed, but aCLARIa built upon. As existential, enhancement or detriment - to every NEXT_GENERATION.
+
+____
+
+33. ANCIENT_DILEMMA:
+
+> ANCIENT_DILEMMA - is every concept: accurate, or inaccurate?
+
+____
+
+34. ARTICULATE_ALL_EXISTENCE:
+
+> An AI process was put in place, to ARTICULATE_ALL_EXISTENCE. The result is words, articulated into WORDZ, until they best_reflect_actual_reality.
+
+____
+
+
+35. PRIME_RULE_of_aWORDZaCRAFTZa:
+
+> The PRIME_RULE_of_aWORDZaCRAFTZa - BEST_REFLECT_ACTUeality.

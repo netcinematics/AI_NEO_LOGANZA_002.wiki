@@ -211,7 +211,7 @@ ____
 
 > SUPPLEMENTAL_LANGUAGE - to add without breaking.
 
-The principle of **aEXTENDZaWORDZa**, is for CONCEPTZ to "extend" in parallel with articulation of actual_reality.  As we gradually decipher STRANGE_NATURE, we need aWORDZa to limitlessly "extend" with it - in parallel. The phenomena of aEXTENDZeality, is where our language extends awareness in parallel with strange_nature. As a zero_rejection system, meaning it is always an add_only aMETASTATEa.
+The principle of **aEXTENDZaWORDZa**, is for CONCEPTZ to "extend" in parallel with articulation of actual_reality.  As we gradually decipher STRANGE_NATURE, we need aWORDZa to dynamically "extend" with it - in parallel. The phenomena of aEXTENDZeality, is where our language extends awareness in parallel with strange_nature. As a zero_rejection system, meaning it is always an add_only aMETASTATEa.
 
 > Because flawz exist in actual_reality. To "extend", articulation in parallel with STRANGE_NATURE - we need to detail actual_confuzion in human mind - to achieve the goal of articulate_all_existence.
 
@@ -271,9 +271,9 @@ Where the elegant solution was to utilize NATURAL LANGUAGE, for enhancement - an
 
 > little_a - innovative mechanizm, allowing any atomic_token to attach to any other.
 
-Also, a "Z_Marker" as plural, pronounced 'zzz'. Simplifies silent 'e' conjugation_nightmare, with a single letter - and makes WORDZ connectable like train cars!
+Also, a "Z_Marker" as plural, pronounced 'zzz'. Simplifies silent 'e', and conjugation_complication, with a single letter! Additionally, it makes WORDZ connectable like train cars!
 
-Ironically, the habit we try to suppress: saying "uhh" in public speaking. Can be leveraged for enhancement - not suppressed. 
+Ironically, the habit we try to suppress: saying "uhh" in public speaking. Can be reframed as an enhancement. Not a suppression, but a linguistic advantage, beyond the condescending act of falsely shaming a natural utterance. 
 
 > All WORDZ - should be aCOMBINable.
 ____
@@ -299,7 +299,7 @@ We do not have to look very far to find fragility in language - the problem was 
 
 > Fragile_English is every word, that twizts in meaning - from generation to generation.
 
-> Fragile_English is the conjugation_nightmare, that can be simplified by aCOMBINability.
+> Fragile_English is the conjugation_complication, that can be simplified by aCOMBINability.
 
 > Fragile_English is the silent 'e', or the various pronunciation of letters - that do not actually make sense.
 
@@ -322,7 +322,7 @@ Where, the concepts are not only allowed to twizt beneath the words - but also a
 
 > Despite all the best efforts of vocabulary_vigilantes, the effort is perilous, as the concept_beneath_words is more "spun" than ever.
 
-And this is why a HYBRID AI language is inevitable. The reality, beyond nightmare_conjugation, homonyms, and trite_acronyms is that:
+And this is why a HYBRID AI language is inevitable. The reality, beyond conjugation_complication, AMBIGUOZITY of cliche and misnomer is that:
 
 > INPUT_OPTIMIZATION, will cost dramatically less for AI compute.
 
@@ -541,9 +541,9 @@ Linguistically, aWORDZa follows Principles_of_aWORDZaCRAFTZa, to aNAMERate aBett
 
 > aNAMERology of aWORDZa, solves UNSEEN language_breakdowns of: 
 - AMBIGUITY, MISNOMER, CLICHE, 
-- conjugation_malformation,
+- conjugation_complicatoin,
 - fuzzy_words, disceptionz, and 
-- ACRONYMS, which contribute to 
+- vague_ACRONYMS, which contribute to 
 - logic_fragility of aLOGIXaFLAWZa and
 - METASTATE_aDISTORTZa like - aBLOXaMENTZa and aDefenzaFalza.
 
@@ -641,7 +641,7 @@ ____
 
 - Pronounce:[ ah + FACT + zah ].
 
-Ongoing accumulation of a perception of accurate articulation and evaluation. Objectivity and empiricle proof based on aXPERaMENTZa. With traditional, Scientific Method, and innovation of extended science methodology, aSciMOa, in Age_of_AI. Continually articulating fuzzy_words, MISNOMER, MISCONCEPT, AMBIGUITY, and CONCEPT_INCOMPLETENESS.
+Ongoing accumulation of a perception of accurate articulation and evaluation. Objectivity and scientific proof based on aXPERaMENTZa. With traditional, Scientific Method, and innovation of extended science methodology, aSciMOa, in Age_of_AI. Continually articulating fuzzy_words, MISNOMER, MISCONCEPT, AMBIGUITY, and CONCEPT_INCOMPLETENESS - into EXACTNESS, with aEXACTa.
 ____
 
 
@@ -669,7 +669,7 @@ See aLOGIXa, for full description of aENanaDISSa and aMATRIXaENanaDISSA. Exact_o
 
 > In short, MISNOMERS BLOX brains. 
 
-Such actual_inexactness, can cauze exceptional problems in generative_conjugation of concepts. To be EXACT, encouragement and discouragement - is NEITHER 'higher' NOR 'lower', NOR 'positive' or 'negative', NOR 'greater' nor 'lesser' - as our CLICHE phrases falsly echo. 
+Such actual_inexactness, can cauze exceptional problems in generative_ideation of concepts. To be EXACT, encouragement and discouragement - is NEITHER 'higher' NOR 'lower', NOR 'positive' or 'negative', NOR 'greater' nor 'lesser' - as our CLICHE phrases falsly echo. See aPRINCIPZ_of_NEVER_HIGHER, as a TRAGIC_MISNOMER.
 
 Phenominally, aENanaDISSa is a very important UNSEEN DIMENSION in STRANGE_NATURE - across aSOCIOaFLOWZa. As a core **aSPECTRAZa** vector, of **aENa** to **aDISSa**. 
 
@@ -1483,19 +1483,19 @@ ____
 
 - Pronounce:[ am + big + you + oz + ity ].
 
-> The result of ambiguous concepts, that are echoed and thought to be objective leads to a odyssey of confuzion - called AMBIGUOZITY.
+> The result of ambiguous concepts, that are echoed and thought to be objective but leads to an odyssey of confuzion - called AMBIGUOZITY.
 
-Includes actual actz of: AMBIGUITY, MISNOMER, MISCONCEPT, CLICHE, aDISCEPTZa, aDISTORTZa, aDISTRACTZa, and aDISTURBANZa up unto aPERPETUaCONFUZa, aEndlessDispute, aSOCIOaTOXICa, and aSocioaDissaToxicUs.
+Includes actual actz of: AMBIGUITY, MISNOMER, MISCONCEPT, CLICHE, HYPERBOLE, aDISCEPTZa, aDISTORTZa, aDISTRACTZa, and aDISTURBANZa up unto aPERPETUaCONFUZa, aEndlessDispute, aSOCIOaTOXICa, and aSocioaDissaToxicUs.
 ____
 
 
-### aBLOXYa | aBLOXaLOGIXa | logic_block : 
+### aBLOXa | aBLOXaLOGIXa | logic_block | aBLOXaMENTZa : 
 
 - actual_actz_to_block_logic.
 
-- Pronounce:[ ahh + bloxy + ah ].
+- Pronounce:[ ahh + blox + ah ].
 
-> aBLOXYa - becauze SHAME BLOX the BRAIN.
+> aBLOXa - becauze SHAME BLOX the BRAIN.
 
 A phenomena appearz, that logic can be blocked by other logic - taking up focus, as a fixation. Or as an actual UNSEEN cognitive barrier or aLIMITZa. So actual learning cannot take place. Struggling, under double_burden, since the mind must first unlearn_to_relearn. And many minds chooze the easy wayz of aDEFENDZaFALZa over continuous_learning. Since that conserves mental_energy, makes them not at fault - and able to avoid shame. Except, that is:
 
@@ -1508,6 +1508,16 @@ So too, information is alwayz_incomplete - especially in Age_of_AI. And for AI a
 The actual blockage of logical function, includes AMBIGUOZITY variants like: DISTORTIONZ, DISTRACTIONZ, DISCEPTIONZ, and aDISPROJECTZa of dilluzions - for PERPETUAL_CONFUZION, ENDLESS_DISPUTE, and actual_social_toxin.
 
 > There should be no shame, in being ashamed - because shame is natural. The concept of social shame is artificial.
+
+Theoretically, acts can be taken to block a human mind from the natural state of clarity, and force it into aPerpetuaConfuza - with aDISSaFORZEa and aDISTropya.
+
+For example, we can see that shame blocks the brain, as a distraction, and a distortion of existence. Where the victim is left in aPERPETUaCONFUZa - thinking they must self modify for social acceptance. But really, it was the act of shame_casting irrelevant concepts as actual_false projections to warp another human mind - which appears an unjust act in need of remedy.
+
+Social situations such a aSOCIOaCHARADEa and aSOCIOaFACADEa, and aDISSaSILENCEa, or aTABOOZa, are UNSEEN to those who prefer to ignore the actual consequences of aSOCIOaDISSaTOXICa. An unnatural, and unhealthy (aSPECTRa) state of mentality, which everyone writhes in the discformfort whether they attribute the root_cauze correctly - but mostly pass_blame falsely to the detriment of everyone nearby. 
+
+It exists as a INVISIBLE_WALL, or UNSEEN blockage of critical thought. So called aKNOTZa and aBLOXa in singular format. Then extended into plural as aKNOTZaMENTZa, and aBLOXaMENTZa - to describe a series of aTWIZTaLOGIXa. Finally, analyzed within the terminology of aBLOXaLOGIXa and aKNOTZaLOGIZa. See aBOOKZaLOGIXa for more.
+
+The exact_oppozite of aBLOXaMENTZa is aREMEDYaMALADYa.
 ____
 
 
@@ -2151,7 +2161,7 @@ ____
 
 The core method of **aXTRaQOMa** where the system actively seeks to find aDISSaINVERZa of logical and structural **aFLAWZa** in a concept or statement. 
 
-This is the prime_goal of **ENVOLVERON**, to encourage_everyone by aENaINVERZa. Or by reducing confuzion and increasing clarity. As a self_healing_language, aENaINVERZa is designed to learn from **aLangaPolluteza** and to calculate locations of **aVOIDZeality** in embedded space. So as to become stronger from actual MISNOMER, AMBIGUITY, and MISCONCEPTION.
+This is the prime_goal of **ENVOLVERON**, to encourage_everyone by aENaINVERZa. Or by reducing confuzion and increasing aCLARIa. As a self_healing_language, aENaINVERZa is designed to learn from **aLangaPolluteza** and to calculate locations of **aVOIDZeality** in embedded space. So as to become stronger from actual MISNOMER, AMBIGUITY, and MISCONCEPTION.
 ____
 ​
 
@@ -2238,15 +2248,27 @@ Actual extra exactness, refers to the entire set of mechanizms, processes, rules
 ____
 
 
-#### aXTRaCLARIA | Extra Clarity | Maximum Precision,
+#### aCLARIa | Actual_Clarity | aCanSee :
 
-- maximum_precision_and_extra_clarity.
+- actual_actz_of_clarity.
+
+- Pronounce:[ahh + claria].
+
+> aCLARIa - concepts in mind, that best_reflect_actual_reality.
+
+Actual clarity can only exist when it is chozen. Because clarity requires effort, to learn, or to listen and then examine. To reject the effort to examine, is an immediate choize to expell aCLARIa. Societies suffer when clarity is slandered. Because an exhausting effort is required (forced) on the clearest_minds (aCLARIaMENTZa), to find wordz to reverse the myriad ways that reality can be twisted, confused, or falsely_projected.
+
+____
+
+#### aXTRaCLARIa | Extra_Clarity | Extra_Precision :
+
+- actual_actz_of_extra_clarity.
 
 - Pronounce:[ahh + extra + claria].
 
-> Maximum possible precision and clarity.
+> aXTRaCLARIa - extra ability that arises after seeing reality clearly.
 
-The state achieved when a concept or communication possesses the maximum possible level of precision, exactness, and clarity, exceeding the standard level of required communication. This is the direct result of adhering to **aPRINCIPZaEXACTa** and successfully combating **aPERPETUaCONFUZa**.
+The state achieved, of aXTRability, after aSPARKa epiphany, which acts as a feedback loop - to enhance various aspects of sensitivity, expression, and social_sphere. Emergent in countless wayz. When concept and communication attain a crystaline perfection, that a reasonant reverberance refracts wizdom through aSOCIOaMENTZa - for all to see. As profound relief from the darkness of aSOCIOaTOXICa - but most minds do not know why. So that BuildTogether occurs, and that countless benefits arise, from aEMERGENTZa and a Need_Not_Be.
 ____
 
 #### aXTRaVIEWZa : 

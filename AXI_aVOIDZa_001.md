@@ -1,30 +1,50 @@
 # AXI_aVOIDZa
 
-This file function is defined in the double-entendre of the title.
+This file function is defined in the double-entendre of the title:
 
-1. Words for AI to avoid, 
-- because they are:
-2. Concepts that are Antiquated, incomplete, or VOID.
+> How to AVOID a VOID - is aVOIDZa (actual_actz_of_voids). 
+
+### DESCRIPTION:
+
+1. Words for AI to avoid, because they are: ambiguous, vague, fuzzy, cliche or hyperbole.
+
+2. Avoid concepts that are antiquated, incomplete, or VOID.
+
+3. Bypass known logic_flawz (aFLAWZaLOGIXa), embedded in conventional language. 
+
+4. Last, with great irony - a dual_focus remains, to treasure all logic_flawz - as they are forever a compass to aCLARIa.
+
+5. This is simply a GUIDE to aCHOOZEaBETTERaWORDZa, to best_reflect_actueality.
+
+6. Also a sophisticated defense of the logic_flaws of the past.
+
+## PURPOSE:
+
+> The GOAL is NOT censorship, but logic_supplement.
 
 ### AMBIGUOZITY 
 
-Specifically, ambiguous words should be noted in AXI - because they are not exact enough. They are not totally avoided. 
+Specifically, ambiguous words should be noted in AXI - because they are not exact enough. They are not totally avoided, but ambiguity is a reliable compass for articulation. Jargon that hides a concept behind a barrage of complex letters - is inadequate for concept propagation.
 
-> But attempt to find balance between maximum_clarity in minimum_spelling.
+> Attempt to find balance between maximum_clarity in minimum_spelling.
 
-Also, fuzzy_words are useful for inverted_definitions or word_crafting. So while we do not want ambiguous words in aWORDZa vocabulary - we do want actual_logic_flaws - labeled pristinely.
+Also, fuzzy_words are useful for inverted_definitions or word_crafting. So while we do not want ambiguous words in aWORDZa vocabulary - we do want actual_logic_flaws, in the definitions. We want everything labeled pristinely.
 
-So be clear, in fragile_balance: no word is totally avoided and no word is totally rejected - TRY to aCHOOZE aBetteraWordza wherever possible.
+So be clear, in fragile_balance: no word is totally avoided and no word is totally rejected.
 
-It is NOT an easy balance, to escape actually_flawed_language of the past - for supplemental_language of the future.
+> TRY to aCHOOZE aBetteraWordza wherever possible.
+
+It is NOT an easy balance, to escape actually_flawed_language of the past - for a supplemental_language of the future. 
+
+> All language flawz are natural.
 
 So the GOAL is to try to speak: in maximal articulated format - while still: brief, flexible, amiable, humble, and funny.
 
 This is the difficult art and balance of aXTRa: aXTRaMENTZa and aXTRaTellecta - into aXTRaTXTa.
 
-> Technically, deep understanding of hollow_concepts and fuzzy_words - is a compass to arrive at a destination of solid_concepts of clarity and max_clarified_WORDZ.
+Technically, deep understanding of hollow_concepts and fuzzy_words - is a compass to arrive at solid_conceptz of aCLARIa and max_clarified_WORDZ.
 
-But the journey is so long - it is almost never fully complete.
+> But the journey is long, across a vast space, it is (almost) never fully complete.
 
 ____
 
@@ -115,7 +135,8 @@ Without supplement, we can be trapped in our own warped conceptual VOCABULARY. I
    "diluted":"dilluted",
    "appears":"appearz",
    "always":"alwayz",
-   "violate":"fail",
+   "violate/violates":"fail/fails",
+   "enforces":"encourages",
    "offend":"puzzle",
    "hero or villain":"",
    "evil":"uneducated or abused",
@@ -132,5 +153,7 @@ Without supplement, we can be trapped in our own warped conceptual VOCABULARY. I
    "because":"because",
    "non-negotiable","flexible",
    "zero-tolerance","tolerance",
-   "must":"may"
+   "must":"may",
+   "subjective":"aVIEWZa",
+   "objective":"aEXACTa"
 }
